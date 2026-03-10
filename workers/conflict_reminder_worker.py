@@ -33,6 +33,8 @@ class ConflictReminderWorker:
         if file_path.name in {"camera_data.json", "driving_data.json", "conflict_reminder.json"}:
             return None
 
+        source_desc = data.get("source_description") if isinstance(data.get("source_description"), dict) else {}
+
         return {
             "path": str(file_path.relative_to(PROJECT_ROOT)),
             "item": data.get("item", ""),
@@ -46,6 +48,10 @@ class ConflictReminderWorker:
             "desc": data.get("desc", ""),
             "source_request_maker": data.get("source_request_maker", ""),
             "source_start_time": data.get("source_start_time", ""),
+            "source_description": {
+                "request_time": source_desc.get("request_time", ""),
+                "request_location": source_desc.get("request_location", ""),
+            },
         }
 
     def collect_history_items(self) -> List[Dict[str, Any]]:

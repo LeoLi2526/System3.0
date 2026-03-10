@@ -1,0 +1,12 @@
+{
+  "has_conflict": "true",
+  "conflicts_description": "时间冲突：Speaker 2计划今天下午同时去商场和医院",
+  "evidence": "new_item.source_description.request_time与history_items[1].source_description.request_time均为2026-02-10 下午，且参与者均为Speaker 2",
+  "suggestions": [
+    {
+      "action": "调整时间",
+      "detail": "Speaker 2计划在同一时间进行两项活动，需要调整其中一项的时间以避免冲突"
+    }
+  ],
+  "confidence": 1.0
+}
