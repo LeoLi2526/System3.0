@@ -1,12 +1,7 @@
 {
-  "has_conflict": "true",
-  "conflicts_description": "Speaker 3在2026-02-12有回老家行程和出差行程冲突",
-  "evidence": "new_item.source_description.request_time与history_items[0].source_description.request_time均为2026-02-12",
-  "suggestions": [
-    {
-      "action": "调整时间",
-      "detail": "Speaker 3在2026-02-12同时有回老家和出差行程，建议调整其中一个行程的时间以避免冲突"
-    }
-  ],
-  "confidence": 1.0
+  "has_conflict": "false",
+  "conflicts_description": "",
+  "evidence": "",
+  "suggestions": [],
+  "confidence": 0.0
 }

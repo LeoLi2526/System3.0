@@ -1,5 +1,5 @@
 {
-  "item": "记录行程",
+  "item": "去医院",
   "category": "schedule",
   "start_ts": "2026-02-10 下午",
   "end_ts": "",
@@ -11,7 +11,7 @@
     "Speaker 2"
   ],
   "assignee": "Speaker 2",
-  "desc": "Speaker 2计划明天下午去医院，核心目的是记录行程。执行者：Speaker 2。",
+  "desc": "Speaker 2计划明天下午去医院，核心目的是前往医院。执行者：Speaker 2。",
   "confidence": 1.0,
   "source_request_maker": "Speaker 2",
   "source_start_time": "2026-02-09 17:52:09",
@@ -19,6 +19,6 @@
     "event_participants": "Speaker 2",
     "request_time": "2026-02-10 下午",
     "request_location": "医院",
-    "details": "Speaker 2计划明天下午去医院，核心目的是记录行程。执行者：Speaker 2。"
+    "details": "Speaker 2计划明天下午去医院，核心目的是前往医院。执行者：Speaker 2。"
   }
 }
