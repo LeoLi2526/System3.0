@@ -1,0 +1,175 @@
+2026-03-11 00:05:53,787 - INFO - Action Extraction Prompt Length: 1468
+2026-03-11 00:05:53,787 - INFO - Agent Information: deepseek-v3
+2026-03-11 00:06:03,458 - INFO - LLM Response Code: 200
+2026-03-11 00:06:03,458 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "设置提醒",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-03-11 00:06:06,553 - INFO - LLM Response Code: 200
+2026-03-11 00:06:06,553 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求'设置提醒'属于MemoExtractionWorker的能力范围，该Worker专门处理提醒类、待办类、委托类、日程类需求，并且能够设置提醒和周期性提醒。",
+  "confidence": 0.95
+}...
+2026-03-11 00:06:09,006 - INFO - LLM Response Code: 200
+2026-03-11 00:06:09,006 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及委托任务，符合MemoExtractionWorker的能力定义中的'委托任务分配'和'识别任务责任人'能力，且关键词'委托'匹配。",
+  "confidence": 0.9
+}...
+2026-03-11 00:06:31,693 - INFO - LLM Response Code: 200
+2026-03-11 00:06:31,694 - INFO - W-8 LLM 响应内容: {
+    "item": "Speaker 2明天下午要去开会",
+    "category": "schedule",
+    "start_ts": "",
+    "end_ts": "",
+    "deadline_ts": "",
+    "reminder_ts": "",
+    "recurrence": "",
+    "location": "",
+    "partic...
+2026-03-11 00:06:40,602 - INFO - LLM Response Code: 200
+2026-03-11 00:06:40,602 - INFO - W-8 LLM 响应内容: {
+	"has_conflict": false,
+	"conflicts": [],
+	"suggestions": [
+		{
+			"action": "no_action",
+			"detail": ""
+		}
+	],
+	"confidence": 0.0
+}...
+2026-03-11 00:06:47,201 - INFO - LLM Response Code: 200
+2026-03-11 00:06:47,201 - INFO - W-8 LLM 响应内容: {
+    "item": "制作PPT",
+    "category": "delegation",
+    "start_ts": "",
+    "end_ts": "",
+    "deadline_ts": "",
+    "reminder_ts": "",
+    "recurrence": "",
+    "location": "",
+    "participants": [...
+2026-03-11 00:07:02,084 - INFO - LLM Response Code: 200
+2026-03-11 00:07:02,084 - INFO - W-8 LLM 响应内容: {
+	"has_conflict": false,
+	"conflicts": [
+		{
+			"type": "",
+			"severity": "",
+			"summary": "",
+			"new_item_time": "",
+			"new_item_location": "",
+			"related_history": [
+				{
+					"path": "",
+			...
+2026-03-11 00:13:04,728 - INFO - Action Extraction Prompt Length: 1468
+2026-03-11 00:13:04,728 - INFO - Agent Information: deepseek-v3
+2026-03-11 00:13:12,006 - INFO - LLM Response Code: 200
+2026-03-11 00:13:12,007 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "设置备忘",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-03-11 00:13:14,625 - INFO - LLM Response Code: 200
+2026-03-11 00:13:14,625 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及设置备忘，符合MemoExtractionWorker的能力定义中的关键词和输入模式，特别是与'设置提醒'、'记录未来事件'等能力相关。",
+  "confidence": 0.95
+}...
+2026-03-11 00:13:17,064 - INFO - LLM Response Code: 200
+2026-03-11 00:13:17,064 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及委托任务，符合MemoExtractionWorker的关键词'委托'和能力定义中的'委托任务分配'",
+  "confidence": 0.9
+}...
+2026-03-11 00:13:26,045 - INFO - LLM Response Code: 200
+2026-03-11 00:13:26,046 - INFO - W-8 LLM 响应内容: {
+    "item": "明天下午开会",
+    "category": "schedule",
+    "start_ts": "2026-02-10 下午",
+    "end_ts": "",
+    "deadline_ts": "",
+    "reminder_ts": "",
+    "recurrence": "",
+    "location": "",
+    "part...
+2026-03-11 00:13:39,789 - INFO - LLM Response Code: 200
+2026-03-11 00:13:39,789 - INFO - W-8 LLM 响应内容: {
+	"has_conflict": "false",
+	"conflicts_description": "",
+	"evidence": "",
+	"suggestions": [
+		{
+			"action": "",
+			"detail": ""
+		}
+	],
+	"confidence": 0.0
+}...
+2026-03-11 00:13:46,260 - INFO - LLM Response Code: 200
+2026-03-11 00:13:46,261 - INFO - W-8 LLM 响应内容: {
+    "item": "让小王帮忙做PPT",
+    "category": "delegation",
+    "start_ts": "2026-02-09 17:52:09",
+    "end_ts": "",
+    "deadline_ts": "",
+    "reminder_ts": "",
+    "recurrence": "",
+    "location": ""...
+2026-03-11 00:13:51,649 - INFO - LLM Response Code: 200
+2026-03-11 00:13:51,650 - INFO - W-8 LLM 响应内容: {
+	"has_conflict": "false",
+	"conflicts_description": "",
+	"evidence": "",
+	"suggestions": [
+		{
+			"action": "",
+			"detail": ""
+		}
+	],
+	"confidence": 0.0
+}...
+2026-03-11 00:15:02,101 - INFO - Action Extraction Prompt Length: 1422
+2026-03-11 00:15:02,101 - INFO - Agent Information: deepseek-v3
+2026-03-11 00:15:07,907 - INFO - LLM Response Code: 200
+2026-03-11 00:15:07,907 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209195209",
+            "action": "设置备忘",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+                "...
+2026-03-11 00:15:11,496 - INFO - LLM Response Code: 200
+2026-03-11 00:15:11,496 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及设置备忘，符合MemoExtractionWorker的能力定义中的'设置提醒'和'记录未来事件'等能力，且关键词和输入模式与请求匹配。",
+  "confidence": 0.95
+}...
+2026-03-11 00:15:26,767 - INFO - LLM Response Code: 200
+2026-03-11 00:15:26,767 - INFO - W-8 LLM 响应内容: {
+    "item": "去医院",
+    "category": "schedule",
+    "start_ts": "2026-02-10 下午",
+    "end_ts": "",
+    "deadline_ts": "",
+    "reminder_ts": "",
+    "recurrence": "",
+    "location": "医院",
+    "parti...
+2026-03-11 00:15:44,473 - INFO - LLM Response Code: 200
+2026-03-11 00:15:44,474 - INFO - W-8 LLM 响应内容: {
+	"has_conflict": "true",
+	"conflicts_description": "新备忘“去医院”与历史备忘“明天下午开会”时间冲突",
+	"evidence": "output/memo_extraction/Speaker_2/2026-02-09_17-52-09/action_20260311_001312_0258f2dc_0.json",
+	"suggesti...

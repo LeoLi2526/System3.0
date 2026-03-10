@@ -1,6 +1,7 @@
 from utils.load_selector import load_config, load_prompt_template, call_llm_dashscope
 from agents.multimodel_agent import EventDescriptionAgent
 from agents.driving_data_agent import DrivingDataAgent
+from workers.conflict_reminder_worker import ConflictReminderWorker
 from typing import Optional, List, Dict, Any
 from pathlib import Path
 import os
@@ -19,6 +20,7 @@ class RouteExecuter:
         self.config = load_config(config_path)
         self.EventDescriptionAgent = EventDescriptionAgent(prompt_name="multimodal_snapshot")
         self.DrivingDataAgent = DrivingDataAgent()
+        self.conflict_reminder_worker = ConflictReminderWorker()
 
     def _safe_filename(self, s: Any) -> str:
         """将任意值转换为适合作为文件/目录名的安全字符串。"""
@@ -49,6 +51,12 @@ class RouteExecuter:
             agent = self.EventDescriptionAgent
             driving_agent = self.DrivingDataAgent
             default_inputs_dir = str(PROJECT_ROOT / "process_results" / "multidata" / time_part)
+
+            conflict_result = self.conflict_reminder_worker.detect_conflicts(merged_response)
+            conflict_out_path = Path(file_path).parent / "conflict_reminder.json"
+            with conflict_out_path.open("w", encoding="utf-8") as f:
+                json.dump(conflict_result, f, ensure_ascii=False, indent=2)
+
             result = agent.analyze_event(default_inputs_dir)
             driving_result = driving_agent.analyze_event(default_inputs_dir, time_part)
             out_path = Path(file_path).parent / "camera_data.json"
