@@ -11,7 +11,7 @@
     "Speaker 2"
   ],
   "assignee": "Speaker 2",
-  "desc": "Speaker 2计划明天去商场购买羽绒服。执行者：Speaker 2。",
+  "desc": "Speaker 2计划明天去商场购买羽绒服。核心目的是购买羽绒服。执行者：Speaker 2。",
   "confidence": 1.0,
   "source_request_maker": "Speaker 2",
   "source_start_time": "2026-02-21 17:52:09",
@@ -19,6 +19,6 @@
     "event_participants": "Speaker 2",
     "request_time": "2026-02-22",
     "request_location": "商场",
-    "details": "Speaker 2计划明天去商场购买羽绒服。执行者：Speaker 2。"
+    "details": "Speaker 2计划明天去商场购买羽绒服。核心目的是购买羽绒服。执行者：Speaker 2。"
   }
 }

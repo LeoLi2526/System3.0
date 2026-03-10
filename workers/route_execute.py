@@ -1,18 +1,24 @@
 from utils.load_selector import load_config, load_prompt_template, call_llm_dashscope
 from agents.multimodel_agent import EventDescriptionAgent
+from agents.driving_data_agent import DrivingDataAgent
 from typing import Optional, List, Dict, Any
+from pathlib import Path
 import os
 import json
 import re
+import sys
 from dotenv import load_dotenv
 load_dotenv()
 config_path = os.getenv("CONFIG_PATH")
-
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
 
 class RouteExecuter:
     def __init__(self):
         self.config = load_config(config_path)
-        
+        self.EventDescriptionAgent = EventDescriptionAgent(prompt_name="multimodal_snapshot")
+        self.DrivingDataAgent = DrivingDataAgent()
 
     def _safe_filename(self, s: Any) -> str:
         """将任意值转换为适合作为文件/目录名的安全字符串。"""
@@ -40,6 +46,17 @@ class RouteExecuter:
 
 
             file_path = os.path.join(base_dir, f"{action_part}.json")
+            agent = self.EventDescriptionAgent
+            driving_agent = self.DrivingDataAgent
+            default_inputs_dir = str(PROJECT_ROOT / "process_results" / "multidata" / time_part)
+            result = agent.analyze_event(default_inputs_dir)
+            driving_result = driving_agent.analyze_event(default_inputs_dir, time_part)
+            out_path = Path(file_path).parent / "camera_data.json"
+            with out_path.open("w", encoding="utf-8") as f:
+                        json.dump(result, f, ensure_ascii=False, indent=2)
+            driving_out_path = Path(file_path).parent / "driving_data.json"
+            with driving_out_path.open("w", encoding="utf-8") as f:
+                        json.dump(driving_result, f, ensure_ascii=False, indent=2)
             with open(file_path, "w", encoding="utf-8") as f:
                 json.dump(merged_response, f, ensure_ascii=False, indent=2)
         except Exception as e:

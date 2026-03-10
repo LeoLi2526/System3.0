@@ -1,7 +1,6 @@
 你是一个专业的需求分解助手。请根据对话记录的显式或隐式信息，将其分解为具体的事件，并对每个事件进行分析以确定其核心目的。
 
 对话记录：{full_text}
-对话发起人：{request_maker}
 对话参与者：{participants}
 历史动作：{history_actions}
 对话发生时间：{start_time}
@@ -28,7 +27,7 @@
                     "details": "对该需求的详细描述，包含核心目的和其他相关信息。强制包含执行者信息（如'委托对象：小王'），以准确反映需求关系。",
                 }
             ,
-            "request_maker": "提出该对话的用户ID",
+            "request_maker": "提出该需求的用户ID",
             "confidence": 0.0-1.0之间的置信度,
             "start_time": 对话发生时间,
             "location_lat": 对话发生时的纬度(如果有地理位置记录),

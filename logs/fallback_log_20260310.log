@@ -781,3 +781,393 @@ ValueError: malformed node or string on line 15: <ast.Name object at 0x7f2ee04e9
     "location": ""...
 2026-03-10 22:38:55,013 - ERROR - {"timestamp": "2026-03-10T22:38:55.013357", "source": "prompt_selector", "error": "提示模板 加载失败:[Errno 2] No such file or directory: 'utils/templates/prompt_templates/multimodal_snapshot.txt'"}
 2026-03-10 22:41:45,574 - ERROR - {"timestamp": "2026-03-10T22:41:45.574253", "source": "prompt_selector", "error": "提示模板 加载失败:[Errno 2] No such file or directory: 'utils/templates/prompt_templates/multimodal_snapshot.txt'"}
+2026-03-10 22:54:02,052 - INFO - Action Extraction Prompt Length: 1471
+2026-03-10 22:54:02,052 - INFO - Agent Information: deepseek-v3
+2026-03-10 22:54:09,189 - INFO - LLM Response Code: 200
+2026-03-10 22:54:09,190 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260221175209_1",
+            "action": "设置备忘",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-03-10 22:54:11,853 - INFO - LLM Response Code: 200
+2026-03-10 22:54:11,854 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及设置备忘，与MemoExtractionWorker的能力定义中的'设置提醒'、'记录未来事件'等功能相匹配，且关键词和输入模式也符合",
+  "confidence": 0.95
+}...
+2026-03-10 22:54:14,585 - INFO - LLM Response Code: 200
+2026-03-10 22:54:14,585 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及设置备忘，符合MemoExtractionWorker的能力定义中的关键词和输入模式，特别是与'设置提醒'、'记录未来事件'等能力相匹配。",
+  "confidence": 0.95
+}...
+2026-03-10 22:54:27,169 - INFO - LLM Response Code: 200
+2026-03-10 22:54:27,170 - INFO - W-8 LLM 响应内容: {
+    "item": "购买羽绒服",
+    "category": "todo",
+    "start_ts": "2026-02-21 17:52:09",
+    "end_ts": "",
+    "deadline_ts": "",
+    "reminder_ts": "",
+    "recurrence": "",
+    "location": "商场",
+    "p...
+2026-03-10 22:57:38,130 - INFO - Action Extraction Prompt Length: 1471
+2026-03-10 22:57:38,130 - INFO - Agent Information: deepseek-v3
+2026-03-10 22:57:45,981 - INFO - LLM Response Code: 200
+2026-03-10 22:57:45,982 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260221175209_1",
+            "action": "设置备忘",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-03-10 22:57:48,179 - INFO - LLM Response Code: 200
+2026-03-10 22:57:48,179 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及设置备忘，符合MemoExtractionWorker的能力定义中的关键词和输入模式，特别是与'设置提醒'、'记录未来事件'等能力相匹配。",
+  "confidence": 0.95
+}...
+2026-03-10 22:57:50,496 - INFO - LLM Response Code: 200
+2026-03-10 22:57:50,497 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及设置备忘，符合MemoExtractionWorker的能力定义和关键词",
+  "confidence": 0.95
+}...
+2026-03-10 22:58:11,582 - INFO - LLM Response Code: 200
+2026-03-10 22:58:11,582 - INFO - W-8 LLM 响应内容: {
+    "item": "购买羽绒服",
+    "category": "todo",
+    "start_ts": "",
+    "end_ts": "",
+    "deadline_ts": "",
+    "reminder_ts": "",
+    "recurrence": "",
+    "location": "商场",
+    "participants": ["Spe...
+2026-03-10 22:58:23,120 - INFO - LLM Response Code: 200
+2026-03-10 22:58:23,121 - INFO - W-8 LLM 响应内容: {
+    "item": "Speaker 3出差",
+    "category": "schedule",
+    "start_ts": "2026-02-21 17:52:09",
+    "end_ts": "",
+    "deadline_ts": "",
+    "reminder_ts": "",
+    "recurrence": "",
+    "location": ""...
+2026-03-10 22:59:39,269 - INFO - Action Extraction Prompt Length: 1471
+2026-03-10 22:59:39,269 - INFO - Agent Information: deepseek-v3
+2026-03-10 22:59:47,222 - INFO - LLM Response Code: 200
+2026-03-10 22:59:47,222 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260221175209_1",
+            "action": "设置备忘",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-03-10 22:59:49,515 - INFO - LLM Response Code: 200
+2026-03-10 22:59:49,516 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及设置备忘，符合MemoExtractionWorker的能力定义中的关键词和输入模式，特别是与'设置提醒'、'记录未来事件'等能力相匹配。",
+  "confidence": 0.95
+}...
+2026-03-10 22:59:52,545 - INFO - LLM Response Code: 200
+2026-03-10 22:59:52,545 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及设置备忘，与MemoExtractionWorker的能力定义中的关键词和输入模式相匹配，特别是其能够处理提醒类、待办类、日程类需求，并设置提醒。",
+  "confidence": 0.95
+}...
+2026-03-10 23:03:56,853 - INFO - LLM Response Code: 200
+2026-03-10 23:03:56,853 - INFO - W-8 LLM 响应内容: {
+    "item": "购买羽绒服",
+    "category": "todo",
+    "start_ts": "2026-02-21 17:52:09",
+    "end_ts": "",
+    "deadline_ts": "",
+    "reminder_ts": "",
+    "recurrence": "",
+    "location": "商场",
+    "p...
+2026-03-10 23:04:18,744 - INFO - LLM Response Code: 200
+2026-03-10 23:04:18,744 - INFO - W-8 LLM 响应内容: {
+    "item": "Speaker 3出差",
+    "category": "schedule",
+    "start_ts": "",
+    "end_ts": "",
+    "deadline_ts": "",
+    "reminder_ts": "",
+    "recurrence": "",
+    "location": "",
+    "participants...
+2026-03-10 23:06:23,421 - INFO - Action Extraction Prompt Length: 1471
+2026-03-10 23:06:23,422 - INFO - Agent Information: deepseek-v3
+2026-03-10 23:06:31,223 - INFO - LLM Response Code: 200
+2026-03-10 23:06:31,224 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260221175209_1",
+            "action": "设置备忘",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-03-10 23:06:34,802 - INFO - LLM Response Code: 200
+2026-03-10 23:06:34,802 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及设置备忘，符合MemoExtractionWorker的能力定义中的'设置提醒'和'记录未来事件'等能力，且关键词和输入模式与请求匹配。",
+  "confidence": 0.95
+}...
+2026-03-10 23:06:38,082 - INFO - LLM Response Code: 200
+2026-03-10 23:06:38,082 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求'设置备忘'与MemoExtractionWorker的关键词'备忘'和输入模式'.*记住.*'相匹配，且该Worker具备'设置提醒'、'记录未来事件'等能力，完全符合用户需求。",
+  "confidence": 0.95
+}...
+2026-03-10 23:07:11,595 - INFO - LLM Response Code: 200
+2026-03-10 23:07:11,596 - INFO - W-8 LLM 响应内容: {
+    "item": "购买羽绒服",
+    "category": "todo",
+    "start_ts": "",
+    "end_ts": "",
+    "deadline_ts": "",
+    "reminder_ts": "",
+    "recurrence": "",
+    "location": "商场",
+    "participants": ["Spe...
+2026-03-10 23:09:49,893 - INFO - LLM Response Code: 200
+2026-03-10 23:09:49,893 - INFO - W-8 LLM 响应内容: {
+    "item": "Speaker 3后天出差",
+    "category": "schedule",
+    "start_ts": "2026-02-21 17:52:09",
+    "end_ts": "",
+    "deadline_ts": "",
+    "reminder_ts": "",
+    "recurrence": "",
+    "location": ...
+2026-03-10 23:11:32,321 - INFO - Action Extraction Prompt Length: 1471
+2026-03-10 23:11:32,321 - INFO - Agent Information: deepseek-v3
+2026-03-10 23:11:41,713 - INFO - LLM Response Code: 200
+2026-03-10 23:11:41,714 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260221175209_1",
+            "action": "设置备忘",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-03-10 23:11:44,599 - INFO - LLM Response Code: 200
+2026-03-10 23:11:44,600 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及设置备忘，符合MemoExtractionWorker的能力定义中的关键词和输入模式，特别是与'设置提醒'、'记录未来事件'等能力相匹配。",
+  "confidence": 0.95
+}...
+2026-03-10 23:11:47,321 - INFO - LLM Response Code: 200
+2026-03-10 23:11:47,322 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及设置备忘，符合MemoExtractionWorker的能力定义中的'设置提醒'和'记录未来事件'等能力，且关键词和输入模式与请求匹配。",
+  "confidence": 0.95
+}...
+2026-03-10 23:13:04,578 - INFO - Action Extraction Prompt Length: 1471
+2026-03-10 23:13:04,578 - INFO - Agent Information: deepseek-v3
+2026-03-10 23:13:14,094 - INFO - LLM Response Code: 200
+2026-03-10 23:13:14,095 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260221175209_1",
+            "action": "设置备忘",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-03-10 23:13:17,273 - INFO - LLM Response Code: 200
+2026-03-10 23:13:17,274 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及设置备忘，符合MemoExtractionWorker的能力定义中的关键词和输入模式，特别是与'设置提醒'、'记录未来事件'等能力相匹配。",
+  "confidence": 0.95
+}...
+2026-03-10 23:13:20,607 - INFO - LLM Response Code: 200
+2026-03-10 23:13:20,608 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及设置备忘，与MemoExtractionWorker的能力定义中的'设置提醒'、'记录未来事件'等能力相匹配，且关键词和输入模式也符合备忘相关的请求。",
+  "confidence": 0.95
+}...
+2026-03-10 23:19:06,182 - INFO - Action Extraction Prompt Length: 1471
+2026-03-10 23:19:06,183 - INFO - Agent Information: deepseek-v3
+2026-03-10 23:19:15,886 - INFO - LLM Response Code: 200
+2026-03-10 23:19:15,886 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260221175209_1",
+            "action": "设置备忘",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-03-10 23:24:11,154 - INFO - Action Extraction Prompt Length: 1471
+2026-03-10 23:24:11,155 - INFO - Agent Information: deepseek-v3
+2026-03-10 23:24:24,922 - INFO - LLM Response Code: 200
+2026-03-10 23:24:24,923 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260221175209_1",
+            "action": "设置备忘",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-03-10 23:28:49,129 - INFO - Action Extraction Prompt Length: 1455
+2026-03-10 23:28:49,129 - INFO - Agent Information: deepseek-v3
+2026-03-10 23:28:58,483 - INFO - LLM Response Code: 200
+2026-03-10 23:28:58,484 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260221175209_1",
+            "action": "设置备忘",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-03-10 23:29:01,248 - INFO - LLM Response Code: 200
+2026-03-10 23:29:01,248 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及设置备忘，属于MemoExtractionWorker的能力范围，包括提取备忘信息、设置提醒等",
+  "confidence": 0.95
+}...
+2026-03-10 23:29:05,510 - INFO - LLM Response Code: 200
+2026-03-10 23:29:05,510 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及设置备忘，与MemoExtractionWorker的能力定义中的'设置提醒'、'记录未来事件'等功能相匹配，且关键词'备忘'也在其关键词列表中。",
+  "confidence": 0.95
+}...
+2026-03-10 23:29:15,533 - INFO - LLM Response Code: 200
+2026-03-10 23:29:15,533 - INFO - W-8 LLM 响应内容: {
+    "item": "购买羽绒服",
+    "category": "todo",
+    "start_ts": "2026-02-21 17:52:09",
+    "end_ts": "",
+    "deadline_ts": "",
+    "reminder_ts": "",
+    "recurrence": "",
+    "location": "商场",
+    "p...
+2026-03-10 23:30:06,609 - INFO - LLM Response Code: 200
+2026-03-10 23:30:06,610 - INFO - W-8 LLM 响应内容: {
+    "item": "Speaker 3出差",
+    "category": "schedule",
+    "start_ts": "2026-02-21 17:52:09",
+    "end_ts": "",
+    "deadline_ts": "",
+    "reminder_ts": "",
+    "recurrence": "",
+    "location": ""...
+2026-03-10 23:32:04,023 - INFO - Action Extraction Prompt Length: 1455
+2026-03-10 23:32:04,023 - INFO - Agent Information: deepseek-v3
+2026-03-10 23:32:13,102 - INFO - LLM Response Code: 200
+2026-03-10 23:32:13,103 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260221175209_1",
+            "action": "设置备忘",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-03-10 23:32:16,335 - INFO - LLM Response Code: 200
+2026-03-10 23:32:16,336 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及设置备忘，与MemoExtractionWorker的能力定义中的'设置提醒'、'记录未来事件'等功能相匹配，且关键词'备忘'也在其定义的关键词列表中。",
+  "confidence": 0.95
+}...
+2026-03-10 23:32:19,137 - INFO - LLM Response Code: 200
+2026-03-10 23:32:19,138 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及设置备忘，符合MemoExtractionWorker的能力定义中的'设置提醒'和'记录未来事件'等能力，且关键词和输入模式与请求匹配。",
+  "confidence": 0.95
+}...
+2026-03-10 23:34:23,361 - INFO - Action Extraction Prompt Length: 1455
+2026-03-10 23:34:23,362 - INFO - Agent Information: deepseek-v3
+2026-03-10 23:34:30,643 - INFO - LLM Response Code: 200
+2026-03-10 23:34:30,644 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260221175209_1",
+            "action": "设置备忘",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-03-10 23:34:33,273 - INFO - LLM Response Code: 200
+2026-03-10 23:34:33,273 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及设置备忘，符合MemoExtractionWorker的能力定义中的关键词和输入模式，特别是与'设置提醒'、'记录未来事件'等能力相匹配。",
+  "confidence": 0.95
+}...
+2026-03-10 23:34:35,354 - INFO - LLM Response Code: 200
+2026-03-10 23:34:35,355 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及设置备忘，符合MemoExtractionWorker的能力定义中的关键词和输入模式，特别是与'设置提醒'、'记录未来事件'等能力相匹配。",
+  "confidence": 0.95
+}...
+2026-03-10 23:36:17,693 - INFO - LLM Response Code: 200
+2026-03-10 23:36:17,693 - INFO - W-8 LLM 响应内容: {
+    "item": "购买羽绒服",
+    "category": "todo",
+    "start_ts": "",
+    "end_ts": "",
+    "deadline_ts": "",
+    "reminder_ts": "",
+    "recurrence": "",
+    "location": "商场",
+    "participants": ["Spe...
+2026-03-10 23:37:31,894 - INFO - LLM Response Code: 200
+2026-03-10 23:37:31,894 - INFO - W-8 LLM 响应内容: {
+    "item": "Speaker 3出差",
+    "category": "schedule",
+    "start_ts": "2026-02-21 17:52:09",
+    "end_ts": "",
+    "deadline_ts": "",
+    "reminder_ts": "",
+    "recurrence": "",
+    "location": ""...
+2026-03-10 23:46:44,123 - INFO - Action Extraction Prompt Length: 1455
+2026-03-10 23:46:44,123 - INFO - Agent Information: deepseek-v3
+2026-03-10 23:46:51,203 - INFO - LLM Response Code: 200
+2026-03-10 23:46:51,203 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260221175209_1",
+            "action": "设置备忘",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-03-10 23:47:00,718 - INFO - LLM Response Code: 200
+2026-03-10 23:47:00,718 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及设置备忘，符合MemoExtractionWorker的能力定义中的关键词和输入模式，特别是与'设置提醒'、'记录未来事件'等能力相匹配。",
+  "confidence": 0.95
+}...
+2026-03-10 23:47:02,768 - INFO - LLM Response Code: 200
+2026-03-10 23:47:02,768 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及设置备忘，符合MemoExtractionWorker的能力定义中的关键词和输入模式，特别是与'设置提醒'、'记录未来事件'等能力相匹配。",
+  "confidence": 0.95
+}...
+2026-03-10 23:48:38,082 - INFO - LLM Response Code: 200
+2026-03-10 23:48:38,082 - INFO - W-8 LLM 响应内容: {
+    "item": "购买羽绒服",
+    "category": "delegation",
+    "start_ts": "",
+    "end_ts": "",
+    "deadline_ts": "",
+    "reminder_ts": "",
+    "recurrence": "",
+    "location": "商场",
+    "participants":...
+2026-03-10 23:48:44,000 - INFO - LLM Response Code: 200
+2026-03-10 23:48:44,001 - INFO - W-8 LLM 响应内容: {
+    "item": "Speaker 3出差",
+    "category": "schedule",
+    "start_ts": "2026-02-21 17:52:09",
+    "end_ts": "",
+    "deadline_ts": "",
+    "reminder_ts": "",
+    "recurrence": "",
+    "location": ""...

@@ -35,7 +35,7 @@ class ActionExtractorWorker:
         history_actions = None
         start_time = transcription_data.get("start_time", "")
 
-        prompt = self.prompt_template.replace("{full_text}", full_text).replace("{request_maker}", request_maker).replace("{participants}", ", ".join(participants)).replace("{history_actions}", history_actions or "").replace("{start_time}", str(start_time) )
+        prompt = self.prompt_template.replace("{full_text}", full_text).replace("{participants}", ", ".join(participants)).replace("{history_actions}", history_actions or "").replace("{start_time}", str(start_time) )
         
         fallback_logger.logger.info(f"Action Extraction Prompt Length: {len(prompt)}")
         fallback_logger.logger.info(f"Agent Information: {self.config['llm']['extraction_model']}")

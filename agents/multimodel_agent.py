@@ -151,10 +151,7 @@ class EventDescriptionAgent:
                 try:
                     out_dir = Path(folder_path)
                     out_dir.mkdir(parents=True, exist_ok=True)
-                    out_file = out_dir / "camera_data.json"
-                    with out_file.open("w", encoding="utf-8") as f:
-                        json.dump(parsed, f, ensure_ascii=False, indent=2)
-                    logging.info(f"Saved camera data to {out_file}")
+                    
                 except Exception as se:
                     logging.error(f"Failed to save camera_data.json: {se}")
                 return parsed
