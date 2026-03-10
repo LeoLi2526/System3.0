@@ -73,7 +73,7 @@ def process_interaction(text_input=None):
             print(f"动作 #{i+1} [ID: {result.get('id', 'N/A')}]")
             
             # 显示详细信息以便用户判断
-            original_desc = result.get('original_description', {})
+            original_desc = result.get('source_description', {})
             details = original_desc.get('details', '无详细描述')
             
             print(f"详情: {details}")

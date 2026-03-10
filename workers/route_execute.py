@@ -1,4 +1,5 @@
 from utils.load_selector import load_config, load_prompt_template, call_llm_dashscope
+from agents.multimodel_agent import EventDescriptionAgent
 from typing import Optional, List, Dict, Any
 import os
 import json
@@ -11,6 +12,63 @@ config_path = os.getenv("CONFIG_PATH")
 class RouteExecuter:
     def __init__(self):
         self.config = load_config(config_path)
+        
+
+    def _safe_filename(self, s: Any) -> str:
+        """将任意值转换为适合作为文件/目录名的安全字符串。"""
+        if s is None:
+            return "unknown"
+        text = str(s).strip() or "unknown"
+        text = re.sub(r"\s+", "_", text)
+        # 仅保留常见安全字符
+        text = re.sub(r"[^0-9A-Za-z_\-\u4e00-\u9fff]", "-", text)
+        # 避免过长路径
+        return text[:80]
+
+    def _persist_memo_output(self, action_id: Any, merged_response: Dict[str, Any]) -> None:
+        """将 memo 最终输出按 source_request_maker/source_start_time 落盘到 output 目录。"""
+        try:
+            request_maker = merged_response.get("source_request_maker", "unknown")
+            start_time = merged_response.get("source_start_time", "unknown")
+
+            maker_part = self._safe_filename(request_maker)
+            time_part = self._safe_filename(start_time)
+            action_part = self._safe_filename(action_id)
+
+            base_dir = os.path.join("output", "memo_extraction", maker_part, time_part)
+            os.makedirs(base_dir, exist_ok=True)
+
+
+            file_path = os.path.join(base_dir, f"{action_part}.json")
+            with open(file_path, "w", encoding="utf-8") as f:
+                json.dump(merged_response, f, ensure_ascii=False, indent=2)
+        except Exception as e:
+            # 落盘失败不影响主流程
+            print(f"[WARN] memo 输出保存失败: {e}")
+
+    def _build_final_response(self, worker_type_name: str, action_id: Any, response: Any, action_extractor_result: Dict[str, Any]) -> Dict[str, Any]:
+        if worker_type_name != "MemoExtractionWorker":
+            return {action_id: response}
+
+        metadata = {
+            "source_request_maker": action_extractor_result.get("request_maker", []),
+            "source_start_time": action_extractor_result.get("start_time", ""),
+            "source_description": action_extractor_result.get("descriptions", {})
+        }
+
+        if isinstance(response, dict):
+            merged_response = {**response, **metadata}
+            self._persist_memo_output(action_id, merged_response)
+        else:
+            merged_response = {
+                "worker_output": response,
+                **metadata
+            }
+
+            # 非 dict 情况也落盘，便于排查（字段名保持一致）
+            self._persist_memo_output(action_id, merged_response)
+
+        return {action_id: merged_response}
 
 
     def execute(self, worker_types: List[Dict[str, List]], action_extractor_results: Dict[str, Any]) -> List[Dict[str, Any]]:
@@ -46,7 +104,9 @@ class RouteExecuter:
                 # 用户确认环节
                 user_input = input("结果是否满意？(y/输入修改意见): ").strip()  
                 if user_input.lower() in ['y', 'yes', '']:
-                    final_responses.append({id:response})
+                    final_responses.append(
+                        self._build_final_response(worker_type_name, id, response, action_extractor_result)
+                    )
                     print("结果已确认。")
                     break
                 else:

@@ -1,9 +1,0 @@
-角色定位：VolumeControlWorker
-输入数据：{descriptions}
-注意事项：
-{需要明确音乐来源（如设备名称、应用名称）;
-需要明确音量调整的具体幅度（如百分比或相对值）;
-需要确认调整后的音量是否符合用户预期;
-需要记录操作时间以便后续查询}
-请严格按照以下JSON格式输出：
-{'action': '', 'status': '', 'volume_level': '', 'confidence': ''}

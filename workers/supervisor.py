@@ -29,6 +29,9 @@ class SupervisorWorker:
         返回: (以ID为键的动作提取结果字典, 包含分类信息的完整结果列表)
         """
         action_extractor_list = self.extract_actions(text_input)
+        if not isinstance(action_extractor_list, list):
+            action_extractor_list = []
+
         # 将列表转换为字典，以ID为键，方便后续查找
         action_extractor_results = {item['id']: item for item in action_extractor_list if 'id' in item}
         
@@ -40,10 +43,10 @@ class SupervisorWorker:
             # 组合基本信息和分类结果
             plus_information = {
                 "id": action_extractor_result.get("id", ""),
-                "request_maker": action_extractor_result.get("request_maker", []),
-                "start_time": action_extractor_result.get("start_time", ""),
+                "source_request_maker": action_extractor_result.get("request_maker", []),
+                "source_start_time": action_extractor_result.get("start_time", ""),
                 # 保留原始描述以便查看
-                "original_description": action_extractor_result.get("descriptions", {}) 
+                "source_description": action_extractor_result.get("descriptions", {}) 
             }
             
             classifier_full_result = {**plus_information, **classifier_result}
