@@ -1,0 +1,3545 @@
+2026-02-10 01:01:25,757 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 01:01:25,758 - INFO - Agent Information: deepseek-v3
+2026-02-10 01:01:37,056 - INFO - LLM Response Code: 200
+2026-02-10 01:01:37,056 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 01:01:38,567 - INFO - LLM Response Code: 200
+2026-02-10 01:01:38,567 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 1.0
+}...
+2026-02-10 01:01:40,025 - INFO - LLM Response Code: 200
+2026-02-10 01:01:40,025 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求明确提到'文本生成'，与TextGenerationWorker的能力定义完全匹配",
+  "confidence": 1.0
+}...
+2026-02-10 01:01:42,763 - INFO - LLM Response Code: 200
+2026-02-10 01:01:42,764 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其input_patterns也匹配'委托.*'模式",
+  "confidence": 0.95
+}...
+2026-02-10 01:02:42,616 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 01:02:42,616 - INFO - Agent Information: deepseek-v3
+2026-02-10 01:02:53,242 - INFO - LLM Response Code: 200
+2026-02-10 01:02:53,242 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 01:02:54,573 - INFO - LLM Response Code: 200
+2026-02-10 01:02:54,574 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 01:02:56,518 - INFO - LLM Response Code: 200
+2026-02-10 01:02:56,519 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力匹配",
+  "confidence": 1.0
+}...
+2026-02-10 01:02:58,852 - INFO - LLM Response Code: 200
+2026-02-10 01:02:58,853 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且符合MemoExtractionWorker的input_patterns中的'委托.*'模式，该Worker具备'委托任务分配'能力",
+  "confidence": 0.95
+}...
+2026-02-10 01:03:18,820 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 01:03:18,820 - INFO - Agent Information: deepseek-v3
+2026-02-10 01:03:29,287 - INFO - LLM Response Code: 200
+2026-02-10 01:03:29,288 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 01:03:32,180 - INFO - LLM Response Code: 200
+2026-02-10 01:03:32,180 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 01:04:38,566 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 01:04:38,566 - INFO - Agent Information: deepseek-v3
+2026-02-10 01:04:50,079 - INFO - LLM Response Code: 200
+2026-02-10 01:04:50,079 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 01:04:51,471 - INFO - LLM Response Code: 200
+2026-02-10 01:04:51,471 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 1.0
+}...
+2026-02-10 01:05:41,281 - INFO - LLM Response Code: 200
+2026-02-10 01:05:41,281 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker具备创作文本内容、生成教程步骤等相关能力，与请求高度匹配",
+  "confidence": 0.95
+}...
+2026-02-10 01:06:01,147 - INFO - LLM Response Code: 200
+2026-02-10 01:06:01,147 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其keywords和input_patterns也匹配该请求",
+  "confidence": 0.95
+}...
+2026-02-10 01:06:57,109 - ERROR - {"timestamp": "2026-02-10T01:06:44.450405", "source": "prompt_selector", "error": "提示模板 加载失败:[Errno 2] No such file or directory: 'utils/templates/prompt_templates/prompt_creator.txt'"}
+2026-02-10 01:08:01,688 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 01:08:01,688 - INFO - Agent Information: deepseek-v3
+2026-02-10 01:08:12,732 - INFO - LLM Response Code: 200
+2026-02-10 01:08:12,733 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 01:08:14,472 - INFO - LLM Response Code: 200
+2026-02-10 01:08:14,472 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 01:08:16,842 - INFO - LLM Response Code: 200
+2026-02-10 01:08:16,842 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker的能力包括创作文本内容、生成教程步骤等，与用户请求完全匹配",
+  "confidence": 1.0
+}...
+2026-02-10 01:08:23,890 - INFO - LLM Response Code: 200
+2026-02-10 01:08:23,890 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含'委托'关键词，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其keywords和input_patterns也匹配该请求",
+  "confidence": 0.95
+}...
+2026-02-10 01:11:07,644 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 01:11:07,645 - INFO - Agent Information: deepseek-v3
+2026-02-10 01:11:15,720 - INFO - LLM Response Code: 200
+2026-02-10 01:11:15,721 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 01:11:17,563 - INFO - LLM Response Code: 200
+2026-02-10 01:11:17,564 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 1.0
+}...
+2026-02-10 01:11:19,202 - INFO - LLM Response Code: 200
+2026-02-10 01:11:19,202 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力定义相匹配",
+  "confidence": 1.0
+}...
+2026-02-10 01:11:21,557 - INFO - LLM Response Code: 200
+2026-02-10 01:11:21,557 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力中包含'委托任务分配'，与用户请求最匹配",
+  "confidence": 0.9
+}...
+2026-02-10 01:12:36,822 - INFO - LLM Response Code: 200
+2026-02-10 01:12:36,823 - INFO - W-8 LLM 响应内容: {
+    "prompt": "请将当前播放的音乐音量调低至30%，并设置定时在明天早上8点自动关闭音乐播放器，以确保为明天的会议创造一个安静的准备环境。",
+    "reason": "当前需求的核心是调整音乐音量以准备会议，这涉及音频设备控制和时间触发功能。已有的MemoExtractionWorker专注于信息记录和任务管理，TextGenerationWorker专注于文本创作，两者都...
+2026-02-10 01:21:10,939 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 01:21:10,939 - INFO - Agent Information: deepseek-v3
+2026-02-10 01:21:20,115 - INFO - LLM Response Code: 200
+2026-02-10 01:21:20,116 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 01:21:21,929 - INFO - LLM Response Code: 200
+2026-02-10 01:21:21,929 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 01:21:26,218 - INFO - LLM Response Code: 200
+2026-02-10 01:21:26,218 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求明确提到'文本生成'，且TextGenerationWorker的能力定义中包含'创作文本内容'等与文本生成相关的功能",
+  "confidence": 1.0
+}...
+2026-02-10 01:21:28,952 - INFO - LLM Response Code: 200
+2026-02-10 01:21:28,953 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求为'设置提醒'，属于MemoExtractionWorker的能力范围，该Worker具备设置提醒的功能，并且关键词和输入模式也匹配。",
+  "confidence": 0.95
+}...
+2026-02-10 01:21:48,364 - INFO - LLM Response Code: 200
+2026-02-10 01:21:48,365 - INFO - W-8 LLM 响应内容: {
+    "worker_type": "AudioControlWorker",
+    "prompt": "你是一个音频控制助手，专门负责调整设备音量以满足用户需求。当收到音量调整请求时，你需要立即执行以下操作：\n1. 确认当前环境是否允许音量调整（如会议模式、夜间模式等）\n2. 根据请求内容精确调整音量级别（如降低到30%基础音量）\n3. 提供操作确认反馈\n4. 记录操作日志以备...
+2026-02-10 01:26:05,761 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 01:26:05,761 - INFO - Agent Information: deepseek-v3
+2026-02-10 01:26:16,954 - INFO - LLM Response Code: 200
+2026-02-10 01:26:16,954 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 01:26:18,692 - INFO - LLM Response Code: 200
+2026-02-10 01:26:18,692 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 01:26:21,047 - INFO - LLM Response Code: 200
+2026-02-10 01:26:21,048 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker的能力包括创作文本内容、生成教程步骤等，与用户请求匹配",
+  "confidence": 0.9
+}...
+2026-02-10 01:26:23,293 - INFO - LLM Response Code: 200
+2026-02-10 01:26:23,293 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其input_patterns也匹配'委托.*'模式",
+  "confidence": 0.95
+}...
+2026-02-10 01:26:35,508 - INFO - LLM Response Code: 200
+2026-02-10 01:26:35,508 - INFO - W-8 LLM 响应内容: {
+    "worker_type": "AudioControlWorker",
+    "prompt": "你是一个音频控制助手，专门负责调整设备音量以满足用户需求。当收到音量调整请求时，你需要根据以下输入信息执行操作：\n\n输入数据占位符：\n- 'action_id': 唯一标识本次请求的ID\n- 'request_time': 请求发起的时间戳\n- 'requester': 提...
+2026-02-10 01:30:55,905 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 01:30:55,905 - INFO - Agent Information: deepseek-v3
+2026-02-10 01:31:05,267 - INFO - LLM Response Code: 200
+2026-02-10 01:31:05,271 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 01:31:06,432 - INFO - LLM Response Code: 200
+2026-02-10 01:31:06,432 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 01:31:08,239 - INFO - LLM Response Code: 200
+2026-02-10 01:31:08,240 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力定义相匹配",
+  "confidence": 1.0
+}...
+2026-02-10 01:31:09,976 - INFO - LLM Response Code: 200
+2026-02-10 01:31:09,977 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力中包含'委托任务分配'，与用户请求匹配。",
+  "confidence": 0.9
+}...
+2026-02-10 01:31:14,410 - INFO - LLM Response Code: 200
+2026-02-10 01:31:14,410 - INFO - W-8 LLM 响应内容: {
+    "worker_type": "AudioControlWorker",
+    "prompt": "你是一个音频控制助手，专门负责调整音频设备的音量以满足用户需求。请根据以下信息执行操作：\n1. 需求描述：[details]\n2. 请求发起者：[request_maker]\n3. 请求时间：[start_time]\n\n请按照以下JSON格式输出执行结果：\n{\n  \"...
+2026-02-10 01:33:07,574 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 01:33:07,574 - INFO - Agent Information: deepseek-v3
+2026-02-10 01:36:46,197 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 01:36:46,198 - INFO - Agent Information: deepseek-v3
+2026-02-10 01:36:54,913 - INFO - LLM Response Code: 200
+2026-02-10 01:36:54,913 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 01:36:56,556 - INFO - LLM Response Code: 200
+2026-02-10 01:36:56,556 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 01:36:58,704 - INFO - LLM Response Code: 200
+2026-02-10 01:36:58,704 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker具备创作文本内容、生成教程步骤等能力，与请求高度匹配",
+  "confidence": 0.95
+}...
+2026-02-10 01:37:00,441 - INFO - LLM Response Code: 200
+2026-02-10 01:37:00,442 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及'委托任务'，属于MemoExtractionWorker的关键词和能力范围",
+  "confidence": 0.9
+}...
+2026-02-10 01:37:08,737 - INFO - LLM Response Code: 200
+2026-02-10 01:37:08,737 - INFO - W-8 LLM 响应内容: {
+    "worker_type": "AudioControlWorker",
+    "prompt": "你是一个音频控制助手，专门负责调整设备音量以满足用户需求。请根据以下输入信息执行音量调整操作：\n\n输入数据：{\n  \"request_maker\": \"{request_maker}\",\n  \"action_reason\": \"{reason}\",\n  \"...
+2026-02-10 01:40:25,289 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 01:40:25,290 - INFO - Agent Information: deepseek-v3
+2026-02-10 01:40:32,947 - INFO - LLM Response Code: 200
+2026-02-10 01:40:32,948 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 01:40:34,924 - INFO - LLM Response Code: 200
+2026-02-10 01:40:34,925 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 01:40:37,093 - INFO - LLM Response Code: 200
+2026-02-10 01:40:37,094 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求明确提到'文本生成'，且TextGenerationWorker的能力定义中包含'创作文本内容'等与文本生成相关的功能",
+  "confidence": 1.0
+}...
+2026-02-10 01:40:39,279 - INFO - LLM Response Code: 200
+2026-02-10 01:40:39,280 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能",
+  "confidence": 0.95
+}...
+2026-02-10 01:40:49,012 - INFO - LLM Response Code: 200
+2026-02-10 01:40:49,012 - INFO - W-8 LLM 响应内容: {
+    "worker_type": "AudioControlWorker",
+    "prompt": "你是一个音频控制助手，专门负责调节设备音量以满足用户需求。当收到以下格式的输入时，请立即执行音量调节操作：\n\n输入格式：\n{\n  \"request_maker\": \"[说话者名称]\",\n  \"details\": \"[具体音量调节要求]\",\n  \"star...
+2026-02-10 01:42:14,328 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 01:42:14,328 - INFO - Agent Information: deepseek-v3
+2026-02-10 01:42:23,005 - INFO - LLM Response Code: 200
+2026-02-10 01:42:23,006 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 01:42:25,055 - INFO - LLM Response Code: 200
+2026-02-10 01:42:25,055 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 01:42:27,321 - INFO - LLM Response Code: 200
+2026-02-10 01:42:27,321 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力定义相匹配",
+  "confidence": 1.0
+}...
+2026-02-10 01:42:29,481 - INFO - LLM Response Code: 200
+2026-02-10 01:42:29,481 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其input_patterns也匹配'委托.*'模式",
+  "confidence": 0.95
+}...
+2026-02-10 01:42:35,396 - INFO - LLM Response Code: 200
+2026-02-10 01:42:35,397 - INFO - W-8 LLM 响应内容: {
+    "worker_type": "AudioControlWorker",
+    "prompt": "你是一个音频控制助手，专门负责处理与音频设备相关的调节请求。当前需要你将音乐音量调低，以便为明天的会议做好准备。请根据以下输入信息执行操作：\n\n- 操作类型：音量调节\n- 调节方向：降低\n- 调节目的：为会议做准备\n- 执行时间：立即\n\n请按照以下JSON格式输出执行结...
+2026-02-10 01:50:21,933 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 01:50:21,935 - INFO - Agent Information: deepseek-v3
+2026-02-10 01:50:32,000 - INFO - LLM Response Code: 200
+2026-02-10 01:50:32,001 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 01:50:33,269 - INFO - LLM Response Code: 200
+2026-02-10 01:50:33,270 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 01:50:35,989 - INFO - LLM Response Code: 200
+2026-02-10 01:50:35,989 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力定义相匹配",
+  "confidence": 1.0
+}...
+2026-02-10 01:50:37,964 - INFO - LLM Response Code: 200
+2026-02-10 01:50:37,964 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及'委托任务'，符合MemoExtractionWorker的关键词'委托'和能力'委托任务分配'",
+  "confidence": 0.9
+}...
+2026-02-10 01:50:42,452 - INFO - LLM Response Code: 200
+2026-02-10 01:50:42,452 - INFO - W-8 LLM 响应内容: {
+    "worker_type": "AudioControlWorker",
+    "prompt": "你是一个音频控制助手，专门负责调整设备音量以满足用户需求。当收到{"full_description"}时，你需要立即将背景音乐音量调低至适宜会议准备的水平，并确保调整过程不会干扰其他正在进行的工作。若用户有特殊要求{"user_advice"}，则优先按照用户指示执行。完成后需反馈...
+2026-02-10 01:50:42,452 - ERROR - W-8 LLM 调用异常: Expecting ',' delimiter: line 3 column 50 (char 92)
+Traceback (most recent call last):
+  File "/home/leoli/Downloads_for_ai/Programs/System2.0/utils/load_selector.py", line 50, in call_llm_dashscope
+    result = json.loads(cleaned_result)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 353, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 3 column 50 (char 92)
+2026-02-10 01:51:21,709 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 01:51:21,710 - INFO - Agent Information: deepseek-v3
+2026-02-10 01:51:30,039 - INFO - LLM Response Code: 200
+2026-02-10 01:51:30,039 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 01:51:31,704 - INFO - LLM Response Code: 200
+2026-02-10 01:51:31,704 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 01:51:33,630 - INFO - LLM Response Code: 200
+2026-02-10 01:51:33,630 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求为'文本生成'，与TextGenerationWorker的能力'创作文本内容'等相匹配",
+  "confidence": 0.9
+}...
+2026-02-10 01:51:35,790 - INFO - LLM Response Code: 200
+2026-02-10 01:51:35,790 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其关键词列表和输入模式均匹配该请求",
+  "confidence": 0.95
+}...
+2026-02-10 01:51:42,456 - INFO - LLM Response Code: 200
+2026-02-10 01:51:42,458 - INFO - W-8 LLM 响应内容: {
+    "worker_type": "AudioControlWorker",
+    "prompt": "You are an AudioControlWorker specialized in managing audio settings in smart environments. Your primary responsibility is to adjust audio par...
+2026-02-10 01:57:20,107 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 01:57:20,108 - INFO - Agent Information: deepseek-v3
+2026-02-10 01:57:30,084 - INFO - LLM Response Code: 200
+2026-02-10 01:57:30,084 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 01:57:31,406 - INFO - LLM Response Code: 200
+2026-02-10 01:57:31,407 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 01:57:33,375 - INFO - LLM Response Code: 200
+2026-02-10 01:57:33,375 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker具备创作文本内容、生成教程步骤等相关能力，与请求最匹配",
+  "confidence": 0.95
+}...
+2026-02-10 01:57:35,809 - INFO - LLM Response Code: 200
+2026-02-10 01:57:35,810 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含'委托'关键词，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其关键词列表和输入模式均匹配该请求",
+  "confidence": 0.95
+}...
+2026-02-10 01:58:31,786 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 01:58:31,786 - INFO - Agent Information: deepseek-v3
+2026-02-10 01:58:40,729 - INFO - LLM Response Code: 200
+2026-02-10 01:58:40,730 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 01:58:42,777 - INFO - LLM Response Code: 200
+2026-02-10 01:58:42,778 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 1.0
+}...
+2026-02-10 01:58:44,395 - INFO - LLM Response Code: 200
+2026-02-10 01:58:44,395 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker的能力包括创作文本内容、生成教程步骤等，与用户请求匹配",
+  "confidence": 1.0
+}...
+2026-02-10 01:58:47,819 - INFO - LLM Response Code: 200
+2026-02-10 01:58:47,819 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且符合MemoExtractionWorker的input_patterns中的'委托.*'模式，该Worker具备'委托任务分配'的能力",
+  "confidence": 0.95
+}...
+2026-02-10 01:59:41,792 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 01:59:41,792 - INFO - Agent Information: deepseek-v3
+2026-02-10 01:59:50,564 - INFO - LLM Response Code: 200
+2026-02-10 01:59:50,565 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 01:59:52,201 - INFO - LLM Response Code: 200
+2026-02-10 01:59:52,201 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 01:59:54,215 - INFO - LLM Response Code: 200
+2026-02-10 01:59:54,215 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力定义相匹配",
+  "confidence": 1.0
+}...
+2026-02-10 01:59:56,604 - INFO - LLM Response Code: 200
+2026-02-10 01:59:56,605 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其关键词列表和输入模式均匹配该请求",
+  "confidence": 0.95
+}...
+2026-02-10 02:00:42,055 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 02:00:42,055 - INFO - Agent Information: deepseek-v3
+2026-02-10 02:00:52,630 - INFO - LLM Response Code: 200
+2026-02-10 02:00:52,630 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 02:00:54,472 - INFO - LLM Response Code: 200
+2026-02-10 02:00:54,472 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 02:00:56,393 - INFO - LLM Response Code: 200
+2026-02-10 02:00:56,393 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力定义和关键词匹配",
+  "confidence": 0.9
+}...
+2026-02-10 02:00:58,484 - INFO - LLM Response Code: 200
+2026-02-10 02:00:58,484 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中包含'委托任务分配'，与用户请求匹配。",
+  "confidence": 0.9
+}...
+2026-02-10 02:05:11,767 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 02:05:11,767 - INFO - Agent Information: deepseek-v3
+2026-02-10 02:05:22,227 - INFO - LLM Response Code: 200
+2026-02-10 02:05:22,228 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 02:05:23,864 - INFO - LLM Response Code: 200
+2026-02-10 02:05:23,864 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 02:05:26,014 - INFO - LLM Response Code: 200
+2026-02-10 02:05:26,014 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker的能力包括创作文本内容、生成教程步骤等，与用户请求匹配",
+  "confidence": 0.9
+}...
+2026-02-10 02:05:28,061 - INFO - LLM Response Code: 200
+2026-02-10 02:05:28,062 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其keywords和input_patterns也匹配该请求。",
+  "confidence": 0.95
+}...
+2026-02-10 02:08:16,013 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 02:08:16,013 - INFO - Agent Information: deepseek-v3
+2026-02-10 02:08:25,005 - INFO - LLM Response Code: 200
+2026-02-10 02:08:25,005 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 02:08:26,745 - INFO - LLM Response Code: 200
+2026-02-10 02:08:26,746 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 02:08:28,405 - INFO - LLM Response Code: 200
+2026-02-10 02:08:28,406 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求明确提到'文本生成'，且TextGenerationWorker的能力定义中包含'创作文本内容'等与文本生成相关的功能",
+  "confidence": 1.0
+}...
+2026-02-10 02:08:30,934 - INFO - LLM Response Code: 200
+2026-02-10 02:08:30,934 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且符合MemoExtractionWorker的输入模式'委托.*'，该Worker具备'委托任务分配'能力",
+  "confidence": 0.95
+}...
+2026-02-10 02:08:35,770 - INFO - LLM Response Code: 200
+2026-02-10 02:08:35,771 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "音频调节助手，专门负责处理与音频设备控制相关的请求，包括音量调整、播放控制等",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点",
+                "用户意见": "None"
+ ...
+2026-02-10 02:10:11,494 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 02:10:11,495 - INFO - Agent Information: deepseek-v3
+2026-02-10 02:10:22,459 - INFO - LLM Response Code: 200
+2026-02-10 02:10:22,459 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 02:10:24,199 - INFO - LLM Response Code: 200
+2026-02-10 02:10:24,199 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 1.0
+}...
+2026-02-10 02:10:26,758 - INFO - LLM Response Code: 200
+2026-02-10 02:10:26,759 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求明确提到'文本生成'，且TextGenerationWorker的能力定义中包含'创作文本内容'等与文本生成相关的功能",
+  "confidence": 1.0
+}...
+2026-02-10 02:10:28,601 - INFO - LLM Response Code: 200
+2026-02-10 02:10:28,601 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及'委托任务'，符合MemoExtractionWorker的关键词'委托'和能力'委托任务分配'",
+  "confidence": 0.9
+}...
+2026-02-10 02:10:33,898 - INFO - LLM Response Code: 200
+2026-02-10 02:10:33,898 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "音频调节助手，专门负责处理与音频设备音量调节相关的请求，确保环境音量符合用户需求",
+            "input_data": {
+                "用户需求": "Speaker 2 请求将音乐调小一点，以便为明天的会议做准备",
+                "...
+2026-02-10 02:14:26,308 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 02:14:26,308 - INFO - Agent Information: deepseek-v3
+2026-02-10 02:14:37,429 - INFO - LLM Response Code: 200
+2026-02-10 02:14:37,430 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 02:14:39,170 - INFO - LLM Response Code: 200
+2026-02-10 02:14:39,170 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 02:14:41,892 - INFO - LLM Response Code: 200
+2026-02-10 02:14:41,892 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker具备创作文本内容的能力，且其关键词和输入模式与请求匹配",
+  "confidence": 0.9
+}...
+2026-02-10 02:14:43,983 - INFO - LLM Response Code: 200
+2026-02-10 02:14:43,984 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含'委托'关键词，且MemoExtractionWorker的能力中包含'委托任务分配'，与用户请求最匹配",
+  "confidence": 0.9
+}...
+2026-02-10 02:14:53,098 - INFO - LLM Response Code: 200
+2026-02-10 02:14:53,099 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "环境调节助手，负责根据用户需求调整环境参数（如音量、光线等）以优化工作或休息条件",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，核心目的是为了准备明天的会议",
+               ...
+2026-02-10 02:14:53,099 - ERROR - W-8 LLM 调用异常: Extra data: line 16 column 1 (char 502)
+Traceback (most recent call last):
+  File "/home/leoli/Downloads_for_ai/Programs/System2.0/utils/load_selector.py", line 50, in call_llm_dashscope
+    result = json.loads(cleaned_result)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 340, in decode
+    raise JSONDecodeError("Extra data", s, end)
+json.decoder.JSONDecodeError: Extra data: line 16 column 1 (char 502)
+2026-02-10 02:15:07,705 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 02:15:07,705 - INFO - Agent Information: deepseek-v3
+2026-02-10 02:15:18,697 - INFO - LLM Response Code: 200
+2026-02-10 02:15:18,697 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 02:15:20,130 - INFO - LLM Response Code: 200
+2026-02-10 02:15:20,130 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 1.0
+}...
+2026-02-10 02:15:22,077 - INFO - LLM Response Code: 200
+2026-02-10 02:15:22,078 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求为'文本生成'，与TextGenerationWorker的能力'创作文本内容'等相匹配",
+  "confidence": 1.0
+}...
+2026-02-10 02:15:23,865 - INFO - LLM Response Code: 200
+2026-02-10 02:15:23,866 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及'委托任务'，属于MemoExtractionWorker的能力范围，且关键词匹配",
+  "confidence": 0.9
+}...
+2026-02-10 02:15:28,016 - INFO - LLM Response Code: 200
+2026-02-10 02:15:28,017 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "音频调节助手，专门负责处理与音频设备相关的调节请求，确保环境音量符合用户需求",
+            "input_data": {
+                "用户需求": "将音乐调小一点，以便明天下午开会时不受干扰",
+                "用户意见": "None...
+2026-02-10 02:16:54,207 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 02:16:54,208 - INFO - Agent Information: deepseek-v3
+2026-02-10 02:17:05,498 - INFO - LLM Response Code: 200
+2026-02-10 02:17:05,499 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 02:17:07,138 - INFO - LLM Response Code: 200
+2026-02-10 02:17:07,138 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 02:17:09,291 - INFO - LLM Response Code: 200
+2026-02-10 02:17:09,291 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker具备创作文本内容的能力，且其关键词和输入模式与用户请求匹配",
+  "confidence": 0.9
+}...
+2026-02-10 02:17:11,335 - INFO - LLM Response Code: 200
+2026-02-10 02:17:11,335 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其keywords和input_patterns也匹配该请求",
+  "confidence": 0.95
+}...
+2026-02-10 02:17:17,419 - INFO - LLM Response Code: 200
+2026-02-10 02:17:17,419 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "环境调节助手，负责根据用户需求调整环境参数以优化工作/生活场景",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，核心目的是为了准备明天的会议",
+                "用户意见": ...
+2026-02-10 02:18:41,710 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 02:18:41,710 - INFO - Agent Information: deepseek-v3
+2026-02-10 02:18:53,019 - INFO - LLM Response Code: 200
+2026-02-10 02:18:53,020 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 02:18:54,719 - INFO - LLM Response Code: 200
+2026-02-10 02:18:54,720 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 02:18:56,605 - INFO - LLM Response Code: 200
+2026-02-10 02:18:56,605 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力匹配",
+  "confidence": 1.0
+}...
+2026-02-10 02:18:58,650 - INFO - LLM Response Code: 200
+2026-02-10 02:18:58,650 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其keywords和input_patterns也匹配该请求。",
+  "confidence": 0.9
+}...
+2026-02-10 02:19:03,773 - INFO - LLM Response Code: 200
+2026-02-10 02:19:03,773 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "环境调节助手，负责根据用户需求调整环境参数（如音量、光线等）以适应当前任务需求",
+            "input_data": {
+                "用户需求": "将音乐调小一点，以便准备明天的会议",
+                "用户意见": "None"
+ ...
+2026-02-10 02:34:41,857 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 02:34:41,858 - INFO - Agent Information: deepseek-v3
+2026-02-10 02:34:53,545 - INFO - LLM Response Code: 200
+2026-02-10 02:34:53,545 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 02:34:55,387 - INFO - LLM Response Code: 200
+2026-02-10 02:34:55,388 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 02:34:57,741 - INFO - LLM Response Code: 200
+2026-02-10 02:34:57,741 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求为'文本生成'，与TextGenerationWorker的能力'创作文本内容'等相匹配",
+  "confidence": 1.0
+}...
+2026-02-10 02:34:59,790 - INFO - LLM Response Code: 200
+2026-02-10 02:34:59,790 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含'委托'关键词，且符合MemoExtractionWorker的输入模式和处理能力",
+  "confidence": 0.9
+}...
+2026-02-10 02:35:04,236 - INFO - LLM Response Code: 200
+2026-02-10 02:35:04,236 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "音频调节助手，负责根据用户需求调整音频设备的音量设置，确保环境音量符合特定场合要求",
+            "input_data": {
+                "用户需求": "将音乐调小一点，以便明天下午开会时不受干扰",
+                "用户意见": "N...
+2026-02-10 02:41:28,233 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 02:41:28,233 - INFO - Agent Information: deepseek-v3
+2026-02-10 02:41:38,867 - INFO - LLM Response Code: 200
+2026-02-10 02:41:38,867 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2, Speaker 3",
+    ...
+2026-02-10 02:41:40,464 - INFO - LLM Response Code: 200
+2026-02-10 02:41:40,465 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 1.0
+}...
+2026-02-10 02:41:42,450 - INFO - LLM Response Code: 200
+2026-02-10 02:41:42,450 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力定义相匹配。",
+  "confidence": 1.0
+}...
+2026-02-10 02:41:44,413 - INFO - LLM Response Code: 200
+2026-02-10 02:41:44,413 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含'委托'关键词，且MemoExtractionWorker的能力中包含'委托任务分配'，与用户请求最匹配",
+  "confidence": 0.9
+}...
+2026-02-10 02:41:48,903 - INFO - LLM Response Code: 200
+2026-02-10 02:41:48,904 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "音频调节助手，负责根据用户需求调整音频设备的音量大小",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，以便为明天的会议做准备",
+                "用户意见": "None"
+ ...
+2026-02-10 02:43:07,831 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 02:43:07,832 - INFO - Agent Information: deepseek-v3
+2026-02-10 02:43:19,121 - INFO - LLM Response Code: 200
+2026-02-10 02:43:19,121 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 02:43:21,270 - INFO - LLM Response Code: 200
+2026-02-10 02:43:21,270 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 02:43:23,317 - INFO - LLM Response Code: 200
+2026-02-10 02:43:23,317 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求明确提到'文本生成'，且TextGenerationWorker的能力定义中包含'创作文本内容'等与文本生成相关的功能",
+  "confidence": 1.0
+}...
+2026-02-10 02:43:25,063 - INFO - LLM Response Code: 200
+2026-02-10 02:43:25,063 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及'委托任务'，符合MemoExtractionWorker的关键词'委托'和能力'委托任务分配'",
+  "confidence": 0.9
+}...
+2026-02-10 02:43:31,218 - INFO - LLM Response Code: 200
+2026-02-10 02:43:31,218 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "音频控制助手，负责根据用户需求调整音频设备的音量或播放状态",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点",
+                "用户意见": "None"
+          ...
+2026-02-10 02:45:11,557 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 02:45:11,558 - INFO - Agent Information: deepseek-v3
+2026-02-10 02:45:21,745 - INFO - LLM Response Code: 200
+2026-02-10 02:45:21,746 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 02:45:23,540 - INFO - LLM Response Code: 200
+2026-02-10 02:45:23,540 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 02:45:25,590 - INFO - LLM Response Code: 200
+2026-02-10 02:45:25,591 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker的能力包括创作文本内容、生成教程步骤等，与用户请求匹配",
+  "confidence": 0.9
+}...
+2026-02-10 02:45:27,536 - INFO - LLM Response Code: 200
+2026-02-10 02:45:27,536 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其input_patterns也匹配'委托.*'模式",
+  "confidence": 0.95
+}...
+2026-02-10 02:45:32,863 - INFO - LLM Response Code: 200
+2026-02-10 02:45:32,863 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "VolumeControlWorker是一个专门处理音频调节需求的agent，负责根据用户需求调整设备音量或音频播放设置。",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，以便为明天的会议做准备...
+2026-02-10 02:48:18,008 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 02:48:18,008 - INFO - Agent Information: deepseek-v3
+2026-02-10 02:48:28,491 - INFO - LLM Response Code: 200
+2026-02-10 02:48:28,492 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 02:48:30,212 - INFO - LLM Response Code: 200
+2026-02-10 02:48:30,212 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 02:48:32,139 - INFO - LLM Response Code: 200
+2026-02-10 02:48:32,139 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力匹配",
+  "confidence": 0.9
+}...
+2026-02-10 02:48:34,055 - INFO - LLM Response Code: 200
+2026-02-10 02:48:34,055 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且符合MemoExtractionWorker的输入模式'委托.*'，该Worker具备'委托任务分配'的能力",
+  "confidence": 0.9
+}...
+2026-02-10 02:48:39,291 - INFO - LLM Response Code: 200
+2026-02-10 02:48:39,291 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "音量调节助手，负责根据用户需求调整设备音量，确保环境适宜",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，以便准备明天的会议",
+                "用户意见": "None"
+ ...
+2026-02-10 03:02:06,451 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 03:02:06,451 - INFO - Agent Information: deepseek-v3
+2026-02-10 03:02:17,218 - INFO - LLM Response Code: 200
+2026-02-10 03:02:17,219 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 03:02:18,958 - INFO - LLM Response Code: 200
+2026-02-10 03:02:18,958 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 03:02:21,520 - INFO - LLM Response Code: 200
+2026-02-10 03:02:21,521 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求明确提到'文本生成'，且TextGenerationWorker的能力定义中包含'创作文本内容'等相关功能，与用户请求高度匹配",
+  "confidence": 1.0
+}...
+2026-02-10 03:02:23,874 - INFO - LLM Response Code: 200
+2026-02-10 03:02:23,874 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中包含'委托任务分配'，能够处理此类请求",
+  "confidence": 0.9
+}...
+2026-02-10 03:02:28,688 - INFO - LLM Response Code: 200
+2026-02-10 03:02:28,688 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "音频调节助手，负责根据用户需求调整设备音量",
+            "input_data": {
+                "用户需求": "将音乐调小一点，以便为明天的会议做准备",
+                "用户意见": "None"
+            },
+  ...
+2026-02-10 13:40:19,360 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 13:40:19,360 - INFO - Agent Information: deepseek-v3
+2026-02-10 13:40:28,289 - INFO - LLM Response Code: 200
+2026-02-10 13:40:28,290 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 13:40:30,235 - INFO - LLM Response Code: 200
+2026-02-10 13:40:30,235 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 1.0
+}...
+2026-02-10 13:40:32,275 - INFO - LLM Response Code: 200
+2026-02-10 13:40:32,276 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力定义相匹配",
+  "confidence": 0.9
+}...
+2026-02-10 13:40:34,738 - INFO - LLM Response Code: 200
+2026-02-10 13:40:34,738 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求'设置提醒'属于MemoExtractionWorker的能力范围，该Worker具备'设置提醒'的能力，并且关键词和输入模式也匹配。",
+  "confidence": 0.95
+}...
+2026-02-10 13:40:40,676 - INFO - LLM Response Code: 200
+2026-02-10 13:40:40,676 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "VolumeControlWorker是一个专门负责调整音频设备音量的agent，能够根据用户需求精确调节音量大小，适用于会议准备、娱乐活动等场景。",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一...
+2026-02-10 13:43:08,121 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 13:43:08,121 - INFO - Agent Information: deepseek-v3
+2026-02-10 13:43:17,347 - INFO - LLM Response Code: 200
+2026-02-10 13:43:17,347 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 13:43:19,291 - INFO - LLM Response Code: 200
+2026-02-10 13:43:19,292 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 13:43:21,576 - INFO - LLM Response Code: 200
+2026-02-10 13:43:21,577 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求明确提到'文本生成'，且TextGenerationWorker的能力定义中包含'创作文本内容'等相关能力，与用户请求高度匹配",
+  "confidence": 0.95
+}...
+2026-02-10 13:43:24,821 - INFO - LLM Response Code: 200
+2026-02-10 13:43:24,821 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含'委托'关键词，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其input_patterns也匹配'委托.*'模式",
+  "confidence": 0.95
+}...
+2026-02-10 13:43:32,014 - INFO - LLM Response Code: 200
+2026-02-10 13:43:32,015 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "音量调节助手，负责根据用户需求调整音乐音量，确保环境适宜",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，以便准备明天的会议",
+                "用户意见": "None"
+ ...
+2026-02-10 13:45:54,630 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 13:45:54,630 - INFO - Agent Information: deepseek-v3
+2026-02-10 13:46:06,744 - INFO - LLM Response Code: 200
+2026-02-10 13:46:06,745 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 13:46:09,273 - INFO - LLM Response Code: 200
+2026-02-10 13:46:09,274 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 13:46:11,832 - INFO - LLM Response Code: 200
+2026-02-10 13:46:11,832 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker的能力包括创作文本内容、生成教程步骤等，与用户请求高度匹配",
+  "confidence": 0.95
+}...
+2026-02-10 13:46:14,187 - INFO - LLM Response Code: 200
+2026-02-10 13:46:14,187 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含'委托'关键词，且MemoExtractionWorker的能力中包含'委托任务分配'，与用户请求匹配。",
+  "confidence": 0.9
+}...
+2026-02-10 13:46:27,499 - INFO - LLM Response Code: 200
+2026-02-10 13:46:27,500 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "环境调节助手，专门处理与音频、光照等环境调节相关的请求，确保环境适宜用户当前活动需求",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，核心目的是为了准备明天的会议",
+             ...
+2026-02-10 13:46:27,500 - ERROR - W-8 LLM 调用异常: Extra data: line 22 column 1 (char 687)
+Traceback (most recent call last):
+  File "/home/leoli/Downloads_for_ai/Programs/System2.0/utils/load_selector.py", line 54, in call_llm_dashscope
+    result = json.loads(cleaned_result)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 340, in decode
+    raise JSONDecodeError("Extra data", s, end)
+json.decoder.JSONDecodeError: Extra data: line 22 column 1 (char 687)
+2026-02-10 13:48:24,983 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 13:48:24,983 - INFO - Agent Information: deepseek-v3
+2026-02-10 13:48:37,956 - INFO - LLM Response Code: 200
+2026-02-10 13:48:37,957 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 13:48:39,695 - INFO - LLM Response Code: 200
+2026-02-10 13:48:39,695 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 1.0
+}...
+2026-02-10 13:48:42,288 - INFO - LLM Response Code: 200
+2026-02-10 13:48:42,289 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker具备创作文本内容的能力，且其关键词和输入模式与用户请求匹配",
+  "confidence": 0.9
+}...
+2026-02-10 13:48:44,388 - INFO - LLM Response Code: 200
+2026-02-10 13:48:44,388 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含'委托'关键词，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其keywords和input_patterns也匹配该请求。",
+  "confidence": 0.9
+}...
+2026-02-10 13:48:50,244 - INFO - LLM Response Code: 200
+2026-02-10 13:48:50,244 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "音量调节助手，负责根据用户需求调整设备音量，确保环境适宜",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，目的是为了准备明天的会议",
+                "用户意见": "None...
+2026-02-10 13:50:56,323 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 13:50:56,323 - INFO - Agent Information: deepseek-v3
+2026-02-10 13:51:05,515 - INFO - LLM Response Code: 200
+2026-02-10 13:51:05,515 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 13:51:07,181 - INFO - LLM Response Code: 200
+2026-02-10 13:51:07,182 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 13:51:09,506 - INFO - LLM Response Code: 200
+2026-02-10 13:51:09,506 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求明确提到'文本生成'，且TextGenerationWorker的能力定义中包含'创作文本内容'等与文本生成相关的功能",
+  "confidence": 1.0
+}...
+2026-02-10 13:51:12,271 - INFO - LLM Response Code: 200
+2026-02-10 13:51:12,271 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其input_patterns也匹配'委托.*'的格式",
+  "confidence": 0.95
+}...
+2026-02-10 13:51:19,848 - INFO - LLM Response Code: 200
+2026-02-10 13:51:19,848 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "VolumeControlWorker是一个专门负责调节音频设备音量的agent，能够根据用户需求精确调整音量大小，确保环境音量适合特定场景需求。",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点...
+2026-02-10 13:51:52,925 - INFO - LLM Response Code: 200
+2026-02-10 13:51:52,926 - INFO - W-8 LLM 响应内容: {
+    "content": "春风轻拂绿意浓，\n百花争艳映晴空。\n溪水潺潺歌欢畅，\n蝶舞蜂飞乐无穷。\n新芽破土迎朝阳，\n细雨滋润万物生。\n春回大地添锦绣，\n人间处处是诗情。",
+    "word_count": 56,
+    "confidence": 0.9
+}...
+2026-02-10 13:52:05,081 - INFO - LLM Response Code: 200
+2026-02-10 13:52:05,081 - INFO - W-8 LLM 响应内容: {
+    "item": "Speaker 3明天要去找小王，让他帮忙做一个PPT。委托对象：小王。",
+    "confidence": 0.9
+}...
+2026-02-10 13:58:55,886 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 13:58:55,886 - INFO - Agent Information: deepseek-v3
+2026-02-10 13:59:07,200 - INFO - LLM Response Code: 200
+2026-02-10 13:59:07,200 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 13:59:08,947 - INFO - LLM Response Code: 200
+2026-02-10 13:59:08,947 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 13:59:10,991 - INFO - LLM Response Code: 200
+2026-02-10 13:59:10,991 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力定义相匹配",
+  "confidence": 0.9
+}...
+2026-02-10 13:59:13,856 - INFO - LLM Response Code: 200
+2026-02-10 13:59:13,857 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求为'设置提醒'，属于MemoExtractionWorker的能力范围，该Worker具备'设置提醒'的能力且关键词和输入模式均匹配。",
+  "confidence": 0.95
+}...
+2026-02-10 13:59:20,921 - INFO - LLM Response Code: 200
+2026-02-10 13:59:20,921 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "音频调节助手，负责根据用户需求调整音频设备的音量大小",
+            "input_data": {
+                "用户需求": "Speaker 2 要求将音乐调小一点，以便为明天的会议做准备",
+                "用户意见": "None"
+...
+2026-02-10 13:59:35,260 - INFO - LLM Response Code: 200
+2026-02-10 13:59:35,261 - INFO - W-8 LLM 响应内容: {
+    "content": "春风轻拂绿柳梢，\n百花争艳竞妖娆。\n溪水潺潺歌不断，\n燕子归来筑新巢。\n\n阳光暖暖照大地，\n孩童欢笑放纸鸢。\n一年好景君须记，\n最是春光满人间。",
+    "word_count": 56,
+    "confidence": 0.9
+}...
+2026-02-10 13:59:41,404 - INFO - LLM Response Code: 200
+2026-02-10 13:59:41,404 - INFO - W-8 LLM 响应内容: {
+    "item": "Speaker 3 明天要去找小王，目的是让他帮忙做一个 PPT。委托对象：小王。",
+    "confidence": 1.0
+}...
+2026-02-10 14:02:05,268 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 14:02:05,269 - INFO - Agent Information: deepseek-v3
+2026-02-10 14:02:16,948 - INFO - LLM Response Code: 200
+2026-02-10 14:02:16,948 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 14:02:19,359 - INFO - LLM Response Code: 200
+2026-02-10 14:02:19,359 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 14:02:21,965 - INFO - LLM Response Code: 200
+2026-02-10 14:02:21,966 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker具备创作文本内容的能力，且其关键词和输入模式与用户请求匹配。",
+  "confidence": 0.9
+}...
+2026-02-10 14:02:24,445 - INFO - LLM Response Code: 200
+2026-02-10 14:02:24,445 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力中包含'委托任务分配'，与用户请求最匹配",
+  "confidence": 0.9
+}...
+2026-02-10 14:02:31,351 - INFO - LLM Response Code: 200
+2026-02-10 14:02:31,352 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "音量调节助手，负责根据用户需求调整音乐音量大小",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点",
+                "用户意见": "None"
+            },
+ ...
+2026-02-10 14:03:06,818 - INFO - LLM Response Code: 200
+2026-02-10 14:03:06,818 - INFO - W-8 LLM 响应内容: {
+    "content": "春风轻拂绿意浓，\n百花争艳映晴空。\n溪水潺潺歌欢畅，\n蝶舞蜂飞乐无穷。\n新芽破土迎朝阳，\n纸鸢高飞逐云踪。\n最是一年春好处，\n人间处处焕新容。",
+    "word_count": 56,
+    "confidence": 0.9
+}...
+2026-02-10 14:03:27,297 - INFO - LLM Response Code: 200
+2026-02-10 14:03:27,298 - INFO - W-8 LLM 响应内容: {
+    "item": "Speaker 3明天要去找小王，让他帮忙做一个PPT。委托对象：小王。",
+    "confidence": 1.0
+}...
+2026-02-10 14:07:32,614 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 14:07:32,617 - INFO - Agent Information: deepseek-v3
+2026-02-10 14:07:45,386 - INFO - LLM Response Code: 200
+2026-02-10 14:07:45,387 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 14:07:47,144 - INFO - LLM Response Code: 200
+2026-02-10 14:07:47,144 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 14:07:49,446 - INFO - LLM Response Code: 200
+2026-02-10 14:07:49,446 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力定义相匹配",
+  "confidence": 1.0
+}...
+2026-02-10 14:07:52,417 - INFO - LLM Response Code: 200
+2026-02-10 14:07:52,417 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其keywords和input_patterns也匹配该请求",
+  "confidence": 0.95
+}...
+2026-02-10 14:07:57,421 - INFO - LLM Response Code: 200
+2026-02-10 14:07:57,422 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "音频调节助手，负责根据用户需求调整音频设备的音量大小",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，以便为明天的会议做准备",
+                "用户意见": "None"
+ ...
+2026-02-10 14:08:02,444 - INFO - LLM Response Code: 200
+2026-02-10 14:08:02,444 - INFO - W-8 LLM 响应内容: {
+    "content": "春风轻拂绿意浓，\n百花争艳映晴空。\n溪水潺潺歌不断，\n新燕呢喃入画中。\n\n柳丝摇曳舞翩跹，\n蝶影纷飞戏蕊间。\n最是一年春好处，\n生机盎然满人间。",
+    "word_count": 56,
+    "confidence": 0.95
+}...
+2026-02-10 14:08:11,153 - INFO - LLM Response Code: 200
+2026-02-10 14:08:11,154 - INFO - W-8 LLM 响应内容: {
+    "item": "Speaker 3明天要去找小王，让他帮忙做一个PPT。委托对象：小王。",
+    "confidence": 1.0
+}...
+2026-02-10 14:08:15,918 - INFO - LLM Response Code: 200
+2026-02-10 14:08:15,919 - INFO - W-8 LLM 响应内容: {
+  "current_volume": 50,
+  "environment_noise": "moderate",
+  "meeting_requirement": "clear_communication",
+  "adjusted_volume": 65,
+  "feedback": "Volume has been increased from 50 to 65 to ensure c...
+2026-02-10 16:01:15,143 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 16:01:15,143 - INFO - Agent Information: deepseek-v3
+2026-02-10 16:01:29,260 - INFO - LLM Response Code: 200
+2026-02-10 16:01:29,260 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 16:01:31,391 - INFO - LLM Response Code: 200
+2026-02-10 16:01:31,391 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 16:01:33,956 - INFO - LLM Response Code: 200
+2026-02-10 16:01:33,956 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求明确提到'文本生成'，与TextGenerationWorker的能力定义完全匹配",
+  "confidence": 1.0
+}...
+2026-02-10 16:01:37,537 - INFO - LLM Response Code: 200
+2026-02-10 16:01:37,537 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且符合MemoExtractionWorker的输入模式'委托.*'，该Worker具备'委托任务分配'能力",
+  "confidence": 0.95
+}...
+2026-02-10 16:01:58,634 - INFO - LLM Response Code: 200
+2026-02-10 16:01:58,634 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "环境控制助手，负责根据用户需求调整设备音量等环境参数",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，以便为明天的会议做准备",
+                "用户意见": "None"
+ ...
+2026-02-10 16:02:02,522 - INFO - LLM Response Code: 200
+2026-02-10 16:02:02,522 - INFO - W-8 LLM 响应内容: {
+    "content": "春风轻拂绿柳梢，\n细雨润物静悄悄。\n花开满园香四溢，\n燕舞莺歌乐逍遥。\n\n溪水潺潺映碧空，\n蝴蝶翩翩戏芳丛。\n最是一年春好处，\n生机盎然入画中。",
+    "word_count": 56,
+    "confidence": 0.9
+}...
+2026-02-10 16:02:05,732 - INFO - LLM Response Code: 200
+2026-02-10 16:02:05,732 - INFO - W-8 LLM 响应内容: {
+  "text_output": {
+    "action": "adjust_volume",
+    "parameters": {
+      "device": "speaker",
+      "volume_level": "low",
+      "context": "meeting_preparation"
+    },
+    "confirmation": "已将扬声器...
+2026-02-10 16:21:38,535 - INFO - Action Extraction Prompt Length: 1415
+2026-02-10 16:21:38,535 - INFO - Agent Information: deepseek-v3
+2026-02-10 16:21:42,380 - INFO - LLM Response Code: 200
+2026-02-10 16:21:42,380 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260210162138",
+            "action": "设置备忘",
+            "descriptions": {
+                "event_participants": "User",
+                "reque...
+2026-02-10 16:21:44,122 - INFO - LLM Response Code: 200
+2026-02-10 16:21:44,123 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及设置备忘，符合MemoExtractionWorker的能力定义和关键词",
+  "confidence": 0.9
+}...
+2026-02-10 16:21:56,354 - INFO - LLM Response Code: 200
+2026-02-10 16:21:56,354 - INFO - W-8 LLM 响应内容: {
+    "item": "明天下午前往医院",
+    "confidence": 0.9
+}...
+2026-02-10 16:23:20,943 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 16:23:20,943 - INFO - Agent Information: deepseek-v3
+2026-02-10 16:23:30,049 - INFO - LLM Response Code: 200
+2026-02-10 16:23:30,050 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 16:23:33,024 - INFO - LLM Response Code: 200
+2026-02-10 16:23:33,024 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 16:23:34,929 - INFO - LLM Response Code: 200
+2026-02-10 16:23:34,929 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker的能力包括创作文本内容、生成教程步骤等，与用户需求匹配",
+  "confidence": 0.9
+}...
+2026-02-10 16:23:37,372 - INFO - LLM Response Code: 200
+2026-02-10 16:23:37,372 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及'委托任务'，属于MemoExtractionWorker的能力范围，且关键词和输入模式均匹配",
+  "confidence": 0.95
+}...
+2026-02-10 16:23:52,229 - INFO - LLM Response Code: 200
+2026-02-10 16:23:52,229 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "音频调节助手，负责根据用户需求调整音频设备的音量或播放状态",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，以便准备明天的会议",
+                "用户意见": "None"
+...
+2026-02-10 16:23:54,581 - INFO - LLM Response Code: 200
+2026-02-10 16:23:54,581 - INFO - W-8 LLM 响应内容: {
+    "item": "Speaker 3明天要去找小王，让他帮忙做一个PPT。委托对象：小王。",
+    "confidence": 1.0
+}...
+2026-02-10 16:23:57,021 - INFO - LLM Response Code: 200
+2026-02-10 16:23:57,022 - INFO - W-8 LLM 响应内容: {
+  "text_output": {
+    "music_source": "请明确音乐来源（如具体设备或应用）",
+    "volume_adjustment": "请指定音量调整的百分比或相对值（如降低20%）",
+    "feedback_required": "是否需要反馈调整后的结果？(是/否)",
+    "timer_setting": "是否需要设置定时恢复功能？(是/否...
+2026-02-10 16:35:57,655 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 16:35:57,655 - INFO - Agent Information: deepseek-v3
+2026-02-10 16:36:10,758 - INFO - LLM Response Code: 200
+2026-02-10 16:36:10,758 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 16:36:12,577 - INFO - LLM Response Code: 200
+2026-02-10 16:36:12,578 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 16:36:16,884 - INFO - LLM Response Code: 200
+2026-02-10 16:36:16,885 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求为'文本生成'，与TextGenerationWorker的能力定义中的'创作文本内容'等能力相匹配，且关键词和输入模式也符合文本生成的需求。",
+  "confidence": 0.95
+}...
+2026-02-10 16:36:19,645 - INFO - LLM Response Code: 200
+2026-02-10 16:36:19,646 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能",
+  "confidence": 0.95
+}...
+2026-02-10 16:36:36,810 - INFO - LLM Response Code: 200
+2026-02-10 16:36:36,811 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "VolumeControlWorker是一个专门负责调节音频设备音量的agent，能够根据用户需求精确调整音乐、视频等媒体音量，并确保操作不影响其他系统功能。",
+            "input_data": {
+                "用户需求": "Speaker 2 要求...
+2026-02-10 16:36:40,213 - INFO - LLM Response Code: 200
+2026-02-10 16:36:40,213 - INFO - W-8 LLM 响应内容: {
+    "content": "春风轻拂绿意浓，\n百花争艳映晴空。\n溪水潺潺歌不断，\n蝶舞蜂飞乐无穷。\n柳枝摇曳添新色，\n燕子归来觅旧踪。\n最是一年春好处，\n人间处处焕新容。",
+    "word_count": 56,
+    "confidence": 0.9
+}...
+2026-02-10 16:36:42,412 - INFO - LLM Response Code: 200
+2026-02-10 16:36:42,412 - INFO - W-8 LLM 响应内容: {
+    "item": "Speaker 3 明天要去找小王，让他帮忙做一个 PPT。委托对象：小王。",
+    "confidence": 0.9
+}...
+2026-02-10 16:36:50,144 - INFO - LLM Response Code: 200
+2026-02-10 16:36:50,144 - INFO - W-8 LLM 响应内容: {
+  "text_output": {
+    "current_status": {
+      "media_source": "Detected media source (e.g., Spotify, YouTube)",
+      "current_volume": "Current volume level (0-100%)"
+    },
+    "adjustment": {
+...
+2026-02-10 16:36:50,144 - ERROR - W-8 LLM 调用异常: Extra data: line 20 column 1 (char 708)
+Traceback (most recent call last):
+  File "/home/leoli/Downloads_for_ai/Programs/System2.0/utils/load_selector.py", line 54, in call_llm_dashscope
+    result = json.loads(cleaned_result)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 340, in decode
+    raise JSONDecodeError("Extra data", s, end)
+json.decoder.JSONDecodeError: Extra data: line 20 column 1 (char 708)
+2026-02-10 16:38:13,368 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 16:38:13,368 - INFO - Agent Information: deepseek-v3
+2026-02-10 16:38:22,680 - INFO - LLM Response Code: 200
+2026-02-10 16:38:22,680 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 16:38:24,825 - INFO - LLM Response Code: 200
+2026-02-10 16:38:24,825 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 16:38:27,767 - INFO - LLM Response Code: 200
+2026-02-10 16:38:27,767 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker具备创作文本内容、生成教程步骤等能力，且关键词和输入模式均匹配",
+  "confidence": 0.95
+}...
+2026-02-10 16:38:31,109 - INFO - LLM Response Code: 200
+2026-02-10 16:38:31,109 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含'委托'关键词，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能",
+  "confidence": 0.95
+}...
+2026-02-10 16:39:48,440 - INFO - LLM Response Code: 200
+2026-02-10 16:39:48,440 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "VolumeControlWorker是一个专门用于调节音频设备音量的agent，负责根据用户需求调整音乐、视频或其他媒体播放的音量大小，以确保环境音量适合特定场合。",
+            "input_data": {
+                "用户需求": "Speaker ...
+2026-02-10 16:39:52,722 - INFO - LLM Response Code: 200
+2026-02-10 16:39:52,722 - INFO - W-8 LLM 响应内容: {
+    "content": "春风轻拂绿柳梢，\n百花争艳竞妖娆。\n溪水潺潺歌欢快，\n燕子归来筑新巢。\n\n阳光温暖照大地，\n孩童嬉戏笑声高。\n春天美景无限好，\n愿与君共赏今朝。",
+    "word_count": 56,
+    "confidence": 0.9
+}...
+2026-02-10 16:39:55,588 - INFO - LLM Response Code: 200
+2026-02-10 16:39:55,588 - INFO - W-8 LLM 响应内容: {
+    "item": "Speaker 3明天要去找小王，让他帮忙做一个PPT。委托对象：小王。",
+    "confidence": 1.0
+}...
+2026-02-10 16:39:58,308 - INFO - LLM Response Code: 200
+2026-02-10 16:39:58,309 - INFO - W-8 LLM 响应内容: {
+  "text_output": {
+    "volume_adjustment": {
+      "value": "具体数值或百分比（例如：50%）",
+      "device_or_app": "设备或应用程序名称（例如：Spotify）",
+      "time_range": "时间范围（例如：立即生效，或指定时间段如10:00-12:00）",
+      "confir...
+2026-02-10 16:46:05,016 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 16:46:05,016 - INFO - Agent Information: deepseek-v3
+2026-02-10 16:46:20,153 - INFO - LLM Response Code: 200
+2026-02-10 16:46:20,153 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 16:46:22,460 - INFO - LLM Response Code: 200
+2026-02-10 16:46:22,460 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 16:46:25,135 - INFO - LLM Response Code: 200
+2026-02-10 16:46:25,135 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力定义相匹配",
+  "confidence": 1.0
+}...
+2026-02-10 16:46:28,607 - INFO - LLM Response Code: 200
+2026-02-10 16:46:28,607 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其input_patterns也匹配'委托.*'模式",
+  "confidence": 0.95
+}...
+2026-02-10 16:46:43,229 - INFO - LLM Response Code: 200
+2026-02-10 16:46:43,229 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "环境调节助手，负责根据用户需求调整环境参数（如音量、光线等）以适配特定场景",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，核心目的是为了准备明天的会议",
+                "用...
+2026-02-10 16:46:47,203 - INFO - LLM Response Code: 200
+2026-02-10 16:46:47,203 - INFO - W-8 LLM 响应内容: {
+    "content": "春风轻拂绿柳梢，\n细雨润物静悄悄。\n花开满园争艳色，\n燕语莺啼乐逍遥。\n\n溪水潺潺映碧空，\n蝶舞蜂飞绕芳丛。\n一年好景君须记，\n最是春光醉意浓。",
+    "word_count": 56,
+    "confidence": 0.95
+}...
+2026-02-10 16:46:48,973 - INFO - LLM Response Code: 200
+2026-02-10 16:46:48,973 - INFO - W-8 LLM 响应内容: {
+    "item": "Speaker 3明天要去找小王，让他帮忙做一个PPT。委托对象：小王，核心目的是为了制作PPT。",
+    "confidence": 1.0
+}...
+2026-02-10 16:46:53,677 - INFO - LLM Response Code: 200
+2026-02-10 16:46:53,678 - INFO - W-8 LLM 响应内容: {
+  "text_output": {
+    "action": "adjust_environment",
+    "parameters": {
+      "volume": "moderate",
+      "lighting": "dim",
+      "devices_affected": ["音响系统", "智能灯光"],
+      "current_status": {
+...
+2026-02-10 18:44:52,569 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 18:44:52,569 - INFO - Agent Information: deepseek-v3
+2026-02-10 18:45:04,706 - INFO - LLM Response Code: 200
+2026-02-10 18:45:04,706 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 18:45:06,436 - INFO - LLM Response Code: 200
+2026-02-10 18:45:06,436 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 1.0
+}...
+2026-02-10 18:45:08,584 - INFO - LLM Response Code: 200
+2026-02-10 18:45:08,584 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力匹配",
+  "confidence": 1.0
+}...
+2026-02-10 18:45:10,710 - INFO - LLM Response Code: 200
+2026-02-10 18:45:10,710 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其input_patterns也匹配'委托.*'模式",
+  "confidence": 0.95
+}...
+2026-02-10 18:45:43,893 - INFO - LLM Response Code: 200
+2026-02-10 18:45:43,894 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "环境调节助手，负责根据用户需求调整环境参数（如音量、光线等）以适应用户当前任务需求",
+            "input_data": {
+                "用户需求": "Speaker 2请求将音乐调小一点，核心目的是为了准备明天的会议",
+              ...
+2026-02-10 18:45:48,811 - INFO - LLM Response Code: 200
+2026-02-10 18:45:48,811 - INFO - W-8 LLM 响应内容: 由于您提供的输入数据 `{descriptions}` 是占位符且未包含具体内容，我无法生成有针对性的文本。以下是一个通用模板示例供参考：
+
+{
+    "content": "这是一个示例文本，请根据实际输入数据替换此处内容。用户需提供具体描述（如主题、风格、字数要求等），系统才能生成符合需求的文本。例如：若输入数据为'生成一篇关于人工智能的科普短文'，输出将围绕该主题展开。",
+    "wo...
+2026-02-10 18:45:48,811 - ERROR - W-8 LLM 调用异常: Expecting value: line 1 column 1 (char 0)
+Traceback (most recent call last):
+  File "/home/leoli/Downloads_for_ai/Programs/System2.0/utils/load_selector.py", line 54, in call_llm_dashscope
+    result = json.loads(cleaned_result)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-02-10 19:05:32,894 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 19:05:32,894 - INFO - Agent Information: deepseek-v3
+2026-02-10 19:05:41,850 - INFO - LLM Response Code: 200
+2026-02-10 19:05:41,850 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 19:05:43,389 - INFO - LLM Response Code: 200
+2026-02-10 19:05:43,389 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 19:05:45,843 - INFO - LLM Response Code: 200
+2026-02-10 19:05:45,843 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求明确提到'文本生成'，且TextGenerationWorker的能力定义中包含'创作文本内容'等相关功能，与用户请求高度匹配。",
+  "confidence": 0.95
+}...
+2026-02-10 19:05:47,583 - INFO - LLM Response Code: 200
+2026-02-10 19:05:47,583 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中包含'委托任务分配'，与用户请求匹配。",
+  "confidence": 0.9
+}...
+2026-02-10 19:05:58,232 - INFO - LLM Response Code: 200
+2026-02-10 19:05:58,233 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "音频调节助手，负责根据用户需求调整音频设备的音量或播放状态",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，以便为明天的会议做准备",
+                "用户意见": "None...
+2026-02-10 19:06:01,713 - INFO - LLM Response Code: 200
+2026-02-10 19:06:01,713 - INFO - W-8 LLM 响应内容: 由于您没有提供具体的输入数据（`descriptions`），我无法生成对应的文本内容。请提供具体的描述或要求，我将根据您的输入生成符合格式的JSON响应。
+
+示例格式参考：
+{
+    "content": "这里填写生成的完整文本内容",
+    "word_count": 0,
+    "confidence": 0.0
+}
+
+请补充输入数据后重新提交请求，我会为您生成定制化内容。...
+2026-02-10 19:06:01,713 - ERROR - W-8 LLM 调用异常: Expecting value: line 1 column 1 (char 0)
+Traceback (most recent call last):
+  File "/home/leoli/Downloads_for_ai/Programs/System2.0/utils/load_selector.py", line 54, in call_llm_dashscope
+    result = json.loads(cleaned_result)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-02-10 19:07:35,105 - INFO - LLM Response Code: 200
+2026-02-10 19:07:35,106 - INFO - W-8 LLM 响应内容: 请提供具体的输入数据（即 `{descriptions}` 部分），以便我能从中提取备忘信息并生成符合要求的JSON格式输出。例如：
+
+如果输入是：  
+"明天下午3点记得和客户开会"  
+
+输出可能是：  
+{
+    "item": "明天下午3点记得和客户开会",
+    "confidence": 0.9
+}
+
+请补充你的具体备忘内容！...
+2026-02-10 19:07:35,106 - ERROR - W-8 LLM 调用异常: Expecting value: line 1 column 1 (char 0)
+Traceback (most recent call last):
+  File "/home/leoli/Downloads_for_ai/Programs/System2.0/utils/load_selector.py", line 54, in call_llm_dashscope
+    result = json.loads(cleaned_result)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-02-10 19:07:41,760 - INFO - LLM Response Code: 200
+2026-02-10 19:07:41,760 - INFO - W-8 LLM 响应内容: {
+  "text_output": {
+    "audio_device": "default",
+    "volume_adjustment": "increase by 10%",
+    "execution_time": "immediately"
+  }
+}...
+2026-02-10 19:08:01,695 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 19:08:01,695 - INFO - Agent Information: deepseek-v3
+2026-02-10 19:08:10,742 - INFO - LLM Response Code: 200
+2026-02-10 19:08:10,742 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 19:08:12,686 - INFO - LLM Response Code: 200
+2026-02-10 19:08:12,686 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 1.0
+}...
+2026-02-10 19:08:14,324 - INFO - LLM Response Code: 200
+2026-02-10 19:08:14,324 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力定义相匹配",
+  "confidence": 1.0
+}...
+2026-02-10 19:08:16,576 - INFO - LLM Response Code: 200
+2026-02-10 19:08:16,576 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含'委托'关键词，且MemoExtractionWorker的能力定义中包含'委托任务分配'功能",
+  "confidence": 0.9
+}...
+2026-02-10 19:08:23,850 - INFO - LLM Response Code: 200
+2026-02-10 19:08:23,850 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "音频调节助手，负责根据用户需求调整音频设备的音量大小",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，以便准备明天的会议",
+                "用户意见": "None"
+   ...
+2026-02-10 19:10:04,178 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 19:10:04,178 - INFO - Agent Information: deepseek-v3
+2026-02-10 19:10:13,519 - INFO - LLM Response Code: 200
+2026-02-10 19:10:13,519 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 19:10:15,614 - INFO - LLM Response Code: 200
+2026-02-10 19:10:15,614 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 19:10:17,109 - INFO - LLM Response Code: 200
+2026-02-10 19:10:17,109 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力匹配",
+  "confidence": 1.0
+}...
+2026-02-10 19:10:19,805 - INFO - LLM Response Code: 200
+2026-02-10 19:10:19,805 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中包含'委托任务分配'，与用户请求匹配。",
+  "confidence": 0.9
+}...
+2026-02-10 19:10:26,934 - INFO - LLM Response Code: 200
+2026-02-10 19:10:26,934 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "VolumeControlWorker是一个专门处理音频调节需求的agent，负责根据用户指令调整设备音量级别。",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点",
+              ...
+2026-02-10 19:14:23,545 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 19:14:23,545 - INFO - Agent Information: deepseek-v3
+2026-02-10 19:14:33,062 - INFO - LLM Response Code: 200
+2026-02-10 19:14:33,064 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 19:14:36,506 - INFO - LLM Response Code: 200
+2026-02-10 19:14:36,511 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 19:14:38,212 - INFO - LLM Response Code: 200
+2026-02-10 19:14:38,212 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求明确提到'文本生成'，且TextGenerationWorker的能力定义中包含'创作文本内容'等与文本生成相关的功能",
+  "confidence": 1.0
+}...
+2026-02-10 19:14:40,897 - INFO - LLM Response Code: 200
+2026-02-10 19:14:40,897 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且符合MemoExtractionWorker的input_patterns中的'委托.*'模式，该Worker具备'委托任务分配'能力",
+  "confidence": 0.95
+}...
+2026-02-10 19:14:49,190 - INFO - LLM Response Code: 200
+2026-02-10 19:14:49,190 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "环境调节助手，负责根据用户需求调整环境参数（如音量、光线等）以适应当前任务需求",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，核心目的是为了准备明天的会议",
+                ...
+2026-02-10 19:15:16,547 - INFO - LLM Response Code: 200
+2026-02-10 19:15:16,547 - INFO - W-8 LLM 响应内容: {
+    "content": "春风轻拂绿意浓，\n百花争艳映晴空。\n溪水潺潺歌欢畅，\n蝶舞蜂飞乐无穷。\n\n柳枝摇曳添新翠，\n燕子归来筑巢忙。\n大地复苏生机旺，\n春光无限好时光。",
+    "word_count": 48,
+    "confidence": 0.9
+}...
+2026-02-10 19:18:19,429 - INFO - LLM Response Code: 200
+2026-02-10 19:18:19,430 - INFO - W-8 LLM 响应内容: {
+    "item": "Speaker 3明天要去找小王，目的是让小王帮忙做一个PPT。委托对象：小王。",
+    "confidence": 1.0
+}...
+2026-02-10 19:56:10,391 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 19:56:10,391 - INFO - Agent Information: deepseek-v3
+2026-02-10 19:56:20,067 - INFO - LLM Response Code: 200
+2026-02-10 19:56:20,067 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 19:56:22,033 - INFO - LLM Response Code: 200
+2026-02-10 19:56:22,034 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 1.0
+}...
+2026-02-10 19:56:25,625 - INFO - LLM Response Code: 200
+2026-02-10 19:56:25,625 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力定义相匹配",
+  "confidence": 0.9
+}...
+2026-02-10 19:56:28,109 - INFO - LLM Response Code: 200
+2026-02-10 19:56:28,109 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其关键词列表和输入模式均匹配该请求",
+  "confidence": 0.95
+}...
+2026-02-10 19:56:34,597 - INFO - LLM Response Code: 200
+2026-02-10 19:56:34,598 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "音频调节助手，负责根据用户需求调整音频设备的音量大小",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，以便准备明天的会议",
+                "用户意见": "None"
+   ...
+2026-02-10 19:56:48,562 - INFO - LLM Response Code: 200
+2026-02-10 19:56:48,562 - INFO - W-8 LLM 响应内容: {
+    "content": "春风轻拂绿意浓，\n百花争艳映晴空。\n溪水潺潺歌欢畅，\n蝶舞蜂飞乐无穷。\n\n新芽初绽枝头俏，\n细雨滋润万物生。\n最是一年春好处，\n人间处处见温情。",
+    "word_count": 56,
+    "confidence": 0.9
+}...
+2026-02-10 19:57:02,921 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 19:57:02,921 - INFO - Agent Information: deepseek-v3
+2026-02-10 19:57:12,422 - INFO - LLM Response Code: 200
+2026-02-10 19:57:12,423 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 19:57:13,855 - INFO - LLM Response Code: 200
+2026-02-10 19:57:13,855 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 19:57:16,006 - INFO - LLM Response Code: 200
+2026-02-10 19:57:16,006 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力定义相匹配",
+  "confidence": 1.0
+}...
+2026-02-10 19:57:18,053 - INFO - LLM Response Code: 200
+2026-02-10 19:57:18,054 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含'委托'关键词，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其关键词列表和输入模式均匹配该请求",
+  "confidence": 0.95
+}...
+2026-02-10 19:57:25,007 - INFO - LLM Response Code: 200
+2026-02-10 19:57:25,008 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "音频调节助手，负责根据用户需求调整音频设备的音量或播放状态，以配合用户的工作或生活场景需求。",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，核心目的是为了准备明天的会议。",
+        ...
+2026-02-10 19:57:28,702 - INFO - LLM Response Code: 200
+2026-02-10 19:57:28,702 - INFO - W-8 LLM 响应内容: {
+    "content": "春风轻拂绿意浓，\n百花争艳映晴空。\n溪水潺潺歌欢畅，\n蝶舞蜂飞乐无穷。\n\n柳枝摇曳添新翠，\n燕子归来筑巢忙。\n大地复苏生机旺，\n春天美景入诗行。",
+    "word_count": 56,
+    "confidence": 0.9
+}...
+2026-02-10 19:58:09,759 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 19:58:09,760 - INFO - Agent Information: deepseek-v3
+2026-02-10 19:58:21,235 - INFO - LLM Response Code: 200
+2026-02-10 19:58:21,235 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 19:58:22,872 - INFO - LLM Response Code: 200
+2026-02-10 19:58:22,872 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 19:58:24,755 - INFO - LLM Response Code: 200
+2026-02-10 19:58:24,755 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力定义相匹配",
+  "confidence": 0.9
+}...
+2026-02-10 19:58:27,172 - INFO - LLM Response Code: 200
+2026-02-10 19:58:27,172 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中包含'委托任务分配'功能，其input_patterns也匹配'委托.*'",
+  "confidence": 0.95
+}...
+2026-02-10 19:59:05,367 - INFO - LLM Response Code: 200
+2026-02-10 19:59:05,367 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "环境控制助手，负责根据用户需求调整环境参数（如音量、灯光等）以适应当前任务需求",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，核心目的是为了准备明天的会议",
+                ...
+2026-02-10 19:59:08,540 - INFO - LLM Response Code: 200
+2026-02-10 19:59:08,540 - INFO - W-8 LLM 响应内容: {
+    "content": "春风轻拂绿意浓，\n百花争艳映晴空。\n溪水潺潺歌欢畅，\n蝶舞蜂飞乐无穷。\n\n柳枝摇曳添新翠，\n燕子归来筑巢忙。\n大地复苏生机旺，\n春光明媚暖心房。",
+    "word_count": 56,
+    "confidence": 0.9
+}...
+2026-02-10 20:01:10,257 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 20:01:10,257 - INFO - Agent Information: deepseek-v3
+2026-02-10 20:01:20,335 - INFO - LLM Response Code: 200
+2026-02-10 20:01:20,335 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 20:01:21,969 - INFO - LLM Response Code: 200
+2026-02-10 20:01:21,969 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 20:01:23,710 - INFO - LLM Response Code: 200
+2026-02-10 20:01:23,710 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力定义中的'创作文本内容'等能力相匹配",
+  "confidence": 0.9
+}...
+2026-02-10 20:01:26,070 - INFO - LLM Response Code: 200
+2026-02-10 20:01:26,070 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其input_patterns也匹配'委托.*'模式",
+  "confidence": 0.95
+}...
+2026-02-10 20:01:41,960 - INFO - LLM Response Code: 200
+2026-02-10 20:01:41,960 - INFO - W-8 LLM 响应内容: {
+    "prompt":[
+        {
+            "identity":"负责调节环境音量的智能助手，专注于根据用户需求调整设备音量以创造适宜的环境",
+            "input_data":{
+                "用户需求":"Speaker 2 要求将音乐调小一点，以便明天下午开会时不受干扰",
+                "用户意见"...
+2026-02-10 20:01:45,520 - INFO - LLM Response Code: 200
+2026-02-10 20:01:45,520 - INFO - W-8 LLM 响应内容: {
+    "content": "春风轻拂绿柳梢，\n百花争艳竞妖娆。\n溪水潺潺歌欢快，\n燕子归来筑新巢。\n\n阳光温暖照大地，\n孩童嬉戏笑声高。\n一年好景君须记，\n最是春光无限好。",
+    "word_count": 56,
+    "confidence": 0.9
+}...
+2026-02-10 20:05:52,308 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 20:05:52,308 - INFO - Agent Information: deepseek-v3
+2026-02-10 20:06:04,591 - INFO - LLM Response Code: 200
+2026-02-10 20:06:04,591 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 20:06:07,561 - INFO - LLM Response Code: 200
+2026-02-10 20:06:07,561 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 20:06:09,812 - INFO - LLM Response Code: 200
+2026-02-10 20:06:09,813 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker的能力包括创作文本内容、生成教程步骤等，与用户请求完全匹配",
+  "confidence": 1.0
+}...
+2026-02-10 20:06:12,372 - INFO - LLM Response Code: 200
+2026-02-10 20:06:12,373 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力中包含'委托任务分配'，能够处理此类请求",
+  "confidence": 0.9
+}...
+2026-02-10 20:06:45,450 - INFO - LLM Response Code: 200
+2026-02-10 20:06:45,450 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "音频调节助手，负责根据用户需求调整音频设备的音量大小",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，目的是为了准备明天的会议",
+                "用户意见": "None"
+...
+2026-02-10 20:06:49,031 - INFO - LLM Response Code: 200
+2026-02-10 20:06:49,031 - INFO - W-8 LLM 响应内容: {
+    "content": "春风轻拂绿意浓，\n百花争艳映晴空。\n溪水潺潺歌欢畅，\n蝶舞蜂飞乐无穷。\n\n新芽破土迎朝阳，\n柳絮飘飘似雪扬。\n万物复苏生机盎，\n春光无限好时光。",
+    "word_count": 56,
+    "confidence": 0.95
+}...
+2026-02-10 20:13:43,577 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 20:13:43,578 - INFO - Agent Information: deepseek-v3
+2026-02-10 20:13:55,020 - INFO - LLM Response Code: 200
+2026-02-10 20:13:55,020 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 20:13:56,833 - INFO - LLM Response Code: 200
+2026-02-10 20:13:56,834 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 1.0
+}...
+2026-02-10 20:13:59,223 - INFO - LLM Response Code: 200
+2026-02-10 20:13:59,224 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力定义相匹配",
+  "confidence": 0.9
+}...
+2026-02-10 20:14:01,057 - INFO - LLM Response Code: 200
+2026-02-10 20:14:01,058 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含'委托'关键词，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能",
+  "confidence": 0.9
+}...
+2026-02-10 20:14:23,079 - INFO - LLM Response Code: 200
+2026-02-10 20:14:23,080 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "音频调节助手，负责根据用户需求调整音频设备的音量大小",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，以便准备明天的会议",
+                "用户意见": "None"
+   ...
+2026-02-10 20:14:27,378 - INFO - LLM Response Code: 200
+2026-02-10 20:14:27,378 - INFO - W-8 LLM 响应内容: {
+    "content": "《春之絮语》\n\n嫩芽破土诉新篇，\n燕子衔泥掠柳烟。\n细雨轻敲窗畔梦，\n东风偷染杏花笺。\n\n溪水欢歌穿石过，\n纸鸢扶醉碧空悬。\n谁家童子追蝶去，\n笑落满山红杜鹃。",
+    "word_count": 56,
+    "confidence": 0.9
+}...
+2026-02-10 20:19:02,688 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 20:19:02,688 - INFO - Agent Information: deepseek-v3
+2026-02-10 20:19:14,096 - INFO - LLM Response Code: 200
+2026-02-10 20:19:14,097 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 20:19:15,939 - INFO - LLM Response Code: 200
+2026-02-10 20:19:15,939 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 1.0
+}...
+2026-02-10 20:19:18,498 - INFO - LLM Response Code: 200
+2026-02-10 20:19:18,498 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker具备创作文本内容、生成教程步骤等能力，且关键词和输入模式与请求匹配",
+  "confidence": 0.9
+}...
+2026-02-10 20:19:20,446 - INFO - LLM Response Code: 200
+2026-02-10 20:19:20,446 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其input_patterns也匹配'委托.*'",
+  "confidence": 0.95
+}...
+2026-02-10 20:19:47,886 - INFO - LLM Response Code: 200
+2026-02-10 20:19:47,886 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "音频调节助手，专门负责处理与音频音量调节相关的用户请求",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点",
+                "用户意见": "None"
+            ...
+2026-02-10 20:19:51,267 - INFO - LLM Response Code: 200
+2026-02-10 20:19:51,267 - INFO - W-8 LLM 响应内容: {
+    "content": "春风轻拂绿意浓，\n百花争艳映晴空。\n溪水潺潺歌欢畅，\n蝶舞蜂飞乐无穷。\n\n柳枝摇曳迎朝阳，\n新燕衔泥筑巢忙。\n大地回春生机盎，\n人间处处好风光。",
+    "word_count": 56,
+    "confidence": 0.9
+}...
+2026-02-10 20:26:27,564 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 20:26:27,565 - INFO - Agent Information: deepseek-v3
+2026-02-10 20:26:38,935 - INFO - LLM Response Code: 200
+2026-02-10 20:26:38,936 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 20:26:40,677 - INFO - LLM Response Code: 200
+2026-02-10 20:26:40,677 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 20:26:42,930 - INFO - LLM Response Code: 200
+2026-02-10 20:26:42,930 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力匹配",
+  "confidence": 0.9
+}...
+2026-02-10 20:26:45,711 - INFO - LLM Response Code: 200
+2026-02-10 20:26:45,711 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其关键词列表和输入模式均匹配该请求",
+  "confidence": 0.95
+}...
+2026-02-10 20:26:59,759 - INFO - LLM Response Code: 200
+2026-02-10 20:26:59,759 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "音频控制助手，负责根据用户需求调整音频设备的音量或播放状态",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点",
+                "用户意见": "None"
+          ...
+2026-02-10 20:27:03,004 - INFO - LLM Response Code: 200
+2026-02-10 20:27:03,005 - INFO - W-8 LLM 响应内容: {
+    "content": "春风轻拂柳丝长，\n细雨润花满园香。\n燕子归来寻旧垒，\n儿童笑逐纸鸢忙。\n\n溪水潺潺映碧空，\n桃红李白竞芳容。\n一年好景君须记，\n最是春光醉意浓。",
+    "word_count": 56,
+    "confidence": 0.95
+}...
+2026-02-10 20:38:15,526 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 20:38:15,526 - INFO - Agent Information: deepseek-v3
+2026-02-10 20:38:25,719 - INFO - LLM Response Code: 200
+2026-02-10 20:38:25,719 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 20:38:27,455 - INFO - LLM Response Code: 200
+2026-02-10 20:38:27,456 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 20:38:29,212 - INFO - LLM Response Code: 200
+2026-02-10 20:38:29,212 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker的能力包括创作文本内容、生成教程步骤等，与用户请求匹配",
+  "confidence": 0.9
+}...
+2026-02-10 20:38:31,793 - INFO - LLM Response Code: 200
+2026-02-10 20:38:31,793 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含'委托'关键词，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其input_patterns也匹配'委托.*'模式",
+  "confidence": 0.95
+}...
+2026-02-10 20:39:31,748 - INFO - LLM Response Code: 200
+2026-02-10 20:39:31,748 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "环境调节助手，负责根据用户需求调整环境参数（如音量、光线等）以优化工作/生活场景",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，核心目的是为了准备明天的会议",
+               ...
+2026-02-10 20:39:34,642 - INFO - LLM Response Code: 200
+2026-02-10 20:39:34,642 - INFO - W-8 LLM 响应内容: {
+    "content": "春风轻拂绿意浓，\n百花争艳映晴空。\n溪水潺潺歌欢畅，\n蝶舞蜂飞乐无穷。\n\n新芽破土迎朝阳，\n柳枝摇曳送幽香。\n最是一年春好处，\n诗情画意满庭芳。",
+    "word_count": 56,
+    "confidence": 0.95
+}...
+2026-02-10 20:40:01,684 - INFO - LLM Response Code: 200
+2026-02-10 20:40:01,684 - INFO - W-8 LLM 响应内容: {
+    "content": "春天踮着脚尖走来时\n树枝便悄悄吐出嫩绿的信笺\n\n阳光在花瓣上写分行诗\n风一吹 就飘成满天的蝴蝶\n\n泥土松动的声音惊醒了蚯蚓\n它们开始排练新的圆舞曲\n\n而我的笔尖蘸着鸟鸣\n在稿纸上种下一整片\n会开花的雨季",
+    "word_count": 72,
+    "confidence": 0.9
+}...
+2026-02-10 20:40:28,290 - INFO - LLM Response Code: 200
+2026-02-10 20:40:28,290 - INFO - W-8 LLM 响应内容: {
+    "content": "东风拂柳绿初匀，\n燕子归来认旧邻。\n桃李争妍春意闹，\n一帘细雨润香尘。\n\n蝶舞芳丛迷曲径，\n莺啼暖树啭新声。\n谁家玉笛吹杨柳，\n散作江南万里晴。",
+    "word_count": 56,
+    "confidence": 0.95
+}...
+2026-02-10 20:40:34,330 - INFO - LLM Response Code: 200
+2026-02-10 20:40:34,330 - INFO - W-8 LLM 响应内容: {
+    "item": "Speaker 3明天要去找小王，让他帮忙做一个PPT。委托对象：小王，核心目的是为了制作PPT。",
+    "confidence": 1.0
+}...
+2026-02-10 20:41:03,397 - INFO - LLM Response Code: 200
+2026-02-10 20:41:03,400 - INFO - W-8 LLM 响应内容: {
+    "item": "Speaker 3明天要去找小明，让他帮忙做一个PPT。委托对象：小明，核心目的是为了制作PPT。",
+    "confidence": 1.0
+}...
+2026-02-10 20:49:05,284 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 20:49:05,284 - INFO - Agent Information: deepseek-v3
+2026-02-10 20:49:16,166 - INFO - LLM Response Code: 200
+2026-02-10 20:49:16,166 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 20:49:17,499 - INFO - LLM Response Code: 200
+2026-02-10 20:49:17,499 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 20:49:19,383 - INFO - LLM Response Code: 200
+2026-02-10 20:49:19,383 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力定义相匹配",
+  "confidence": 1.0
+}...
+2026-02-10 20:49:22,215 - INFO - LLM Response Code: 200
+2026-02-10 20:49:22,215 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其关键词列表和输入模式均匹配该请求。",
+  "confidence": 0.95
+}...
+2026-02-10 20:49:35,931 - INFO - LLM Response Code: 200
+2026-02-10 20:49:35,932 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "AudioControlWorker，负责根据用户需求调整音频设备的音量或播放状态",
+            "input_data": {
+                "用户需求": "将音乐调小一点，以便Speaker 2明天下午开会时不受干扰",
+                "...
+2026-02-10 20:50:39,447 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 20:50:39,447 - INFO - Agent Information: deepseek-v3
+2026-02-10 20:50:49,422 - INFO - LLM Response Code: 200
+2026-02-10 20:50:49,422 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 20:50:50,951 - INFO - LLM Response Code: 200
+2026-02-10 20:50:50,951 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 1.0
+}...
+2026-02-10 20:50:52,715 - INFO - LLM Response Code: 200
+2026-02-10 20:50:52,715 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力定义相匹配",
+  "confidence": 1.0
+}...
+2026-02-10 20:50:55,001 - INFO - LLM Response Code: 200
+2026-02-10 20:50:55,001 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求中包含关键词'委托'，且MemoExtractionWorker的能力定义中包含'委托任务分配'，与用户请求匹配。",
+  "confidence": 0.9
+}...
+2026-02-10 20:51:07,480 - INFO - LLM Response Code: 200
+2026-02-10 20:51:07,480 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "VolumeControlWorker",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，核心目的是为了准备明天的会议",
+                "用户意见": "None"
+     ...
+2026-02-10 20:52:03,561 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 20:52:03,561 - INFO - Agent Information: deepseek-v3
+2026-02-10 20:52:12,772 - INFO - LLM Response Code: 200
+2026-02-10 20:52:12,772 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 20:52:14,806 - INFO - LLM Response Code: 200
+2026-02-10 20:52:14,806 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 20:52:17,356 - INFO - LLM Response Code: 200
+2026-02-10 20:52:17,356 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker具备创作文本内容、生成教程步骤等能力，与请求高度匹配",
+  "confidence": 0.95
+}...
+2026-02-10 20:52:19,266 - INFO - LLM Response Code: 200
+2026-02-10 20:52:19,266 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中包含'委托任务分配'，能够处理此类请求。",
+  "confidence": 0.9
+}...
+2026-02-10 20:52:38,820 - INFO - LLM Response Code: 200
+2026-02-10 20:52:38,820 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "VolumeControlWorker",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，以便准备明天的会议。",
+                "用户意见": "None"
+         ...
+2026-02-10 20:53:17,555 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 20:53:17,555 - INFO - Agent Information: deepseek-v3
+2026-02-10 20:53:26,747 - INFO - LLM Response Code: 200
+2026-02-10 20:53:26,748 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 20:53:28,168 - INFO - LLM Response Code: 200
+2026-02-10 20:53:28,168 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 20:53:30,120 - INFO - LLM Response Code: 200
+2026-02-10 20:53:30,120 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker的能力包括创作文本内容、生成教程步骤等，与用户请求匹配。",
+  "confidence": 0.9
+}...
+2026-02-10 20:53:32,295 - INFO - LLM Response Code: 200
+2026-02-10 20:53:32,296 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及'委托任务'，符合MemoExtractionWorker的关键词'委托'和能力'委托任务分配'",
+  "confidence": 0.9
+}...
+2026-02-10 20:53:47,225 - INFO - LLM Response Code: 200
+2026-02-10 20:53:47,225 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "VolumeControlWorker是一个专门负责调整音频设备音量的agent，能够根据用户需求精确调节音量大小，确保环境音量适合当前活动需求。",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点...
+2026-02-10 20:53:47,225 - ERROR - W-8 LLM 调用异常: Extra data: line 28 column 1 (char 742)
+Traceback (most recent call last):
+  File "/home/leoli/Downloads_for_ai/Programs/System2.0/utils/load_selector.py", line 54, in call_llm_dashscope
+    result = json.loads(cleaned_result)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 340, in decode
+    raise JSONDecodeError("Extra data", s, end)
+json.decoder.JSONDecodeError: Extra data: line 28 column 1 (char 742)
+2026-02-10 20:54:34,509 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 20:54:34,510 - INFO - Agent Information: deepseek-v3
+2026-02-10 20:54:46,443 - INFO - LLM Response Code: 200
+2026-02-10 20:54:46,443 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 20:54:47,855 - INFO - LLM Response Code: 200
+2026-02-10 20:54:47,857 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 1.0
+}...
+2026-02-10 20:54:49,688 - INFO - LLM Response Code: 200
+2026-02-10 20:54:49,688 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker具备创作文本内容的能力，且其关键词和输入模式与请求匹配",
+  "confidence": 0.9
+}...
+2026-02-10 20:54:52,144 - INFO - LLM Response Code: 200
+2026-02-10 20:54:52,144 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含'委托'关键词，且MemoExtractionWorker的能力定义中包含'委托任务分配'功能，与用户请求匹配。",
+  "confidence": 0.9
+}...
+2026-02-10 20:55:02,997 - INFO - LLM Response Code: 200
+2026-02-10 20:55:02,997 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "音频调节助手，负责根据用户需求调整音频设备的音量设置",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，以便为明天的会议做准备",
+                "用户意见": "None"
+ ...
+2026-02-10 20:56:17,091 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 20:56:17,091 - INFO - Agent Information: deepseek-v3
+2026-02-10 20:56:27,119 - INFO - LLM Response Code: 200
+2026-02-10 20:56:27,120 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 20:56:29,009 - INFO - LLM Response Code: 200
+2026-02-10 20:56:29,009 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 20:56:31,321 - INFO - LLM Response Code: 200
+2026-02-10 20:56:31,322 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求明确提到'文本生成'，与TextGenerationWorker的能力定义完全匹配",
+  "confidence": 1.0
+}...
+2026-02-10 20:56:34,117 - INFO - LLM Response Code: 200
+2026-02-10 20:56:34,117 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其input_patterns也匹配'委托.*'的格式",
+  "confidence": 0.95
+}...
+2026-02-10 20:56:50,707 - INFO - LLM Response Code: 200
+2026-02-10 20:56:50,708 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "环境调节助手，负责根据用户需求调整环境参数（如音量、光线等）以适应当前任务需求",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，核心目的是为了准备明天的会议",
+                ...
+2026-02-10 20:57:57,562 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 20:57:57,563 - INFO - Agent Information: deepseek-v3
+2026-02-10 20:58:07,038 - INFO - LLM Response Code: 200
+2026-02-10 20:58:07,038 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 20:58:08,895 - INFO - LLM Response Code: 200
+2026-02-10 20:58:08,895 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 20:58:11,507 - INFO - LLM Response Code: 200
+2026-02-10 20:58:11,508 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求为'文本生成'，与TextGenerationWorker的能力定义中的'创作文本内容'等能力相匹配，且关键词和输入模式也符合文本生成的需求。",
+  "confidence": 0.95
+}...
+2026-02-10 20:58:13,455 - INFO - LLM Response Code: 200
+2026-02-10 20:58:13,455 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且符合MemoExtractionWorker的input_patterns中的'委托.*'模式，该Worker具备'委托任务分配'能力",
+  "confidence": 0.9
+}...
+2026-02-10 20:58:23,782 - INFO - LLM Response Code: 200
+2026-02-10 20:58:23,782 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "音量调节助手，负责根据用户需求调整设备音量",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，以便为明天的会议做准备",
+                "用户意见": "None"
+      ...
+2026-02-10 20:58:31,653 - INFO - LLM Response Code: 200
+2026-02-10 20:58:31,654 - INFO - W-8 LLM 响应内容: {'action_type': '调小音量', 'volume_level': '适中', 'duration': '持续到明天会议开始', 'reason': 'Speaker 2要求将音乐调小一点，以便为明天的会议做准备', 'confidence': 1.0}...
+2026-02-10 20:58:31,654 - ERROR - W-8 LLM 调用异常: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+Traceback (most recent call last):
+  File "/home/leoli/Downloads_for_ai/Programs/System2.0/utils/load_selector.py", line 54, in call_llm_dashscope
+    result = json.loads(cleaned_result)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 353, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+2026-02-10 21:01:25,566 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 21:01:25,566 - INFO - Agent Information: deepseek-v3
+2026-02-10 21:01:37,957 - INFO - LLM Response Code: 200
+2026-02-10 21:01:37,958 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 21:01:37,958 - ERROR - W-8 LLM 调用异常: Expecting property name enclosed in double quotes: line 2 column 5 (char 6)
+Traceback (most recent call last):
+  File "/home/leoli/Downloads_for_ai/Programs/System2.0/utils/load_selector.py", line 54, in call_llm_dashscope
+    result = json.loads(cleaned_result.replace("\"","'"))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 353, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 5 (char 6)
+2026-02-10 21:02:23,701 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 21:02:23,702 - INFO - Agent Information: deepseek-v3
+2026-02-10 21:02:33,107 - INFO - LLM Response Code: 200
+2026-02-10 21:02:33,107 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 21:02:33,107 - ERROR - W-8 LLM 调用异常: Expecting property name enclosed in double quotes: line 2 column 5 (char 6)
+Traceback (most recent call last):
+  File "/home/leoli/Downloads_for_ai/Programs/System2.0/utils/load_selector.py", line 54, in call_llm_dashscope
+    result = json.loads(cleaned_result.replace("\"","'"))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 353, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 5 (char 6)
+2026-02-10 21:03:32,578 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 21:03:32,578 - INFO - Agent Information: deepseek-v3
+2026-02-10 21:03:43,499 - INFO - LLM Response Code: 200
+2026-02-10 21:03:43,499 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 21:03:45,129 - INFO - LLM Response Code: 200
+2026-02-10 21:03:45,129 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 21:03:46,864 - INFO - LLM Response Code: 200
+2026-02-10 21:03:46,864 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker具备创作文本内容、生成教程步骤等能力，与用户需求高度匹配",
+  "confidence": 0.95
+}...
+2026-02-10 21:03:48,962 - INFO - LLM Response Code: 200
+2026-02-10 21:03:48,962 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其关键词列表和输入模式均匹配该请求",
+  "confidence": 0.95
+}...
+2026-02-10 21:03:48,962 - ERROR - W-8 LLM 调用异常: Expecting ',' delimiter: line 3 column 24 (char 66)
+Traceback (most recent call last):
+  File "/home/leoli/Downloads_for_ai/Programs/System2.0/utils/load_selector.py", line 54, in call_llm_dashscope
+    result = json.loads(cleaned_result.replace("'",'"'))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 353, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 3 column 24 (char 66)
+2026-02-10 21:04:52,088 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 21:04:52,088 - INFO - Agent Information: deepseek-v3
+2026-02-10 21:05:02,332 - INFO - LLM Response Code: 200
+2026-02-10 21:05:56,167 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 21:10:13,456 - INFO - LLM Response Code: 200
+2026-02-10 21:10:27,767 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 21:11:20,598 - INFO - LLM Response Code: 200
+2026-02-10 21:11:23,461 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力匹配",
+  "confidence": 1.0
+}...
+2026-02-10 21:11:27,351 - INFO - LLM Response Code: 200
+2026-02-10 21:11:29,807 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其input_patterns也匹配'委托.*'",
+  "confidence": 0.95
+}...
+2026-02-10 21:11:29,807 - ERROR - W-8 LLM 调用异常: Expecting ',' delimiter: line 3 column 24 (char 66)
+Traceback (most recent call last):
+  File "/home/leoli/Downloads_for_ai/Programs/System2.0/utils/load_selector.py", line 54, in call_llm_dashscope
+    result = json.loads(cleaned_result.replace("'",'"'))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 353, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 3 column 24 (char 66)
+2026-02-10 21:13:01,582 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 21:13:01,582 - INFO - Agent Information: deepseek-v3
+2026-02-10 21:13:12,721 - INFO - LLM Response Code: 200
+2026-02-10 21:13:12,722 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 21:13:17,429 - INFO - LLM Response Code: 200
+2026-02-10 21:13:17,430 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 21:13:53,071 - INFO - LLM Response Code: 200
+2026-02-10 21:13:53,072 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker具备创作文本内容的能力，且其关键词和输入模式与请求匹配",
+  "confidence": 0.9
+}...
+2026-02-10 21:14:11,395 - INFO - LLM Response Code: 200
+2026-02-10 21:14:11,396 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中包含'委托任务分配'，能够处理此类请求",
+  "confidence": 0.9
+}...
+2026-02-10 21:14:11,396 - ERROR - W-8 LLM 调用异常: Expecting ',' delimiter: line 3 column 24 (char 66)
+Traceback (most recent call last):
+  File "/home/leoli/Downloads_for_ai/Programs/System2.0/utils/load_selector.py", line 54, in call_llm_dashscope
+    result = json.loads(cleaned_result.replace("'",'"'))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 353, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 3 column 24 (char 66)
+2026-02-10 21:15:29,256 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 21:15:29,256 - INFO - Agent Information: deepseek-v3
+2026-02-10 21:15:40,207 - INFO - LLM Response Code: 200
+2026-02-10 21:15:40,207 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 21:15:41,621 - INFO - LLM Response Code: 200
+2026-02-10 21:15:41,621 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 1.0
+}...
+2026-02-10 21:16:05,570 - INFO - LLM Response Code: 200
+2026-02-10 21:16:05,571 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力定义完全匹配",
+  "confidence": 1.0
+}...
+2026-02-10 21:16:10,691 - INFO - LLM Response Code: 200
+2026-02-10 21:16:10,691 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及'委托任务'，属于MemoExtractionWorker的能力范围，且其keywords和input_patterns中包含相关关键词和模式",
+  "confidence": 0.9
+}...
+2026-02-10 21:16:10,692 - ERROR - W-8 LLM 调用异常: Expecting ',' delimiter: line 3 column 21 (char 63)
+Traceback (most recent call last):
+  File "/home/leoli/Downloads_for_ai/Programs/System2.0/utils/load_selector.py", line 54, in call_llm_dashscope
+    result = json.loads(cleaned_result.replace("'",'"'))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 353, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 3 column 21 (char 63)
+2026-02-10 21:16:26,048 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 21:16:26,048 - INFO - Agent Information: deepseek-v3
+2026-02-10 21:16:39,649 - INFO - LLM Response Code: 200
+2026-02-10 21:16:39,649 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 21:16:42,793 - INFO - LLM Response Code: 200
+2026-02-10 21:16:42,793 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 1.0
+}...
+2026-02-10 21:16:49,502 - INFO - LLM Response Code: 200
+2026-02-10 21:16:49,502 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker具备创作文本内容的能力，且其关键词和输入模式与请求匹配",
+  "confidence": 0.9
+}...
+2026-02-10 21:16:55,132 - INFO - LLM Response Code: 200
+2026-02-10 21:16:55,133 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中包含'委托任务分配'，能够处理此类请求。",
+  "confidence": 0.9
+}...
+2026-02-10 21:16:55,133 - ERROR - W-8 LLM 调用异常: Expecting ',' delimiter: line 3 column 24 (char 66)
+Traceback (most recent call last):
+  File "/home/leoli/Downloads_for_ai/Programs/System2.0/utils/load_selector.py", line 54, in call_llm_dashscope
+    result = json.loads(cleaned_result.replace("'",'"'))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 353, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 3 column 24 (char 66)
+2026-02-10 21:18:24,053 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 21:18:24,053 - INFO - Agent Information: deepseek-v3
+2026-02-10 21:18:38,376 - INFO - LLM Response Code: 200
+2026-02-10 21:18:38,376 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 21:18:39,843 - INFO - LLM Response Code: 200
+2026-02-10 21:18:39,843 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 1.0
+}...
+2026-02-10 21:18:50,537 - INFO - LLM Response Code: 200
+2026-02-10 21:18:50,537 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker具备创作文本内容的能力，且其关键词和输入模式与请求匹配",
+  "confidence": 0.9
+}...
+2026-02-10 21:18:57,871 - INFO - LLM Response Code: 200
+2026-02-10 21:18:57,871 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求'设置提醒'属于MemoExtractionWorker的能力范围，该Worker具备设置提醒的功能，并且关键词和输入模式也匹配。",
+  "confidence": 0.95
+}...
+2026-02-10 21:18:57,871 - ERROR - W-8 LLM 调用异常: Expecting ',' delimiter: line 3 column 19 (char 61)
+Traceback (most recent call last):
+  File "/home/leoli/Downloads_for_ai/Programs/System2.0/utils/load_selector.py", line 54, in call_llm_dashscope
+    result = json.loads(cleaned_result.replace("'",'"'))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 353, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 3 column 19 (char 61)
+2026-02-10 21:20:03,017 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 21:20:03,019 - INFO - Agent Information: deepseek-v3
+2026-02-10 21:20:13,892 - INFO - LLM Response Code: 200
+2026-02-10 21:20:13,892 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 21:20:15,629 - INFO - LLM Response Code: 200
+2026-02-10 21:20:15,629 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 21:20:30,714 - INFO - LLM Response Code: 200
+2026-02-10 21:20:30,714 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求明确提到'文本生成'，且TextGenerationWorker的能力定义中包含'创作文本内容'等与文本生成直接相关的能力",
+  "confidence": 1.0
+}...
+2026-02-10 21:20:30,714 - ERROR - W-8 LLM 调用异常: Expecting ',' delimiter: line 3 column 23 (char 65)
+Traceback (most recent call last):
+  File "/home/leoli/Downloads_for_ai/Programs/System2.0/utils/load_selector.py", line 54, in call_llm_dashscope
+    result = json.loads(cleaned_result.replace("'",'"'))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 353, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 3 column 23 (char 65)
+2026-02-10 21:21:01,029 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 21:21:01,029 - INFO - Agent Information: deepseek-v3
+2026-02-10 21:21:11,942 - INFO - LLM Response Code: 200
+2026-02-10 21:21:11,943 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 21:21:13,990 - INFO - LLM Response Code: 200
+2026-02-10 21:21:13,990 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 21:21:21,978 - INFO - LLM Response Code: 200
+2026-02-10 21:21:21,979 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求明确提到'文本生成'，且TextGenerationWorker的能力定义中包含'创作文本内容'等与文本生成相关的功能",
+  "confidence": 1.0
+}...
+2026-02-10 21:21:21,979 - ERROR - W-8 LLM 调用异常: Expecting ',' delimiter: line 3 column 23 (char 65)
+Traceback (most recent call last):
+  File "/home/leoli/Downloads_for_ai/Programs/System2.0/utils/load_selector.py", line 54, in call_llm_dashscope
+    result = json.loads(cleaned_result.replace("'",'"'))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 353, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 3 column 23 (char 65)
+2026-02-10 21:23:09,609 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 21:23:09,612 - INFO - Agent Information: deepseek-v3
+2026-02-10 21:23:21,039 - INFO - LLM Response Code: 200
+2026-02-10 21:24:23,621 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 21:25:20,390 - INFO - LLM Response Code: 200
+2026-02-10 21:25:49,372 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 21:26:46,566 - INFO - LLM Response Code: 200
+2026-02-10 21:26:57,650 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求明确提到'文本生成'，且TextGenerationWorker的能力定义中包含'创作文本内容'等与文本生成相关的功能",
+  "confidence": 1.0
+}...
+2026-02-10 21:31:11,790 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 21:31:11,790 - INFO - Agent Information: deepseek-v3
+2026-02-10 21:31:30,868 - INFO - LLM Response Code: 200
+2026-02-10 21:31:44,886 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 21:32:08,993 - INFO - LLM Response Code: 200
+2026-02-10 21:32:15,785 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 21:33:02,323 - INFO - LLM Response Code: 200
+2026-02-10 21:33:08,370 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求明确提到'文本生成'，与TextGenerationWorker的能力完全匹配",
+  "confidence": 1.0
+}...
+2026-02-10 21:33:51,978 - INFO - LLM Response Code: 200
+2026-02-10 21:33:58,141 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含'委托'关键词，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能",
+  "confidence": 0.9
+}...
+2026-02-10 21:35:16,170 - INFO - LLM Response Code: 200
+2026-02-10 21:35:21,580 - INFO - W-8 LLM 响应内容: {
+    "content": "春风轻拂绿柳梢，\n细雨润物静悄悄。\n花开满园争艳丽，\n鸟语枝头唱逍遥。\n\n溪水潺潺映碧空，\n蝴蝶翩翩舞芳丛。\n最是一年春好处，\n生机盎然入画中。",
+    "word_count": 56,
+    "confidence": 0.95
+}...
+2026-02-10 21:36:00,702 - INFO - LLM Response Code: 200
+2026-02-10 21:36:04,716 - INFO - W-8 LLM 响应内容: {
+    "item": "Speaker 3 明天要去找小王，让他帮忙做一个 PPT。委托对象：小王。",
+    "confidence": 1.0
+}...
+2026-02-10 21:38:20,990 - INFO - LLM Response Code: 200
+2026-02-10 21:38:26,715 - INFO - W-8 LLM 响应内容: {
+    "item": "Speaker 3 明天要去找小明，让他帮忙做一个 PPT。委托对象：小明。",
+    "confidence": 1.0
+}...
+2026-02-10 21:41:32,500 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 21:41:32,500 - INFO - Agent Information: deepseek-v3
+2026-02-10 21:41:43,393 - INFO - LLM Response Code: 200
+2026-02-10 21:41:49,713 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 21:41:52,054 - INFO - LLM Response Code: 200
+2026-02-10 21:41:55,354 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 21:42:06,998 - INFO - LLM Response Code: 200
+2026-02-10 21:42:06,998 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力定义相匹配",
+  "confidence": 1.0
+}...
+2026-02-10 21:42:13,621 - INFO - LLM Response Code: 200
+2026-02-10 21:42:13,621 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含'委托'关键词，符合MemoExtractionWorker的关键词列表和能力定义",
+  "confidence": 0.9
+}...
+2026-02-10 21:42:45,289 - INFO - LLM Response Code: 200
+2026-02-10 21:42:45,290 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "音量调节助手，负责根据用户需求调整设备音量，确保环境音量适合用户当前活动",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，目的是为了准备明天的会议",
+                "用户意见...
+2026-02-10 21:42:52,458 - INFO - LLM Response Code: 200
+2026-02-10 21:42:52,458 - INFO - W-8 LLM 响应内容: {'action_type': '降低音量', 'volume_level': '中等偏低', 'reason': 'Speaker 2要求将音乐调小一点，目的是为了准备明天的会议。', 'confidence': 1.0}...
+2026-02-10 21:42:52,459 - ERROR - W-8 LLM 调用异常: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+Traceback (most recent call last):
+  File "/home/leoli/Downloads_for_ai/Programs/System2.0/utils/load_selector.py", line 54, in call_llm_dashscope
+    result = json.loads(cleaned_result)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/json/decoder.py", line 353, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+2026-02-10 21:43:32,917 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 21:43:32,917 - INFO - Agent Information: deepseek-v3
+2026-02-10 21:43:43,524 - INFO - LLM Response Code: 200
+2026-02-10 21:43:43,524 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 21:43:45,320 - INFO - LLM Response Code: 200
+2026-02-10 21:43:45,320 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 21:43:47,064 - INFO - LLM Response Code: 200
+2026-02-10 21:43:47,064 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，与TextGenerationWorker的能力定义相匹配",
+  "confidence": 1.0
+}...
+2026-02-10 21:43:49,515 - INFO - LLM Response Code: 200
+2026-02-10 21:43:49,515 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其input_patterns也匹配'委托.*'的格式",
+  "confidence": 0.95
+}...
+2026-02-10 21:47:58,385 - ERROR - W-8 LLM 调用异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Max retries exceeded with url: /api/v1/services/aigc/text-generation/generation (Caused by NameResolutionError("HTTPSConnection(host='dashscope.aliyuncs.com', port=443): Failed to resolve 'dashscope.aliyuncs.com' ([Errno -3] Temporary failure in name resolution)"))
+Traceback (most recent call last):
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/site-packages/urllib3/connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/socket.py", line 962, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -3] Temporary failure in name resolution
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/site-packages/urllib3/connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/site-packages/urllib3/connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/site-packages/urllib3/connection.py", line 211, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='dashscope.aliyuncs.com', port=443): Failed to resolve 'dashscope.aliyuncs.com' ([Errno -3] Temporary failure in name resolution)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/site-packages/requests/adapters.py", line 644, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/site-packages/urllib3/connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/site-packages/urllib3/util/retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Max retries exceeded with url: /api/v1/services/aigc/text-generation/generation (Caused by NameResolutionError("HTTPSConnection(host='dashscope.aliyuncs.com', port=443): Failed to resolve 'dashscope.aliyuncs.com' ([Errno -3] Temporary failure in name resolution)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/leoli/Downloads_for_ai/Programs/System2.0/utils/load_selector.py", line 36, in call_llm_dashscope
+    response = Generation.call(
+               ^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/site-packages/dashscope/aigc/generation.py", line 158, in call
+    response = super().call(model=model,
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/site-packages/dashscope/client/base_api.py", line 440, in call
+    return request.call()
+           ^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/site-packages/dashscope/api_entities/http_request.py", line 106, in call
+    output = next(response)
+             ^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/site-packages/dashscope/api_entities/http_request.py", line 379, in _handle_request
+    raise e
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/site-packages/dashscope/api_entities/http_request.py", line 362, in _handle_request
+    response = session.post(url=self.url,
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/site-packages/requests/sessions.py", line 637, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/site-packages/requests/adapters.py", line 677, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Max retries exceeded with url: /api/v1/services/aigc/text-generation/generation (Caused by NameResolutionError("HTTPSConnection(host='dashscope.aliyuncs.com', port=443): Failed to resolve 'dashscope.aliyuncs.com' ([Errno -3] Temporary failure in name resolution)"))
+2026-02-10 21:48:34,317 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 21:48:34,317 - INFO - Agent Information: deepseek-v3
+2026-02-10 21:48:46,049 - INFO - LLM Response Code: 200
+2026-02-10 21:48:46,049 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 21:48:47,335 - INFO - LLM Response Code: 200
+2026-02-10 21:48:47,335 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 21:48:49,738 - INFO - LLM Response Code: 200
+2026-02-10 21:48:49,739 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker具备创作文本内容、生成教程步骤等能力，与请求高度匹配",
+  "confidence": 0.95
+}...
+2026-02-10 21:48:52,295 - INFO - LLM Response Code: 200
+2026-02-10 21:48:52,295 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能，其关键词列表和输入模式均匹配该请求。",
+  "confidence": 0.95
+}...
+2026-02-10 21:49:19,446 - INFO - LLM Response Code: 200
+2026-02-10 21:49:19,447 - INFO - W-8 LLM 响应内容: {
+    "content": "春风轻拂绿意浓，\n百花争艳映晴空。\n溪水潺潺歌不断，\n燕子归来觅旧踪。\n\n柳絮飘飘如雪舞，\n桃红李白各不同。\n最是一年春好处，\n人间处处焕新容。",
+    "word_count": 56,
+    "confidence": 0.9
+}...
+2026-02-10 21:49:31,823 - INFO - LLM Response Code: 200
+2026-02-10 21:49:31,823 - INFO - W-8 LLM 响应内容: {
+    "item": "Speaker 3明天要去找小王，让他帮忙做一个PPT。委托对象：小王。",
+    "confidence": 0.9
+}...
+2026-02-10 21:49:36,960 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 21:49:36,960 - INFO - Agent Information: deepseek-v3
+2026-02-10 21:49:46,119 - INFO - LLM Response Code: 200
+2026-02-10 21:49:46,120 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 21:49:47,800 - INFO - LLM Response Code: 200
+2026-02-10 21:49:47,800 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 21:49:49,845 - INFO - LLM Response Code: 200
+2026-02-10 21:49:49,845 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker具备创作文本内容的能力，且其关键词和输入模式与请求匹配",
+  "confidence": 0.95
+}...
+2026-02-10 21:49:52,079 - INFO - LLM Response Code: 200
+2026-02-10 21:49:52,079 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求中包含关键词'委托'，且符合MemoExtractionWorker的input_patterns中的'委托.*'模式，该Worker具备'委托任务分配'的能力",
+  "confidence": 0.9
+}...
+2026-02-10 21:50:43,038 - INFO - LLM Response Code: 200
+2026-02-10 21:51:11,317 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "环境调节助手，负责根据用户需求调整环境参数（如音量、光线等）以优化工作/生活场景",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，核心目的是为了准备明天的会议",
+               ...
+2026-02-10 21:53:01,754 - INFO - LLM Response Code: 200
+2026-02-10 21:53:01,755 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "环境调节助手，负责根据用户需求调整音频设备的音量设置，以优化工作环境",
+            "input_data": {
+                "用户需求": "Speaker 2要求将音乐调小一点，核心目的是为了准备明天的会议",
+                "用户意见...
+2026-02-10 21:55:13,289 - INFO - LLM Response Code: 200
+2026-02-10 21:55:25,876 - INFO - W-8 LLM 响应内容: {
+  "action_type": "调节音量",
+  "device_name": "Speaker 2",
+  "adjustment_value": "降低音量",
+  "reason": "Speaker 2要求将音乐调小一点，核心目的是为了准备明天的会议。",
+  "completion_status": "待执行"
+}...
+2026-02-10 21:58:31,765 - INFO - LLM Response Code: 200
+2026-02-10 22:06:22,237 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 22:06:22,237 - INFO - Agent Information: deepseek-v3
+2026-02-10 22:06:31,547 - INFO - LLM Response Code: 200
+2026-02-10 22:06:40,746 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 22:07:05,250 - INFO - LLM Response Code: 200
+2026-02-10 22:07:53,560 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 0.0
+}...
+2026-02-10 22:07:55,220 - INFO - LLM Response Code: 200
+2026-02-10 22:08:09,103 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker的能力包括创作文本内容、生成教程步骤等，与用户请求完全匹配",
+  "confidence": 1.0
+}...
+2026-02-10 22:08:17,341 - INFO - LLM Response Code: 200
+2026-02-10 22:08:31,343 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及'委托任务'，属于MemoExtractionWorker的能力范围，且关键词匹配",
+  "confidence": 0.9
+}...
+2026-02-10 22:08:43,761 - INFO - LLM Response Code: 200
+2026-02-10 22:09:35,950 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "环境调节助手，负责根据用户需求调整设备音量等环境参数，以优化工作/休息环境",
+            "input_data": {
+                "用户需求": "将音乐调小一点，核心目的是为了准备明天的会议",
+                "用户意见": null
+...
+2026-02-10 22:09:35,950 - ERROR - W-8 LLM 调用异常: malformed node or string on line 7: <ast.Name object at 0x7323ce6a2110>
+Traceback (most recent call last):
+  File "/home/leoli/Downloads_for_ai/Programs/System2.0/utils/load_selector.py", line 54, in call_llm_dashscope
+    result = ast.literal_eval(cleaned_result)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/ast.py", line 110, in literal_eval
+    return _convert(node_or_string)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/ast.py", line 99, in _convert
+    return dict(zip(map(_convert, node.keys),
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/ast.py", line 90, in _convert
+    return list(map(_convert, node.elts))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/ast.py", line 99, in _convert
+    return dict(zip(map(_convert, node.keys),
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/ast.py", line 99, in _convert
+    return dict(zip(map(_convert, node.keys),
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/ast.py", line 109, in _convert
+    return _convert_signed_num(node)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/ast.py", line 83, in _convert_signed_num
+    return _convert_num(node)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/ast.py", line 74, in _convert_num
+    _raise_malformed_node(node)
+  File "/home/leoli/anaconda3/envs/langchain/lib/python3.11/ast.py", line 71, in _raise_malformed_node
+    raise ValueError(msg + f': {node!r}')
+ValueError: malformed node or string on line 7: <ast.Name object at 0x7323ce6a2110>
+2026-02-10 22:09:47,442 - INFO - Action Extraction Prompt Length: 1518
+2026-02-10 22:09:47,442 - INFO - Agent Information: deepseek-v3
+2026-02-10 22:09:56,470 - INFO - LLM Response Code: 200
+2026-02-10 22:11:10,490 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260209175209_1",
+            "action": "调节音量",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-02-10 22:11:12,254 - INFO - LLM Response Code: 200
+2026-02-10 22:11:32,657 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "unknown",
+  "reason": "当前明确定义的workers均无法处理此类需求",
+  "confidence": 1.0
+}...
+2026-02-10 22:11:35,290 - INFO - LLM Response Code: 200
+2026-02-10 22:11:36,410 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "TextGenerationWorker",
+  "reason": "用户请求涉及文本生成，TextGenerationWorker具备创作文本内容、生成教程步骤等能力，与请求高度匹配",
+  "confidence": 0.95
+}...
+2026-02-10 22:11:38,506 - INFO - LLM Response Code: 200
+2026-02-10 22:11:40,172 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求包含关键词'委托'，且MemoExtractionWorker的能力定义中明确包含'委托任务分配'功能",
+  "confidence": 0.95
+}...
+2026-02-10 22:11:51,575 - INFO - LLM Response Code: 200
+2026-02-10 22:11:57,862 - INFO - W-8 LLM 响应内容: {
+    "prompt": [
+        {
+            "identity": "音频调节助手，负责根据用户需求调整音频设备的音量设置",
+            "input_data": {
+                "用户需求": "将音乐调小一点，以便Speaker 2明天下午开会时不受干扰",
+                "用户意见": "None"
+ ...
+2026-02-10 22:12:16,855 - INFO - LLM Response Code: 200
+2026-02-10 22:12:18,516 - INFO - W-8 LLM 响应内容: {
+    "content": "《春之絮语》\n\n东风轻吻柳梢时，\n嫩绿偷爬老树枝。\n燕子衔泥新筑梦，\n桃花蘸水写相思。\n\n蝴蝶驮着阳光走，\n露珠在草尖颤抖，\n大地忽然柔软了——\n原来春天，\n是万物踮起脚尖的等候。",
+    "word_count": 56,
+    "confidence": 0.9
+}...
+2026-02-10 22:12:32,981 - INFO - LLM Response Code: 200
+2026-02-10 22:12:35,127 - INFO - W-8 LLM 响应内容: {
+    "item": "Speaker 3明天要去找小王，让他帮忙做一个PPT。委托对象：小王。核心目的：制作PPT。",
+    "confidence": 1.0
+}...
+2026-02-10 22:12:48,171 - INFO - LLM Response Code: 200
+2026-02-10 22:12:50,962 - INFO - W-8 LLM 响应内容: {
+  "action_type": "调节音量",
+  "volume_adjustment": "调小",
+  "scheduled_time": "2026-02-10 下午",
+  "target_device": "Speaker 2",
+  "confidence": 1.0
+}...
+2026-02-10 22:13:41,431 - INFO - LLM Response Code: 200
+2026-02-10 22:13:43,906 - INFO - W-8 LLM 响应内容: {'action_type': '调节音量', 'volume_adjustment': '调整到20', 'scheduled_time': '2026-02-10 下午', 'target_device': 'Speaker 2', 'confidence': 1.0}...
