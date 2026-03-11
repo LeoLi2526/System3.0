@@ -2,10 +2,11 @@
   "has_conflict": "false",
   "conflicts_description": "",
   "evidence": "",
+  "conflict_targets": [],
   "suggestions": [
     {
-      "action": "",
-      "detail": ""
+      "action": "no_action",
+      "detail": "冲突检测结果为空，未生成有效提醒。"
     }
   ],
   "confidence": 0.0

@@ -33,6 +33,75 @@ class RouteExecuter:
         # 避免过长路径
         return text[:80]
 
+    def _resolve_conflict_target_path(self, target_path: str) -> Path | None:
+        if not target_path:
+            return None
+        candidate = (PROJECT_ROOT / target_path).resolve()
+        try:
+            candidate.relative_to(PROJECT_ROOT.resolve())
+        except ValueError:
+            return None
+        return candidate
+
+    def _prompt_conflict_resolution(self, conflict_result: Dict[str, Any]) -> str:
+        print("\n" + "=" * 20 + " 检测到备忘冲突 " + "=" * 20)
+        print(f"冲突描述: {conflict_result.get('conflicts_description', '')}")
+        print(f"判定依据: {conflict_result.get('evidence', '')}")
+
+        targets = conflict_result.get("conflict_targets", []) or []
+        if targets:
+            print("冲突历史项:")
+            for idx, target in enumerate(targets, start=1):
+                print(
+                    f"  [{idx}] path={target.get('path', '')} | item={target.get('item', '')} | "
+                    f"time={target.get('request_time', '')} | location={target.get('request_location', '')} | reason={target.get('reason', '')}"
+                )
+        else:
+            print("未获得可精确定位的冲突历史项，当前仅建议忽略新事项。")
+
+        print("请选择冲突处理方式:")
+        print("1. 保留历史事项，忽略新的事项")
+        if targets:
+            print("2. 删除冲突的历史数据，保存新的数据记录")
+
+        valid_choices = {"1"}
+        if targets:
+            valid_choices.add("2")
+
+        while True:
+            choice = input("请输入选项编号: ").strip()
+            if choice in valid_choices:
+                return choice
+            print("无效选项，请重新输入。")
+
+    def _delete_conflicting_history(self, conflict_result: Dict[str, Any]) -> None:
+        for target in conflict_result.get("conflict_targets", []) or []:
+            file_path = self._resolve_conflict_target_path(str(target.get("path", "") or ""))
+            if not file_path:
+                print(f"[WARN] 无法解析冲突文件路径: {target.get('path', '')}")
+                continue
+            if not file_path.exists() or not file_path.is_file():
+                print(f"[WARN] 冲突历史文件不存在，跳过删除: {file_path}")
+                continue
+            try:
+                file_path.unlink()
+                print(f"[INFO] 已删除冲突历史文件: {file_path}")
+            except Exception as e:
+                print(f"[WARN] 删除冲突历史文件失败 {file_path}: {e}")
+
+    def _handle_conflict_before_persist(self, merged_response: Dict[str, Any], conflict_result: Dict[str, Any]) -> bool:
+        if str(conflict_result.get("has_conflict", "false")).lower() != "true":
+            return True
+
+        decision = self._prompt_conflict_resolution(conflict_result)
+        if decision == "1":
+            print("[INFO] 已选择保留历史事项，忽略新的事项。")
+            return False
+
+        self._delete_conflicting_history(conflict_result)
+        print("[INFO] 已选择删除冲突历史事项并保存新的事项。")
+        return True
+
     def _persist_memo_output(self, action_id: Any, merged_response: Dict[str, Any]) -> None:
         """将 memo 最终输出按 source_request_maker/source_start_time 落盘到 output 目录。"""
         try:
@@ -53,6 +122,10 @@ class RouteExecuter:
             default_inputs_dir = str(PROJECT_ROOT / "process_results" / "multidata" / time_part)
 
             conflict_result = self.conflict_reminder_worker.detect_conflicts(merged_response)
+            should_persist = self._handle_conflict_before_persist(merged_response, conflict_result)
+            if not should_persist:
+                return
+
             conflict_out_path = Path(file_path).parent / "conflict_reminder.json"
             with conflict_out_path.open("w", encoding="utf-8") as f:
                 json.dump(conflict_result, f, ensure_ascii=False, indent=2)

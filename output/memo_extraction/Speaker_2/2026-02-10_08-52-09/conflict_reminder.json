@@ -1,12 +1,21 @@
 {
   "has_conflict": "true",
-  "conflicts_description": "时间冲突：Speaker 2计划今天下午同时去商场和医院",
+  "conflicts_description": "Speaker 2计划今天下午去商场购买羽绒服，与已安排的去医院进行医疗活动时间冲突",
   "evidence": "new_item.source_description.request_time与history_items[1].source_description.request_time均为2026-02-10 下午",
+  "conflict_targets": [
+    {
+      "path": "output/memo_extraction/Speaker_2/2026-02-09_17-52-09/action_20260311_202134_399d1f5b_0.json",
+      "item": "去医院进行医疗活动",
+      "request_time": "2026-02-10 下午",
+      "request_location": "医院",
+      "reason": "时间冲突"
+    }
+  ],
   "suggestions": [
     {
       "action": "调整时间",
-      "detail": "Speaker 2需要在同一时间前往两个不同地点，建议调整其中一个活动的时间"
+      "detail": "Speaker 2在2026-02-10 下午已有医疗活动安排，建议调整购买羽绒服的时间"
     }
   ],
-  "confidence": 0.9
+  "confidence": 1.0
 }

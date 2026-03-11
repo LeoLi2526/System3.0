@@ -27,12 +27,22 @@ C. 待办/截止压力：当 new_item 或历史项存在 deadline_ts，且在短
 2) 字段必须与下面“输出格式”完全一致：不允许新增字段、不允许缺失字段、不允许改名。
 3) 所有字段都必须出现；无法确定则用空字符串/空数组/0.0。
 4) 不要编造不存在的历史事件；所有冲突引用必须能在 history_items 中找到依据（用 path 或 item/时间等字段指向）。
+5) 若判定存在冲突，必须尽可能在 conflict_targets 中给出可定位的历史项，优先填写 history_items[*].path；仅当 history_items 中确实无 path 时才允许置空。
 
 严格按照一下JSON格式输出：
 {
 	"has_conflict": "true|false",
 	"conflicts_description": "冲突的具体描述",
 	"evidence": "做出判定的依据，引用历史事件的 path 或 item/时间等字段",
+	"conflict_targets": [
+		{
+			"path": "冲突历史文件路径，必须来自 history_items[*].path；无则空字符串",
+			"item": "冲突历史事项名称",
+			"request_time": "冲突涉及的时间，优先使用 source_description.request_time",
+			"request_location": "冲突涉及的地点，优先使用 source_description.request_location",
+			"reason": "时间冲突|地点冲突|截止压力|重复记录"
+		}
+	],
 	"suggestions": [
 		{
 			"action": "给出的建议行动，例如“调整时间”、“调整地点”、“优先处理”等",
@@ -46,9 +56,12 @@ C. 待办/截止压力：当 new_item 或历史项存在 deadline_ts，且在短
 - 时间冲突（优先用 request_time）：
 	1) 优先使用 new_item.source_description.request_time 与 history_items[*].source_description.request_time 进行比较。
 	2) 若任一侧缺失 request_time，才允许退化使用 start_ts/end_ts 做弱判断，并在 evidence 中明确说明“request_time缺失，使用start_ts/end_ts推断”。
+	3) 若存在时间冲突，conflict_targets 中必须给出对应的历史项 path/item/request_time。
 - 地点冲突（优先用 request_location）：
 	1) 优先使用 new_item.source_description.request_location 与 history_items[*].source_description.request_location。
 	2) 若任一侧缺失 request_location，才允许退化使用 location，并在 evidence 中说明。
+	3) 若存在地点/行程冲突，conflict_targets 中必须给出对应的历史项 path/item/request_location。
 - 截止压力：若在同一日/短窗口存在多个 deadline_ts 或密集事项，建议优先级与拆分。
+	1) 若存在截止压力，conflict_targets 中列出造成压力的关键历史项。
 
 现在请基于输入JSON直接输出符合格式的JSON结果。

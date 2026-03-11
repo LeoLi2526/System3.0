@@ -21,6 +21,55 @@ class ConflictReminderWorker:
         self.config = load_config(config_path)
         self.prompt_template = load_prompt_template("conflict_reminder")
 
+    def _fallback_result(self) -> Dict[str, Any]:
+        return {
+            "has_conflict": "false",
+            "conflicts_description": "",
+            "evidence": "",
+            "conflict_targets": [],
+            "suggestions": [
+                {
+                    "action": "no_action",
+                    "detail": "冲突检测结果为空，未生成有效提醒。"
+                }
+            ],
+            "confidence": 0.0,
+        }
+
+    def _normalize_result(self, response: Dict[str, Any]) -> Dict[str, Any]:
+        normalized = self._fallback_result()
+        normalized["has_conflict"] = "true" if str(response.get("has_conflict", "false")).lower() == "true" else "false"
+        normalized["conflicts_description"] = str(response.get("conflicts_description", "") or "")
+        normalized["evidence"] = str(response.get("evidence", "") or "")
+        normalized["confidence"] = float(response.get("confidence", 0.0) or 0.0)
+
+        suggestions = response.get("suggestions", [])
+        if isinstance(suggestions, list):
+            normalized["suggestions"] = [
+                {
+                    "action": str(item.get("action", "") or ""),
+                    "detail": str(item.get("detail", "") or ""),
+                }
+                for item in suggestions
+                if isinstance(item, dict)
+            ] or normalized["suggestions"]
+
+        targets = response.get("conflict_targets", [])
+        if isinstance(targets, list):
+            normalized["conflict_targets"] = [
+                {
+                    "path": str(item.get("path", "") or ""),
+                    "item": str(item.get("item", "") or ""),
+                    "request_time": str(item.get("request_time", "") or ""),
+                    "request_location": str(item.get("request_location", "") or ""),
+                    "reason": str(item.get("reason", "") or ""),
+                }
+                for item in targets
+                if isinstance(item, dict)
+            ]
+
+        return normalized
+
     def _read_json_file(self, file_path: Path) -> Dict[str, Any] | None:
         try:
             with file_path.open("r", encoding="utf-8") as f:
@@ -84,16 +133,6 @@ class ConflictReminderWorker:
 
         response = call_llm_dashscope(prompt, "worker_model")
         if isinstance(response, dict):
-            return response
+            return self._normalize_result(response)
 
-        return {
-            "has_conflict": False,
-            "conflicts": [],
-            "suggestions": [
-                {
-                    "action": "no_action",
-                    "detail": "冲突检测结果为空，未生成有效提醒。"
-                }
-            ],
-            "confidence": 0.0,
-        }
+        return self._fallback_result()
