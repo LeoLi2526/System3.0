@@ -1,12 +1,12 @@
 {
   "has_conflict": "true",
-  "conflicts_description": "Speaker 3在2026-02-12既有出差行程又有回老家行程，时间冲突",
-  "evidence": "new_item.source_description.request_time与history_items[0].source_description.request_time均为2026-02-12",
+  "conflicts_description": "新备忘“Speaker 3后天出差”与历史事件“回老家行程”和“回老家”在同一天（2026-02-12），且地点不一致（出差地点未指定，回老家地点为“老家”）",
+  "evidence": "历史事件的 path: output/memo_extraction/Speaker_3/2026-02-09_17-52-09/action_20260311_004214_d0c7de3a_1.json 和 output/memo_extraction/Speaker_3/2026-02-09_17-52-09/action_20260313_155308_966ee58a_1.json",
   "suggestions": [
     {
       "action": "调整时间",
-      "detail": "Speaker 3在2026-02-12既有出差行程又有回老家行程，建议调整其中一个行程的时间以避免冲突"
+      "detail": "建议调整出差或回老家的时间以避免冲突"
     }
   ],
-  "confidence": 1.0
+  "confidence": 0.9
 }

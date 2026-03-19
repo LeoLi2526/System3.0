@@ -1,12 +1,12 @@
 {
   "has_conflict": "true",
-  "conflicts_description": "时间冲突：Speaker 2计划今天下午同时去商场和医院",
-  "evidence": "new_item.source_description.request_time与history_items[1].source_description.request_time均为2026-02-10 下午，且参与者均为Speaker 2",
+  "conflicts_description": "Speaker 2在2026-02-10下午同时有去医院和去商场的行程",
+  "evidence": "output/memo_extraction/Speaker_2/2026-02-09_17-52-09/action_20260313_155308_dc4c0f34_0.json",
   "suggestions": [
     {
       "action": "调整时间",
-      "detail": "Speaker 2计划在同一时间进行两项活动，需要调整其中一项的时间以避免冲突"
+      "detail": "建议调整其中一个行程的时间以避免冲突"
     }
   ],
-  "confidence": 1.0
+  "confidence": 0.9
 }

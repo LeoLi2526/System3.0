@@ -1,0 +1,57 @@
+2026-03-19 17:05:14,315 - INFO - Action Extraction Prompt Length: 1457
+2026-03-19 17:05:14,316 - INFO - Agent Information: deepseek-v3
+2026-03-19 17:06:37,493 - INFO - Action Extraction Prompt Length: 1457
+2026-03-19 17:06:37,493 - INFO - Agent Information: deepseek-v3
+2026-03-19 17:06:48,987 - INFO - LLM Response Code: 200
+2026-03-19 17:06:48,987 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260210085209_1",
+            "action": "设置备忘",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-03-19 17:06:52,269 - INFO - LLM Response Code: 200
+2026-03-19 17:06:52,269 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及设置备忘，符合MemoExtractionWorker的能力定义中的关键词和输入模式，特别是与'备忘'、'提醒'相关的功能。",
+  "confidence": 0.95
+}...
+2026-03-19 17:06:55,973 - INFO - LLM Response Code: 200
+2026-03-19 17:06:55,973 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及设置备忘，与MemoExtractionWorker的能力定义中的关键词和输入模式相匹配，特别是与'设置提醒'、'记录未来事件'等能力相关。",
+  "confidence": 0.95
+}...
+2026-03-19 17:07:04,958 - INFO - LLM Response Code: 200
+2026-03-19 17:07:04,958 - INFO - W-8 LLM 响应内容: {
+    "item": "购买羽绒服",
+    "category": "todo",
+    "start_ts": "2026-02-10 08:52:09",
+    "end_ts": "",
+    "deadline_ts": "",
+    "reminder_ts": "",
+    "recurrence": "",
+    "location": "商场",
+    "p...
+2026-03-19 17:07:13,982 - INFO - LLM Response Code: 200
+2026-03-19 17:07:13,982 - INFO - W-8 LLM 响应内容: {
+	"has_conflict": "true",
+	"conflicts_description": "Speaker 2在2026-02-10下午同时有去医院和去商场的行程",
+	"evidence": "output/memo_extraction/Speaker_2/2026-02-09_17-52-09/action_20260313_155308_dc4c0f34_0.json",
+...
+2026-03-19 17:07:20,742 - INFO - LLM Response Code: 200
+2026-03-19 17:07:20,742 - INFO - W-8 LLM 响应内容: {
+    "item": "Speaker 3后天出差",
+    "category": "schedule",
+    "start_ts": "2026-02-10 08:52:09",
+    "end_ts": "",
+    "deadline_ts": "",
+    "reminder_ts": "",
+    "recurrence": "",
+    "location": ...
+2026-03-19 17:07:31,571 - INFO - LLM Response Code: 200
+2026-03-19 17:07:31,571 - INFO - W-8 LLM 响应内容: {
+	"has_conflict": "true",
+	"conflicts_description": "新备忘“Speaker 3后天出差”与历史事件“回老家行程”和“回老家”在同一天（2026-02-12），且地点不一致（出差地点未指定，回老家地点为“老家”）",
+	"evidence": "历史事件的 path: output/memo_extraction/Speaker_3/2026-...
