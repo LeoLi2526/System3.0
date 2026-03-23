@@ -2,6 +2,7 @@ from utils.load_selector import load_config, load_prompt_template, call_llm_dash
 from agents.multimodel_agent import EventDescriptionAgent
 from agents.driving_data_agent import DrivingDataAgent
 from workers.conflict_reminder_worker import ConflictReminderWorker
+from backend.app.services.conflict_resolution import ConflictResolutionService
 from typing import Optional, List, Dict, Any
 from pathlib import Path
 import os
@@ -21,6 +22,8 @@ class RouteExecuter:
         self.EventDescriptionAgent = EventDescriptionAgent(prompt_name="multimodal_snapshot")
         self.DrivingDataAgent = DrivingDataAgent()
         self.conflict_reminder_worker = ConflictReminderWorker()
+        self.conflict_resolution_service = ConflictResolutionService(PROJECT_ROOT / "output")
+        self.auto_confirm = str(os.getenv("AUTO_CONFIRM", "false")).strip().lower() in {"1", "true", "yes", "y"}
 
     def _safe_filename(self, s: Any) -> str:
         """将任意值转换为适合作为文件/目录名的安全字符串。"""
@@ -33,43 +36,277 @@ class RouteExecuter:
         # 避免过长路径
         return text[:80]
 
-    def _persist_memo_output(self, action_id: Any, merged_response: Dict[str, Any]) -> None:
+    def _persist_json(self, path: Path, data: Dict[str, Any]) -> None:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with path.open("w", encoding="utf-8") as f:
+            json.dump(data, f, ensure_ascii=False, indent=2)
+
+    def _read_json(self, path: Path) -> Dict[str, Any] | None:
+        try:
+            with path.open("r", encoding="utf-8") as f:
+                data = json.load(f)
+            return data if isinstance(data, dict) else None
+        except Exception:
+            return None
+
+    def _build_memo_paths(self, action_id: Any, merged_response: Dict[str, Any]) -> Dict[str, Path]:
+        request_maker = merged_response.get("source_request_maker", "unknown")
+        start_time = merged_response.get("source_start_time", "unknown")
+
+        maker_part = self._safe_filename(request_maker)
+        time_part = self._safe_filename(start_time)
+        action_part = self._safe_filename(action_id)
+
+        base_dir = PROJECT_ROOT / "output" / "memo_extraction" / maker_part / time_part
+        file_path = base_dir / f"{action_part}.json"
+        return {
+            "base_dir": base_dir,
+            "file_path": file_path,
+            "conflict_path": base_dir / "conflict_reminder.json",
+            "camera_path": base_dir / "camera_data.json",
+            "driving_path": base_dir / "driving_data.json",
+            "inputs_dir": PROJECT_ROOT / "process_results" / "multidata" / time_part,
+        }
+
+    def _has_conflict(self, conflict_result: Dict[str, Any]) -> bool:
+        return str(conflict_result.get("has_conflict", "false")).strip().lower() == "true"
+
+    def _prepare_conflict_file(self, conflict_result: Dict[str, Any], base_dir: Path, record_id: str) -> Dict[str, Any]:
+        prepared = dict(conflict_result)
+        prepared["current_record"] = {
+            "directory": str(base_dir),
+            "record_id": record_id,
+        }
+        if self._has_conflict(prepared) and "resolution" not in prepared:
+            prepared["resolution"] = {
+                "status": "pending",
+                "selected_action": "",
+                "detail": "",
+                "resolved_at": "",
+            }
+        return prepared
+
+    def _print_conflict_summary(self, conflict_result: Dict[str, Any]) -> None:
+        print("=" * 20 + " 冲突提醒 " + "=" * 20)
+        print(f"冲突描述: {conflict_result.get('conflicts_description', '')}")
+        print(f"判定依据: {conflict_result.get('evidence', '')}")
+
+        suggestions = conflict_result.get("suggestions", [])
+        if isinstance(suggestions, list) and suggestions:
+            print("建议:")
+            for idx, item in enumerate(suggestions, start=1):
+                if not isinstance(item, dict):
+                    continue
+                print(f"  {idx}. {item.get('action', '')} - {item.get('detail', '')}")
+
+        candidates = conflict_result.get("resolution_candidates", [])
+        if isinstance(candidates, list) and candidates:
+            print("候选冲突记录:")
+            for idx, item in enumerate(candidates, start=1):
+                if not isinstance(item, dict):
+                    continue
+                print(
+                    f"  {idx}. {item.get('item', '')} | time={item.get('time', '')} | "
+                    f"location={item.get('location', '')} | path={item.get('path', '')}"
+                )
+        print("=" * 50)
+
+    def _select_resolution_action(self, conflict_result: Dict[str, Any]) -> str:
+        options = conflict_result.get("resolution_options", [])
+        normalized_options = [item for item in options if isinstance(item, dict) and item.get("action")]
+        if not normalized_options:
+            return "keep_both"
+
+        if self.auto_confirm:
+            return "keep_both"
+
+        print("可选解决方案:")
+        for idx, option in enumerate(normalized_options, start=1):
+            print(f"  {idx}. {option.get('label', option.get('action', ''))} ({option.get('action', '')})")
+
+        while True:
+            user_input = input("请选择解决方案编号或动作名（默认 keep_both）: ").strip()
+            if not user_input:
+                return "keep_both"
+
+            if user_input.isdigit():
+                index = int(user_input) - 1
+                if 0 <= index < len(normalized_options):
+                    return str(normalized_options[index].get("action"))
+
+            for option in normalized_options:
+                if user_input == option.get("action"):
+                    return str(option.get("action"))
+
+            print("无效输入，请重试。")
+
+    def _collect_updated_memo(self) -> Dict[str, Any] | None:
+        if self.auto_confirm:
+            return None
+
+        print("请输入要更新到新备忘中的 JSON 对象，例如 {\"start_ts\": \"2026-03-23 10:00:00\"}。")
+        print("直接回车表示不额外修改。")
+        while True:
+            raw_input_text = input("更新内容: ").strip()
+            if not raw_input_text:
+                return None
+            try:
+                parsed = json.loads(raw_input_text)
+            except json.JSONDecodeError:
+                print("JSON 格式无效，请重试。")
+                continue
+            if not isinstance(parsed, dict):
+                print("只接受 JSON 对象，请重试。")
+                continue
+            return parsed
+
+    def _collect_history_updates(self, conflict_result: Dict[str, Any], selected_action: str) -> List[Dict[str, Any]] | None:
+        if self.auto_confirm:
+            return None
+
+        candidates = [item for item in conflict_result.get("resolution_candidates", []) if isinstance(item, dict)]
+        if not candidates:
+            return None
+
+        force_linked = selected_action in {"replace_old_with_new", "merge_into_new", "merge_into_old"}
+        if not force_linked:
+            choice = input("是否联动处理历史冲突记录？(y/n): ").strip().lower()
+            if choice not in {"y", "yes"}:
+                return None
+
+        print("可联动的历史记录:")
+        for idx, item in enumerate(candidates, start=1):
+            print(f"  {idx}. {item.get('item', '')} | time={item.get('time', '')} | path={item.get('path', '')}")
+
+        while True:
+            selected = input("输入要联动的编号，多个用逗号分隔: ").strip()
+            if not selected:
+                return None
+            try:
+                indexes = sorted({int(part.strip()) - 1 for part in selected.split(",") if part.strip()})
+            except ValueError:
+                print("编号格式无效，请重试。")
+                continue
+            if any(index < 0 or index >= len(candidates) for index in indexes):
+                print("存在越界编号，请重试。")
+                continue
+            break
+
+        action_mapping = {
+            "replace_old_with_new": "replace_with_new",
+            "merge_into_old": "merge_from_new",
+        }
+        history_action = action_mapping.get(selected_action, "acknowledge")
+        if not force_linked:
+            print("历史记录联动动作：archive=归档旧记录，update=更新旧记录，acknowledge=仅标记已处理")
+            history_action = input("请选择历史动作（默认 acknowledge）: ").strip().lower() or "acknowledge"
+            if history_action not in {"archive", "update", "acknowledge"}:
+                history_action = "acknowledge"
+
+        history_updated_memo = None
+        if history_action == "update":
+            print("请输入要更新到历史记录中的 JSON 对象。直接回车表示不修改字段。")
+            while True:
+                raw_input_text = input("历史更新内容: ").strip()
+                if not raw_input_text:
+                    break
+                try:
+                    parsed = json.loads(raw_input_text)
+                except json.JSONDecodeError:
+                    print("JSON 格式无效，请重试。")
+                    continue
+                if not isinstance(parsed, dict):
+                    print("只接受 JSON 对象，请重试。")
+                    continue
+                history_updated_memo = parsed
+                break
+
+        detail = input("请输入历史联动说明（可留空）: ").strip()
+
+        updates: List[Dict[str, Any]] = []
+        for index in indexes:
+            candidate = candidates[index]
+            updates.append(
+                {
+                    "directory": candidate.get("directory", ""),
+                    "record_id": candidate.get("record_id", ""),
+                    "history_action": history_action,
+                    "updated_memo": history_updated_memo if isinstance(history_updated_memo, dict) else None,
+                    "detail": detail,
+                }
+            )
+        return updates
+
+    def _handle_conflict_resolution(
+        self,
+        base_dir: Path,
+        file_path: Path,
+        action_id: str,
+        merged_response: Dict[str, Any],
+        conflict_result: Dict[str, Any],
+    ) -> Dict[str, Any]:
+        if not self._has_conflict(conflict_result):
+            return merged_response
+
+        self._print_conflict_summary(conflict_result)
+        selected_action = self._select_resolution_action(conflict_result)
+        detail = "自动确认，默认保留两条记录。" if self.auto_confirm and selected_action == "keep_both" else ""
+        updated_memo = None
+        history_updates = None
+
+        if selected_action in {"update_new", "merge_into_new"}:
+            updated_memo = self._collect_updated_memo()
+            if updated_memo:
+                detail = f"用户更新新备忘字段: {', '.join(updated_memo.keys())}"
+        elif not self.auto_confirm:
+            detail = input("请输入本次解决说明（可留空）: ").strip()
+
+        history_updates = self._collect_history_updates(conflict_result, selected_action)
+
+        self.conflict_resolution_service.resolve(
+            directory=str(base_dir),
+            record_id=action_id,
+            action=selected_action,
+            detail=detail,
+            updated_memo=updated_memo,
+            history_updates=history_updates,
+        )
+
+        resolved_data = self._read_json(file_path)
+        return resolved_data if isinstance(resolved_data, dict) else merged_response
+
+    def _persist_memo_output(self, action_id: Any, merged_response: Dict[str, Any]) -> Dict[str, Any]:
         """将 memo 最终输出按 source_request_maker/source_start_time 落盘到 output 目录。"""
         try:
-            request_maker = merged_response.get("source_request_maker", "unknown")
-            start_time = merged_response.get("source_start_time", "unknown")
-
-            maker_part = self._safe_filename(request_maker)
-            time_part = self._safe_filename(start_time)
-            action_part = self._safe_filename(action_id)
-
-            base_dir = os.path.join("output", "memo_extraction", maker_part, time_part)
-            os.makedirs(base_dir, exist_ok=True)
-
-
-            file_path = os.path.join(base_dir, f"{action_part}.json")
+            paths = self._build_memo_paths(action_id, merged_response)
+            base_dir = paths["base_dir"]
+            file_path = paths["file_path"]
             agent = self.EventDescriptionAgent
             driving_agent = self.DrivingDataAgent
-            default_inputs_dir = str(PROJECT_ROOT / "process_results" / "multidata" / time_part)
+            default_inputs_dir = str(paths["inputs_dir"])
 
             conflict_result = self.conflict_reminder_worker.detect_conflicts(merged_response)
-            conflict_out_path = Path(file_path).parent / "conflict_reminder.json"
-            with conflict_out_path.open("w", encoding="utf-8") as f:
-                json.dump(conflict_result, f, ensure_ascii=False, indent=2)
+            conflict_result = self._prepare_conflict_file(conflict_result, base_dir, self._safe_filename(action_id))
 
             result = agent.analyze_event(default_inputs_dir)
-            driving_result = driving_agent.analyze_event(default_inputs_dir, time_part)
-            out_path = Path(file_path).parent / "camera_data.json"
-            with out_path.open("w", encoding="utf-8") as f:
-                        json.dump(result, f, ensure_ascii=False, indent=2)
-            driving_out_path = Path(file_path).parent / "driving_data.json"
-            with driving_out_path.open("w", encoding="utf-8") as f:
-                        json.dump(driving_result, f, ensure_ascii=False, indent=2)
-            with open(file_path, "w", encoding="utf-8") as f:
-                json.dump(merged_response, f, ensure_ascii=False, indent=2)
+            driving_result = driving_agent.analyze_event(default_inputs_dir, paths["base_dir"].name)
+
+            self._persist_json(file_path, merged_response)
+            self._persist_json(paths["conflict_path"], conflict_result)
+            self._persist_json(paths["camera_path"], result if isinstance(result, dict) else {"error": str(result)})
+            self._persist_json(paths["driving_path"], driving_result if isinstance(driving_result, dict) else {"error": str(driving_result)})
+
+            return self._handle_conflict_resolution(
+                base_dir=base_dir,
+                file_path=file_path,
+                action_id=self._safe_filename(action_id),
+                merged_response=merged_response,
+                conflict_result=conflict_result,
+            )
         except Exception as e:
             # 落盘失败不影响主流程
             print(f"[WARN] memo 输出保存失败: {e}")
+            return merged_response
 
     def _build_final_response(self, worker_type_name: str, action_id: Any, response: Any, action_extractor_result: Dict[str, Any]) -> Dict[str, Any]:
         if worker_type_name != "MemoExtractionWorker":
@@ -83,7 +320,7 @@ class RouteExecuter:
 
         if isinstance(response, dict):
             merged_response = {**response, **metadata}
-            self._persist_memo_output(action_id, merged_response)
+            merged_response = self._persist_memo_output(action_id, merged_response)
         else:
             merged_response = {
                 "worker_output": response,
@@ -91,7 +328,7 @@ class RouteExecuter:
             }
 
             # 非 dict 情况也落盘，便于排查（字段名保持一致）
-            self._persist_memo_output(action_id, merged_response)
+            merged_response = self._persist_memo_output(action_id, merged_response)
 
         return {action_id: merged_response}
 
@@ -127,7 +364,7 @@ class RouteExecuter:
                 print("="*50)
                 
                 # 用户确认环节
-                user_input = input("结果是否满意？(y/输入修改意见): ").strip()  
+                user_input = "y" if self.auto_confirm else input("结果是否满意？(y/输入修改意见): ").strip()  
                 if user_input.lower() in ['y', 'yes', '']:
                     final_responses.append(
                         self._build_final_response(worker_type_name, id, response, action_extractor_result)

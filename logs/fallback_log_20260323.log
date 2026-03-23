@@ -1,0 +1,69 @@
+2026-03-23 10:45:17,896 - INFO - Action Extraction Prompt Length: 1457
+2026-03-23 10:45:17,896 - INFO - Agent Information: deepseek-v3
+2026-03-23 10:45:28,799 - INFO - LLM Response Code: 200
+2026-03-23 10:45:28,799 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260210085209_1",
+            "action": "设置备忘",
+            "descriptions": {
+                "event_participants": "Speaker 2",
+               ...
+2026-03-23 10:45:32,277 - INFO - LLM Response Code: 200
+2026-03-23 10:45:32,277 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及设置备忘，符合MemoExtractionWorker的能力定义中的关键词和输入模式，特别是'设置备忘'与'备忘'、'记住'等关键词匹配。",
+  "confidence": 0.95
+}...
+2026-03-23 10:45:35,129 - INFO - LLM Response Code: 200
+2026-03-23 10:45:35,129 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求涉及设置备忘，符合MemoExtractionWorker的能力定义中的关键词和输入模式，特别是与'设置提醒'、'记录未来事件'等能力相匹配。",
+  "confidence": 0.95
+}...
+2026-03-23 10:47:55,723 - INFO - LLM Response Code: 200
+2026-03-23 10:47:55,723 - INFO - W-8 LLM 响应内容: {
+    "item": "购买羽绒服",
+    "category": "todo",
+    "start_ts": "2026-02-10 08:52:09",
+    "end_ts": "",
+    "deadline_ts": "",
+    "reminder_ts": "",
+    "recurrence": "",
+    "location": "商场",
+    "p...
+2026-03-23 10:48:07,723 - INFO - LLM Response Code: 200
+2026-03-23 10:48:07,723 - INFO - W-8 LLM 响应内容: {
+	"has_conflict": "false",
+	"conflicts_description": "",
+	"evidence": "",
+	"suggestions": [],
+	"confidence": 0.0,
+	"resolution_candidates": [],
+	"resolution_options": [
+		{
+			"action": "ignore_new",...
+2026-03-23 10:48:14,273 - INFO - LLM Response Code: 200
+2026-03-23 10:48:14,273 - INFO - W-8 LLM 响应内容: {
+    "item": "Speaker 3出差",
+    "category": "schedule",
+    "start_ts": "2026-02-10 08:52:09",
+    "end_ts": "",
+    "deadline_ts": "",
+    "reminder_ts": "",
+    "recurrence": "",
+    "location": ""...
+2026-03-23 10:50:41,385 - INFO - LLM Response Code: 200
+2026-03-23 10:50:41,386 - INFO - W-8 LLM 响应内容: {
+	"has_conflict": "false",
+	"conflicts_description": "",
+	"evidence": "",
+	"suggestions": [
+		{
+			"action": "",
+			"detail": ""
+		}
+	],
+	"confidence": 0.0,
+	"resolution_candidates": [],
+	"resolution...

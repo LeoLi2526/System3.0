@@ -1,12 +1,53 @@
 {
-  "has_conflict": "true",
-  "conflicts_description": "新备忘“Speaker 3后天出差”与历史事件“回老家行程”和“回老家”在同一天（2026-02-12），且地点不一致（出差地点未指定，回老家地点为“老家”）",
-  "evidence": "历史事件的 path: output/memo_extraction/Speaker_3/2026-02-09_17-52-09/action_20260311_004214_d0c7de3a_1.json 和 output/memo_extraction/Speaker_3/2026-02-09_17-52-09/action_20260313_155308_966ee58a_1.json",
+  "has_conflict": "false",
+  "conflicts_description": "",
+  "evidence": "",
   "suggestions": [
     {
-      "action": "调整时间",
-      "detail": "建议调整出差或回老家的时间以避免冲突"
+      "action": "",
+      "detail": ""
     }
   ],
-  "confidence": 0.9
+  "confidence": 0.0,
+  "resolution_candidates": [
+    {
+      "path": "output/memo_extraction/Speaker_3/2026-02-10_08-52-09/action_20260311_004320_6c287492_1.json",
+      "directory": "output/memo_extraction/Speaker_3/2026-02-10_08-52-09",
+      "record_id": "action_20260311_004320_6c287492_1",
+      "item": "Speaker 3出差",
+      "time": "2026-02-12",
+      "location": "",
+      "score": 4
+    }
+  ],
+  "resolution_options": [
+    {
+      "action": "ignore_new",
+      "label": "忽略新的备忘"
+    },
+    {
+      "action": "update_new",
+      "label": "修改新的备忘后保留"
+    },
+    {
+      "action": "keep_both",
+      "label": "保留两条记录"
+    },
+    {
+      "action": "update_new",
+      "label": "用新的备忘替换历史冲突记录"
+    },
+    {
+      "action": "merge_into_new",
+      "label": "把历史冲突记录中的补充信息合并到新的备忘"
+    },
+    {
+      "action": "merge_into_old",
+      "label": "把新的备忘中的补充信息合并到历史冲突记录"
+    }
+  ],
+  "current_record": {
+    "directory": "/home/leoli/Downloads_for_ai/Programs/System3.0/output/memo_extraction/Speaker_3/2026-02-10_08-52-09",
+    "record_id": "action_20260323_104528_181011e6_1"
+  }
 }

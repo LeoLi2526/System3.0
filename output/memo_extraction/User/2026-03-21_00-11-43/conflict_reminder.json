@@ -1,0 +1,33 @@
+{
+  "has_conflict": "true",
+  "conflicts_description": "时间冲突：新备忘 '去学校' 与历史备忘 '前往机场' 的时间重叠",
+  "evidence": "new_item.source_description.request_time: 2026-03-22 19:30:00, history_items[0].source_description.request_time: 2026-03-22 19:00:00",
+  "suggestions": [
+    {
+      "action": "调整时间",
+      "detail": "新备忘与历史备忘的时间重叠，建议调整其中一个的时间以避免冲突"
+    }
+  ],
+  "confidence": 1.0,
+  "resolution_candidates": [
+    {
+      "path": "output/memo_extraction/User/2026-03-21_00-10-59/action_20260321_001104_872cc17c_0.json",
+      "directory": "output/memo_extraction/User/2026-03-21_00-10-59",
+      "record_id": "action_20260321_001104_872cc17c_0",
+      "item": "前往机场",
+      "time": "2026-03-22 19:00:00",
+      "location": "机场",
+      "score": 2
+    }
+  ],
+  "resolution_options": [
+    {
+      "action": "keep_old_ignore_new",
+      "label": "保留旧的，忽略新的"
+    },
+    {
+      "action": "delete_old_keep_new",
+      "label": "删除旧的，保留新的"
+    }
+  ]
+}

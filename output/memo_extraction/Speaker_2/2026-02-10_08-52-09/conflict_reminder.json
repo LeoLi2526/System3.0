@@ -1,12 +1,53 @@
 {
-  "has_conflict": "true",
-  "conflicts_description": "Speaker 2在2026-02-10下午同时有去医院和去商场的行程",
-  "evidence": "output/memo_extraction/Speaker_2/2026-02-09_17-52-09/action_20260313_155308_dc4c0f34_0.json",
+  "has_conflict": "false",
+  "conflicts_description": "",
+  "evidence": "",
   "suggestions": [
     {
-      "action": "调整时间",
-      "detail": "建议调整其中一个行程的时间以避免冲突"
+      "action": "",
+      "detail": ""
     }
   ],
-  "confidence": 0.9
+  "confidence": 0.0,
+  "resolution_candidates": [
+    {
+      "path": "output/memo_extraction/Speaker_2/2026-02-10_08-52-09/action_20260311_004320_e38804f2_0.json",
+      "directory": "output/memo_extraction/Speaker_2/2026-02-10_08-52-09",
+      "record_id": "action_20260311_004320_e38804f2_0",
+      "item": "购买羽绒服",
+      "time": "2026-02-10 下午",
+      "location": "商场",
+      "score": 5
+    }
+  ],
+  "resolution_options": [
+    {
+      "action": "ignore_new",
+      "label": "忽略新的备忘"
+    },
+    {
+      "action": "update_new",
+      "label": "修改新的备忘后保留"
+    },
+    {
+      "action": "keep_both",
+      "label": "保留两条记录"
+    },
+    {
+      "action": "update_new",
+      "label": "用新的备忘替换历史冲突记录"
+    },
+    {
+      "action": "merge_into_new",
+      "label": "把历史冲突记录中的补充信息合并到新的备忘"
+    },
+    {
+      "action": "merge_into_old",
+      "label": "把新的备忘中的补充信息合并到历史冲突记录"
+    }
+  ],
+  "current_record": {
+    "directory": "/home/leoli/Downloads_for_ai/Programs/System3.0/output/memo_extraction/Speaker_2/2026-02-10_08-52-09",
+    "record_id": "action_20260323_104528_92c0885c_0"
+  }
 }

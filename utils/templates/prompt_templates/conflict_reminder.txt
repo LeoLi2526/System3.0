@@ -39,7 +39,24 @@ C. 待办/截止压力：当 new_item 或历史项存在 deadline_ts，且在短
 			"detail": "给出建议的理由"
 		}
 	],
-	"confidence": 0.0
+	"confidence": 0.0,
+	"resolution_candidates": [
+		{
+			"path": "历史冲突候选记录路径",
+			"directory": "历史冲突候选所在目录",
+			"record_id": "历史冲突候选记录ID，优先取文件名去掉.json",
+			"item": "历史冲突候选事项名称",
+			"time": "候选的关键时间，优先 request_time，其次 start_ts 或 deadline_ts",
+			"location": "候选的关键地点，优先 request_location，其次 location",
+			"score": 0
+		}
+	],
+	"resolution_options": [
+		{
+			"action": "ignore_new|update_new|keep_both|replace_old_with_new|merge_into_new|merge_into_old",
+			"label": "给用户看的解决方案名称"
+		}
+	]
 }
 
 【判定细则（简化）】
@@ -50,5 +67,18 @@ C. 待办/截止压力：当 new_item 或历史项存在 deadline_ts，且在短
 	1) 优先使用 new_item.source_description.request_location 与 history_items[*].source_description.request_location。
 	2) 若任一侧缺失 request_location，才允许退化使用 location，并在 evidence 中说明。
 - 截止压力：若在同一日/短窗口存在多个 deadline_ts 或密集事项，建议优先级与拆分。
+
+【解决机制输出要求】
+- 若存在明确冲突，必须输出至少 1 个 resolution_candidates。
+- resolution_candidates 必须来自 history_items 中真实存在的条目，不得捏造。
+- resolution_candidates 应尽量覆盖最需要联动处理的历史记录，因为后续解决流程会允许用户选择这些候选做联动归档、联动更新或仅标记已处理。
+- resolution_options 只能从以下枚举中选择，并可全部输出：
+	- ignore_new：忽略新的备忘
+	- update_new：修改新的备忘后保留
+	- keep_both：保留两条记录
+	- replace_old_with_new：用新的备忘替换历史冲突记录
+	- merge_into_new：把历史冲突记录中的补充信息合并到新的备忘
+	- merge_into_old：把新的备忘中的补充信息合并到历史冲突记录
+- 若无冲突，也必须输出 resolution_candidates: [] 和上述 resolution_options。
 
 现在请基于输入JSON直接输出符合格式的JSON结果。

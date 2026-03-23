@@ -1,0 +1,18 @@
+{
+  "has_conflict": "false",
+  "conflicts_description": "",
+  "evidence": "",
+  "suggestions": [],
+  "confidence": 0.0,
+  "resolution_candidates": [],
+  "resolution_options": [
+    {
+      "action": "keep_old_ignore_new",
+      "label": "保留旧的，忽略新的"
+    },
+    {
+      "action": "delete_old_keep_new",
+      "label": "删除旧的，保留新的"
+    }
+  ]
+}

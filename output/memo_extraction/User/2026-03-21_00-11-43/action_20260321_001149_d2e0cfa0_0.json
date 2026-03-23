@@ -1,0 +1,24 @@
+{
+  "item": "去学校",
+  "category": "schedule",
+  "start_ts": "2026-03-22 19:30:00",
+  "end_ts": "",
+  "deadline_ts": "",
+  "reminder_ts": "",
+  "recurrence": "",
+  "location": "学校",
+  "participants": [
+    "User"
+  ],
+  "assignee": "User",
+  "desc": "用户计划明天下午7点半去学校，核心目的是记录行程安排。执行者：用户自己。",
+  "confidence": 1.0,
+  "source_request_maker": "User",
+  "source_start_time": "2026-03-21 00:11:43",
+  "source_description": {
+    "event_participants": "User",
+    "request_time": "2026-03-22 19:30:00",
+    "request_location": "学校",
+    "details": "用户计划明天下午7点半去学校，核心目的是记录行程安排。执行者：用户自己。"
+  }
+}
