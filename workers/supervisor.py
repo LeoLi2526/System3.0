@@ -11,13 +11,14 @@ load_dotenv()
 config_path = os.getenv("CONFIG_PATH")
 
 class SupervisorWorker:
-    def __init__(self):
+    def __init__(self, auto_execute: bool | None = None):
         self.config = load_config(config_path) # 从文件加载配置
+        self.auto_execute = auto_execute if auto_execute is not None else (str(os.getenv("AUTO_CONFIRM", "false")).strip().lower() in {"1", "true", "yes", "y"})
 
         #Worker Initialization
         self.action_extractor = ActionExtractorWorker()
         self.intelligent_classifier = IntelligentActionClassifier()
-        self.route_executer = RouteExecuter()
+        self.route_executer = RouteExecuter(auto_confirm=self.auto_execute)
 
     #Action Extraction
     def extract_actions(self, text_input: Optional[str] = None) -> List[Dict[str, Any]]:
@@ -95,6 +96,36 @@ class SupervisorWorker:
         # 保留此方法以兼容旧调用方式，或作为全自动流程的入口
         action_extractor_results, classified_results = self.extract_and_classify()
         return self.execute_filtered_actions(classified_results, action_extractor_results)
+
+    def process_request(
+        self,
+        text_input: Optional[str] = None,
+        selected_ids: Optional[List[str]] = None,
+        auto_select_all: bool = True,
+    ) -> Dict[str, Any]:
+        action_results, classified_results = self.extract_and_classify(text_input=text_input)
+        if not classified_results:
+            return {
+                "action_results": action_results,
+                "classified_results": [],
+                "selected_results": [],
+                "final_responses": [],
+            }
+
+        selected_results = classified_results
+        if selected_ids:
+            selected_id_set = {str(item) for item in selected_ids}
+            selected_results = [item for item in classified_results if str(item.get("id", "")) in selected_id_set]
+        elif not auto_select_all:
+            selected_results = []
+
+        final_responses = self.execute_filtered_actions(selected_results, action_results) if selected_results else []
+        return {
+            "action_results": action_results,
+            "classified_results": classified_results,
+            "selected_results": selected_results,
+            "final_responses": final_responses,
+        }
 
 if __name__ == "__main__":
     x = SupervisorWorker().complete_process()

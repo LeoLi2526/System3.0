@@ -1,8 +1,10 @@
 import os
 import json
-import time
 from datetime import datetime
 from workers.supervisor import SupervisorWorker
+
+
+AUTO_CONFIRM = str(os.getenv("AUTO_CONFIRM", "false")).strip().lower() in {"1", "true", "yes", "y"}
 
 def clear_screen():
     os.system('cls' if os.name == 'nt' else 'clear')
@@ -55,50 +57,52 @@ def process_interaction(text_input=None):
     :param text_input: 如果有值，则为文本输入模式；否则为语音输入模式
     """
     try:
-        supervisor = SupervisorWorker()
-        # 获取原始动作数据和分类结果
-        action_results, classified_results = supervisor.extract_and_classify(text_input=text_input)
+        supervisor = SupervisorWorker(auto_execute=AUTO_CONFIRM)
+        process_result = supervisor.process_request(text_input=text_input, auto_select_all=AUTO_CONFIRM)
+        action_results = process_result.get("action_results", {})
+        classified_results = process_result.get("classified_results", [])
         
         if not classified_results:
             print("未提取到任何有效的动作或意图。")
-            input("按回车键返回主菜单...")
+            if not AUTO_CONFIRM:
+                input("按回车键返回主菜单...")
             return
 
         print(f"成功提取到 {len(classified_results)} 个潜在动作。")
         print("-" * 50)
         
-        filtered_results = []
+        filtered_results = process_result.get("selected_results", []) if AUTO_CONFIRM else []
         
         for i, result in enumerate(classified_results):
             print(f"动作 #{i+1} [ID: {result.get('id', 'N/A')}]")
-            
-            # 显示详细信息以便用户判断
             original_desc = result.get('source_description', {})
             details = original_desc.get('details', '无详细描述')
-            
             print(f"详情: {details}")
             print(f"分类意图: {result.get('worker_type', 'Unknown')}")
             print(f"置信度: {result.get('confidence', 0)}")
             print(f"分类理由: {result.get('reason', '无')}")
-            
-            while True:
-                choice = input("是否执行此动作？(y/n): ").strip().lower()
-                if choice in ['y', 'yes']:
-                    filtered_results.append(result)
-                    print("已加入执行队列。")
-                    break
-                elif choice in ['n', 'no']:
-                    print("已忽略此动作。")
-                    break
-                else:
-                    print("请输入 y 或 n。")
+
+            if AUTO_CONFIRM:
+                print("已自动加入执行队列。")
+            else:
+                while True:
+                    choice = input("是否执行此动作？(y/n): ").strip().lower()
+                    if choice in ['y', 'yes']:
+                        filtered_results.append(result)
+                        print("已加入执行队列。")
+                        break
+                    elif choice in ['n', 'no']:
+                        print("已忽略此动作。")
+                        break
+                    else:
+                        print("请输入 y 或 n。")
             print("-" * 50)
             
         if not filtered_results:
             print("没有待执行的动作。")
         else:
             print(f"开始执行筛选后的 {len(filtered_results)} 个动作...")
-            final_responses = supervisor.execute_filtered_actions(filtered_results, action_results)
+            final_responses = process_result.get("final_responses", []) if AUTO_CONFIRM else supervisor.execute_filtered_actions(filtered_results, action_results)
             
             print("=== 执行结果 ===")
             print(json.dumps(final_responses, indent=2, ensure_ascii=False))
@@ -108,7 +112,8 @@ def process_interaction(text_input=None):
         import traceback
         traceback.print_exc()
     
-    input("按回车键返回主菜单...")
+    if not AUTO_CONFIRM:
+        input("按回车键返回主菜单...")
 
 def main():
     while True:

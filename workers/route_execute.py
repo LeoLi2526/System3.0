@@ -3,6 +3,9 @@ from agents.multimodel_agent import EventDescriptionAgent
 from agents.driving_data_agent import DrivingDataAgent
 from workers.conflict_reminder_worker import ConflictReminderWorker
 from backend.app.services.conflict_resolution import ConflictResolutionService
+from backend.app.services.ui_scene_service import UISceneService
+from backend.app.services.memo_view_model_service import MemoViewModelService
+from backend.app.services.reminder_scheduler_service import ReminderSchedulerService
 from typing import Optional, List, Dict, Any
 from pathlib import Path
 import os
@@ -17,13 +20,16 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 class RouteExecuter:
-    def __init__(self):
+    def __init__(self, auto_confirm: bool | None = None):
         self.config = load_config(config_path)
         self.EventDescriptionAgent = EventDescriptionAgent(prompt_name="multimodal_snapshot")
         self.DrivingDataAgent = DrivingDataAgent()
         self.conflict_reminder_worker = ConflictReminderWorker()
         self.conflict_resolution_service = ConflictResolutionService(PROJECT_ROOT / "output")
-        self.auto_confirm = str(os.getenv("AUTO_CONFIRM", "false")).strip().lower() in {"1", "true", "yes", "y"}
+        self.ui_scene_service = UISceneService(PROJECT_ROOT / "output" / "memo_extraction")
+        self.memo_view_service = MemoViewModelService(PROJECT_ROOT / "output" / "memo_extraction")
+        self.reminder_scheduler_service = ReminderSchedulerService()
+        self.auto_confirm = auto_confirm if auto_confirm is not None else (str(os.getenv("AUTO_CONFIRM", "false")).strip().lower() in {"1", "true", "yes", "y"})
 
     def _safe_filename(self, s: Any) -> str:
         """将任意值转换为适合作为文件/目录名的安全字符串。"""
@@ -291,16 +297,33 @@ class RouteExecuter:
             result = agent.analyze_event(default_inputs_dir)
             driving_result = driving_agent.analyze_event(default_inputs_dir, paths["base_dir"].name)
 
-            self._persist_json(file_path, merged_response)
+            standard_memo = self.memo_view_service.build_standard_memo(merged_response, action_id=self._safe_filename(action_id))
+            if standard_memo.get("memo_mode") == "reminder":
+                standard_memo.update(
+                    self.reminder_scheduler_service.build_reminder_state(
+                        standard_memo,
+                        "parked",
+                        result if isinstance(result, dict) else {},
+                    )
+                )
+
+            self._persist_json(file_path, standard_memo)
             self._persist_json(paths["conflict_path"], conflict_result)
             self._persist_json(paths["camera_path"], result if isinstance(result, dict) else {"error": str(result)})
             self._persist_json(paths["driving_path"], driving_result if isinstance(driving_result, dict) else {"error": str(driving_result)})
+            self.ui_scene_service.persist_scene_bundle(
+                base_dir=base_dir,
+                memo=standard_memo,
+                driving_data=driving_result if isinstance(driving_result, dict) else {},
+                camera_data=result if isinstance(result, dict) else {},
+                conflict_data=conflict_result,
+            )
 
             return self._handle_conflict_resolution(
                 base_dir=base_dir,
                 file_path=file_path,
                 action_id=self._safe_filename(action_id),
-                merged_response=merged_response,
+                merged_response=standard_memo,
                 conflict_result=conflict_result,
             )
         except Exception as e:

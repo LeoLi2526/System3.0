@@ -1,0 +1,102 @@
+{
+  "scene_id": "memo_inspiration_driving",
+  "scene_type": "memo",
+  "driving_state": "driving",
+  "attention_mode": "voice_only",
+  "layout_mode": "top_banner",
+  "interaction_mode": "voice_only",
+  "priority": "high",
+  "privacy_level": "normal",
+  "timestamp": "2026-03-24 18:54:23",
+  "primary_card": {
+    "card_type": "memo_inspiration",
+    "title": "生活-购买羽绒服",
+    "time_text": "2026-02-10 下午",
+    "location_text": "商场",
+    "summary": "记录成功",
+    "tag": "生活",
+    "importance": "high",
+    "expandable": true,
+    "expanded_content": "Speaker 2计划今天下午去商场购买羽绒服。",
+    "auto_collapse_seconds": 3
+  },
+  "secondary_cards": [],
+  "action_hints": [
+    {
+      "action": "expand",
+      "label": "查看灵感",
+      "trigger": "voice"
+    }
+  ],
+  "status_flags": {
+    "has_conflict": false,
+    "tts_required": false,
+    "verification_required": false,
+    "delayed_until_parked": false
+  },
+  "memo": {
+    "item": "购买羽绒服",
+    "category": "todo",
+    "start_ts": "2026-02-10 下午",
+    "end_ts": "",
+    "deadline_ts": "",
+    "reminder_ts": "",
+    "recurrence": "",
+    "location": "商场",
+    "participants": [
+      "Speaker 2"
+    ],
+    "assignee": "Speaker 2",
+    "desc": "Speaker 2计划今天下午去商场购买羽绒服。",
+    "confidence": 1.0,
+    "source_request_maker": "Speaker 2",
+    "source_start_time": "2026-02-10 08:52:09",
+    "source_description": {
+      "event_participants": "Speaker 2",
+      "request_time": "2026-02-10 下午",
+      "request_location": "商场",
+      "details": "Speaker 2计划今天下午去商场购买羽绒服。执行者：Speaker 2。"
+    },
+    "id": "action_20260311_004320_e38804f2_0",
+    "title": "生活-购买羽绒服",
+    "memo_mode": "inspiration",
+    "tag": "生活",
+    "importance": "high",
+    "priority_score": 80,
+    "privacy_level": "normal",
+    "is_sensitive": false,
+    "verification_required": false,
+    "masked_fields": [],
+    "content_masked": "Speaker 2计划今天下午去商场购买羽绒服。",
+    "content_full": "Speaker 2计划今天下午去商场购买羽绒服。",
+    "structured_points": [
+      "Speaker 2计划今天下午去商场购买羽绒服。"
+    ],
+    "highlight_terms": [
+      "生活-购买羽绒服",
+      "生活"
+    ],
+    "expiry_time": "",
+    "expiry_hint": "",
+    "is_near_expiry": false,
+    "ui_meta": {
+      "layout_preference": "top_banner",
+      "expandable": true,
+      "editable": false,
+      "tts_available": false,
+      "auto_collapse_seconds": 3,
+      "masked_fields": [],
+      "highlight_terms": [
+        "生活-购买羽绒服",
+        "生活"
+      ],
+      "time_text": "2026-02-10 下午",
+      "location_text": "商场"
+    },
+    "reason": "rule_based_memo_standardization",
+    "evidence": "memo_mode=inspiration; category=todo",
+    "has_conflict": false
+  },
+  "reason": "rule_based_memo_standardization",
+  "evidence": "memo_mode=inspiration; category=todo"
+}

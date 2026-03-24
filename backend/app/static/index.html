@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>System3.0 智能车机 Demo</title>
+    <link rel="stylesheet" href="/static/styles/main.css" />
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <aside class="left-rail">
+        <div class="brand-card glass-card">
+          <div class="brand-mark">S3</div>
+          <div>
+            <div class="eyebrow">Adaptive In-Vehicle UI</div>
+            <h1>System3.0 Demo</h1>
+          </div>
+        </div>
+
+        <section class="input-card glass-card">
+          <div class="section-title-row">
+            <h2>输入控制台</h2>
+            <span class="status-dot" id="poll-status">在线</span>
+          </div>
+          <label class="input-label" for="process-text">模拟语音/文本输入</label>
+          <textarea id="process-text" rows="5" placeholder="例如：提醒我今天下午3点给项目经理发送周报"></textarea>
+          <div class="action-row">
+            <button id="submit-process" class="primary-btn">提交到系统</button>
+            <button id="refresh-scene" class="secondary-btn">刷新场景</button>
+          </div>
+          <p class="helper-text">当前 Demo 通过轮询 `/api/scene` 监听后端状态变化。</p>
+        </section>
+
+        <section class="filters-card glass-card">
+          <div class="section-title-row">
+            <h2>备忘列表</h2>
+            <button id="reload-memos" class="ghost-btn">刷新</button>
+          </div>
+          <div class="filter-grid">
+            <select id="memo-mode-filter">
+              <option value="">全部类型</option>
+              <option value="inspiration">灵感记录</option>
+              <option value="notebook">电子笔记本</option>
+              <option value="long_term">长时备忘</option>
+              <option value="reminder">系统提醒</option>
+            </select>
+            <input id="memo-keyword" type="text" placeholder="搜索标题/内容/标签" />
+          </div>
+          <div id="memo-list" class="memo-list"></div>
+        </section>
+      </aside>
+
+      <main class="main-stage">
+        <header class="topbar glass-card">
+          <div>
+            <div class="eyebrow">实时场景</div>
+            <h2 id="scene-title">等待连接</h2>
+          </div>
+          <div class="topbar-meta">
+            <div class="meta-pill" id="scene-driving-state">parked</div>
+            <div class="meta-pill" id="scene-layout-mode">right_panel</div>
+            <div class="meta-pill" id="scene-interaction-mode">voice_and_touch</div>
+          </div>
+        </header>
+
+        <section id="scene-stage" class="scene-stage scene-layout-right_panel">
+          <div id="primary-card-host" class="primary-card-host"></div>
+          <div class="side-column">
+            <section class="panel glass-card">
+              <div class="section-title-row">
+                <h3>动作建议</h3>
+              </div>
+              <div id="action-hints" class="chips-wrap"></div>
+            </section>
+
+            <section class="panel glass-card">
+              <div class="section-title-row">
+                <h3>辅助状态</h3>
+              </div>
+              <div id="secondary-cards" class="stack-list"></div>
+            </section>
+
+            <section class="panel glass-card">
+              <div class="section-title-row">
+                <h3>系统提示</h3>
+              </div>
+              <div id="status-flags" class="chips-wrap"></div>
+            </section>
+          </div>
+        </section>
+
+        <section class="detail-grid">
+          <section class="detail-panel glass-card">
+            <div class="section-title-row">
+              <h3>Memo 详情</h3>
+              <button id="rebuild-scene" class="ghost-btn">重建场景</button>
+            </div>
+            <div id="memo-detail" class="detail-content empty-state">请选择一条备忘查看详情</div>
+          </section>
+
+          <section class="detail-panel glass-card">
+            <div class="section-title-row">
+              <h3>操作回执</h3>
+            </div>
+            <pre id="system-log" class="system-log">System3.0 前端已初始化。</pre>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="/static/js/app.js"></script>
+  </body>
+</html>
