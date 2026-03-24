@@ -105,3 +105,42 @@
   "reason": "用户请求涉及设置备忘，符合MemoExtractionWorker的能力定义中的'设置提醒'和'记录未来事件'等能力，且关键词'备忘'与Worker的关键词列表匹配。",
   "confidence": 0.95
 }...
+2026-03-24 19:22:16,292 - INFO - Action Extraction Prompt Length: 1407
+2026-03-24 19:22:16,292 - INFO - Agent Information: deepseek-v3
+2026-03-24 19:22:21,812 - INFO - LLM Response Code: 200
+2026-03-24 19:22:21,813 - INFO - W-8 LLM 响应内容: {
+    "actions": [
+        {
+            "id": "action_20260324192216",
+            "action": "设置提醒",
+            "descriptions": {
+                "event_participants": "User",
+                "reque...
+2026-03-24 19:22:24,781 - INFO - LLM Response Code: 200
+2026-03-24 19:22:24,781 - INFO - W-8 LLM 响应内容: {
+  "worker_type": "MemoExtractionWorker",
+  "reason": "用户请求'设置提醒'与MemoExtractionWorker的关键词'提醒'及输入模式'.*提醒(我|一下|下)?.*'完全匹配，且该Worker明确具备'设置提醒'的能力",
+  "confidence": 0.95
+}...
+2026-03-24 19:22:29,491 - INFO - LLM Response Code: 200
+2026-03-24 19:22:29,491 - INFO - W-8 LLM 响应内容: {
+    "item": "明天下午三点开会",
+    "category": "reminder",
+    "start_ts": "",
+    "end_ts": "",
+    "deadline_ts": "",
+    "reminder_ts": "2026-03-25 15:00:00",
+    "recurrence": "",
+    "location": "",
+ ...
+2026-03-24 19:22:36,010 - INFO - LLM Response Code: 200
+2026-03-24 19:22:36,010 - INFO - W-8 LLM 响应内容: {
+	"has_conflict": "false",
+	"conflicts_description": "",
+	"evidence": "",
+	"suggestions": [],
+	"confidence": 0.0,
+	"resolution_candidates": [],
+	"resolution_options": [
+		{
+			"action": "ignore_new",...

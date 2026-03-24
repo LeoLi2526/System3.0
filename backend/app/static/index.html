@@ -64,7 +64,55 @@
         </header>
 
         <section id="scene-stage" class="scene-stage scene-layout-right_panel">
-          <div id="primary-card-host" class="primary-card-host"></div>
+          <div class="cockpit-layer glass-card">
+            <div class="cockpit-header">
+              <div class="cockpit-status">
+                <span class="cockpit-chip">导航进行中</span>
+                <span class="cockpit-chip" id="cockpit-road-name">高架路段</span>
+                <span class="cockpit-chip" id="cockpit-weather">晴</span>
+              </div>
+              <div class="cockpit-clock" id="cockpit-clock">14:00</div>
+            </div>
+
+            <div class="cockpit-map">
+              <div class="map-grid"></div>
+              <div class="route-line"></div>
+              <div class="vehicle-marker"></div>
+              <div class="map-badge eta-badge" id="cockpit-eta">ETA 20 分钟</div>
+              <div class="map-badge lane-badge" id="cockpit-lane">保持当前车道</div>
+            </div>
+
+            <div class="cockpit-bottom-row">
+              <div class="cluster-card">
+                <div class="cluster-label">当前车速</div>
+                <div class="cluster-speed"><span id="cockpit-speed">0</span><small>km/h</small></div>
+                <div class="cluster-subtext" id="cockpit-driving-mode">驻车模式</div>
+              </div>
+
+              <div class="cluster-card secondary">
+                <div class="cluster-label">驾驶辅助</div>
+                <div class="adas-grid">
+                  <span class="adas-pill" id="cockpit-adas-1">ACC 正常</span>
+                  <span class="adas-pill" id="cockpit-adas-2">车距安全</span>
+                  <span class="adas-pill" id="cockpit-adas-3">注意力监测开启</span>
+                </div>
+              </div>
+
+              <div class="cluster-card secondary media-card">
+                <div class="cluster-label">车机常驻区域</div>
+                <div class="media-row">
+                  <span class="media-icon">🎵</span>
+                  <div>
+                    <strong>Ambient Drive Mix</strong>
+                    <p>音量 28% · 空调 23°C · 电量充足</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div id="primary-card-host" class="primary-card-host overlay-host"></div>
+          </div>
+
           <div class="side-column">
             <section class="panel glass-card">
               <div class="section-title-row">

@@ -220,6 +220,47 @@ function renderMemoDetail(detail, unlockedMemoIds = new Set()) {
   `;
 }
 
+function updateCockpit(scene = {}) {
+  const memo = scene.memo || {};
+  const primaryCard = scene.primary_card || {};
+  const drivingState = scene.driving_state || 'parked';
+  const speedMap = {
+    driving: 78,
+    low_speed: 24,
+    parked: 0,
+  };
+  const modeMap = {
+    driving: '巡航中',
+    low_speed: '低速通行',
+    parked: '驻车模式',
+  };
+  const roadText = primaryCard.location_text || memo.ui_meta?.location_text || memo.location || '城市快速路';
+  const timeText = primaryCard.time_text || memo.ui_meta?.time_text || '14:00';
+  const weatherText = scene.status_flags?.bad_weather ? '小雨' : '晴';
+  const etaText = drivingState === 'parked' ? 'ETA 待出发' : drivingState === 'low_speed' ? 'ETA 8 分钟' : 'ETA 20 分钟';
+  const laneText = drivingState === 'driving' ? '保持当前车道' : drivingState === 'low_speed' ? '前方路口减速' : '驻车状态';
+
+  const bindings = {
+    'cockpit-road-name': roadText,
+    'cockpit-weather': weatherText,
+    'cockpit-clock': timeText,
+    'cockpit-eta': etaText,
+    'cockpit-lane': laneText,
+    'cockpit-speed': String(speedMap[drivingState] ?? 0),
+    'cockpit-driving-mode': modeMap[drivingState] || '驻车模式',
+    'cockpit-adas-1': scene.status_flags?.navigation_hidden ? '导航受限' : 'ACC 正常',
+    'cockpit-adas-2': scene.status_flags?.distraction_risk ? '注意力预警' : '车距安全',
+    'cockpit-adas-3': scene.attention_mode === 'focused_drive' ? '仅保留关键提示' : '注意力监测开启',
+  };
+
+  Object.entries(bindings).forEach(([id, value]) => {
+    const node = document.getElementById(id);
+    if (node) {
+      node.textContent = value;
+    }
+  });
+}
+
 export function renderScene(state) {
   const scene = state.scene || {};
   const stage = document.getElementById('scene-stage');
@@ -241,6 +282,7 @@ export function renderScene(state) {
   hints.innerHTML = renderActionHints(scene.action_hints || []);
   secondary.innerHTML = renderSecondaryCards(scene.secondary_cards || []);
   flags.innerHTML = renderStatusFlags(scene.status_flags || {});
+  updateCockpit(scene);
 }
 
 export function renderMemos(state) {
