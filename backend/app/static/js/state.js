@@ -27,8 +27,13 @@ export const store = {
   reminderState: null,
   unlockedMemoIds: new Set(),
   pollTimer: null,
+  autoCollapseTimer: null,
+  simulationTourTimer: null,
   pollIntervalMs: 3000,
-  lastProcessResult: null
+  lastProcessResult: null,
+  simulationMode: false,
+  simulationKey: '',
+  simulationDescription: ''
 };
 
 export function setScene(scene) {

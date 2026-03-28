@@ -31,6 +31,24 @@
           <p class="helper-text">当前 Demo 通过轮询 `/api/scene` 监听后端状态变化。</p>
         </section>
 
+        <section class="simulator-card glass-card">
+          <div class="section-title-row">
+            <h2>场景模拟台</h2>
+            <span id="simulation-badge" class="meta-pill">后端实时</span>
+          </div>
+          <div class="simulator-actions">
+            <button class="chip-btn simulator-btn" data-sim-scene="inspiration_driving">灵感记录 · 驾驶中</button>
+            <button class="chip-btn simulator-btn" data-sim-scene="notebook_low_speed">电子笔记本 · 低速</button>
+            <button class="chip-btn simulator-btn" data-sim-scene="long_term_privacy">长时备忘 · 隐私</button>
+            <button class="chip-btn simulator-btn" data-sim-scene="reminder_drive_safe">系统提醒 · 安全优先</button>
+          </div>
+          <div class="action-row">
+            <button id="play-sim-tour" class="secondary-btn">自动巡演</button>
+            <button id="clear-sim-mode" class="ghost-btn">退出模拟</button>
+          </div>
+          <p id="simulation-description" class="helper-text">可在不依赖后端输入的情况下，直接切换 UI 展示场景。</p>
+        </section>
+
         <section class="filters-card glass-card">
           <div class="section-title-row">
             <h2>备忘列表</h2>

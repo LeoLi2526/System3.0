@@ -55,6 +55,30 @@ class RouteExecuter:
         except Exception:
             return None
 
+    def _build_fallback_camera_data(self, inputs_dir: Path) -> Dict[str, Any]:
+        return {
+            "status": "missing_inputs",
+            "description": "未找到可供分析的多模态输入目录，已跳过图像/文本场景分析。",
+            "reason": f"Folder not found: {inputs_dir}",
+            "confidence": 0.0,
+        }
+
+    def _build_fallback_driving_data(self, start_time_window: str, error: str = "") -> Dict[str, Any]:
+        payload: Dict[str, Any] = {
+            "status": "fallback",
+            "start_time_window": start_time_window,
+            "summary": {
+                "point_count": 0,
+                "avg_speed_kmh": 0.0,
+                "max_speed_kmh": 0.0,
+                "min_speed_kmh": 0.0,
+            },
+            "trajectory": [],
+        }
+        if error:
+            payload["error"] = error
+        return payload
+
     def _build_memo_paths(self, action_id: Any, merged_response: Dict[str, Any]) -> Dict[str, Path]:
         request_maker = merged_response.get("source_request_maker", "unknown")
         start_time = merged_response.get("source_start_time", "unknown")
@@ -289,13 +313,29 @@ class RouteExecuter:
             file_path = paths["file_path"]
             agent = self.EventDescriptionAgent
             driving_agent = self.DrivingDataAgent
-            default_inputs_dir = str(paths["inputs_dir"])
+            inputs_dir = paths["inputs_dir"]
+            default_inputs_dir = str(inputs_dir)
 
             conflict_result = self.conflict_reminder_worker.detect_conflicts(merged_response)
             conflict_result = self._prepare_conflict_file(conflict_result, base_dir, self._safe_filename(action_id))
 
-            result = agent.analyze_event(default_inputs_dir)
-            driving_result = driving_agent.analyze_event(default_inputs_dir, paths["base_dir"].name)
+            if inputs_dir.exists():
+                try:
+                    result = agent.analyze_event(default_inputs_dir)
+                except Exception as exc:
+                    result = {
+                        "status": "analysis_error",
+                        "description": "多模态场景分析失败，已回退为占位结果。",
+                        "reason": str(exc),
+                        "confidence": 0.0,
+                    }
+            else:
+                result = self._build_fallback_camera_data(inputs_dir)
+
+            try:
+                driving_result = driving_agent.analyze_event(default_inputs_dir, paths["base_dir"].name)
+            except Exception as exc:
+                driving_result = self._build_fallback_driving_data(paths["base_dir"].name, str(exc))
 
             standard_memo = self.memo_view_service.build_standard_memo(merged_response, action_id=self._safe_filename(action_id))
             if standard_memo.get("memo_mode") == "reminder":
